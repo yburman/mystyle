@@ -36,7 +36,7 @@ function View({ r }) {
 function App() {
   useStore();
   const net = useOnline(), [ask, setAsk] = useState(invited), [r, set] = useState(parse), [more, setMore] = useState(false), at = PARENT[r.v] || r.v, wait = state.phase === 'ready' ? drafts().length : 0;
-  useEffect(() => { const f = () => { const i = takeInvite(); if (i) setAsk(i); set(parse()); setMore(false); scrollTo(0, 0); }; addEventListener('hashchange', f); return () => removeEventListener('hashchange', f); }, []);
+  useEffect(() => { const f = () => { const i = takeInvite(); if (i) setAsk(i); set(parse()); setMore(false); scrollTo(0, 0); }; addEventListener('hashchange', f); set(parse()); return () => removeEventListener('hashchange', f); }, []);
   const link = ([h, l, i]) => html`<a href=${'#' + h} aria-current=${at === h ? 'page' : null}><${Icon} n=${i} /><span>${l}</span></a>`;
   return html`<a class="skip" href="#main" onClick=${e => { e.preventDefault(); document.getElementById('main').focus(); }}>Skip to content</a>
   <header class=${cx('bar', r.v === 'home' && 'onhero')}><a class="mark" href="#home" aria-current=${at === 'home' ? 'page' : null}>My Style</a><nav aria-label="Main">${TOP.map(([h, l]) => html`<a key=${h} href=${'#' + h} aria-current=${at === h ? 'page' : null}>${l}</a>`)}</nav><a class="icon" href="#preferences" aria-label=${net.state === 'trouble' ? 'Settings. Your online wardrobe needs attention' : 'Settings'} aria-current=${at === 'preferences' ? 'page' : null}>${net.state === 'trouble' && html`<i class="dot"></i>`}<${Icon} n="gear" /></a><a class="btn" href="#add"><${Icon} n="plus" />Add clothes${wait ? html` <i class="count">${wait}</i>` : ''}</a></header>
