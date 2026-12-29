@@ -12,5 +12,6 @@ self.addEventListener('fetch', e => {
   const m = u.pathname.match(/\/_blob\/([\w-]+)$/);
   if (m) return e.respondWith(photo(m[1]).then(b => (b ? new Response(b, { headers: { 'content-type': b.type, 'cache-control': 'private, max-age=31536000, immutable' } }) : new Response('', { status: 404 })), () => new Response('', { status: 503 })));
   // Newest first, and the kept copy when there is no connection.
-  e.respondWith(fetch(e.request).then(r => { if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(CACHE).then(k => k.put(e.request, c))); } return r; }, async () => (await (await caches.open(CACHE)).match(e.request, { ignoreSearch: true })) || Response.error()));
+  // Asking the server each time keeps the app's files from different versions apart.
+  e.respondWith(fetch(e.request, u.pathname.includes('/lists/') ? {} : { cache: 'no-cache' }).then(r => { if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(CACHE).then(k => k.put(e.request, c))); } return r; }, async () => (await (await caches.open(CACHE)).match(e.request, { ignoreSearch: true })) || Response.error()));
 });
