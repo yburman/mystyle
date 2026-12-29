@@ -1,0 +1,700 @@
+Chest patch-pocket T-shirt	86	0	f19589830_44671963	19589830	0
+Vintage Trkk cotton T-Shirt	86	0	f20170319_50515829	20170319	0
+Elasticated-drawstring swim-shorts	86	0	f18402366_39966770	18402366	19
+Brushed-texture track pants	86	0	f18402625_42447191	18402625	17
+Cropped low-rise tapered jeans	86	0	f20169730_51475821	20169730	13
+Canhamo E-Basics T-shirt	86	0	f15587705_28451829	15587705	0
+Stripe-detail swimming trunks	86	0	f17197780_41149998	17197780	19
+Stripe-detail swim trunks	86	0	f19589990_45160631	19589990	19
+Round-neck short-sleeve T-shirt	86	0	f18402340_39739867	18402340	0
+Logo-print swim shorts	86	0	f19589850_44656241	19589850	19
+Leather sneakers	86	0	f11802806_8497410	11802806	21
+Long-sleeved cotton shirt	86	0	f20169706_50529901	20169706	2
+Blues-print short-sleeved T-shirt	86	0	f19589868_44666779	19589868	0
+Elasticated-waist deck shorts	86	0	f18404226_39762473	18404226	18
+Open-front long-sleeve cardigan	86	0	f19589862_50310180	19589862	4
+Soho low-top suede sneakers	86	0	f19587802_44679385	19587802	21
+Stone Mountains cotton T-shirt	86	1	f20168731_50491270	20168731	0
+Floral-print swimming trunks	86	0	f19588692_45323273	19588692	19
+Short sleeve T-shirt	86	0	f18404175_39729803	18404175	0
+Graphic-print cotton T-Shirt	86	0	f19587693_44624754	19587693	0
+Slim-cut chino shorts	86	0	f12385163_34944486	12385163	18
+Carnaval crewneck T-shirt	86	0	f17986821_38143078	17986821	0
+Striped drawstring surf shorts	86	0	f18403437_42441149	18403437	19
+Alf cotton chino shorts	86	0	f21108014_51475808	21108014	18
+Flap-pocket cotton-blend shirt	86	0	f20121036_50407674	20121036	2
+Classic button-up shirt	86	0	f17986921_38239954	17986921	2
+Zip-up high-neck fleece jacket	86	0	f17988439_38162957	17988439	4
+Logo-print cotton T-Shirt	86	0	f19588559_44655627	19588559	0
+Stripe-print longboard swim shorts	86	0	f20169716_50491764	20169716	19
+Check-print two-pocket overshirt	86	0	f19588696_44703402	19588696	8
+Long-sleeve button-up shirt	86	0	f18404584_39752574	18404584	2
+Twin Gauze shirt	86	0	f14888008_24354777	14888008	2
+Round neck T-shirt	86	0	f18402416_39714044	18402416	0
+Classic short-sleeved linen shirt	86	0	f20169708_51147807	20169708	2
+Striped swimming trunks	86	0	f13179011_15576784	13179011	19
+Letter-print T-shirt	86	0	f17988413_38238964	17988413	0
+Chest-pocket cotton T-shirt	86	0	f20168673_50525149	20168673	0
+Crew-neck cotton T-shirt	86	0	f20169768_51263349	20169768	0
+Rough ASAP cotton T-shirt	86	0	f20170349_50513564	20170349	0
+Contrast-stitch short-sleeve linen shirt	86	0	f20170373_51989708	20170373	2
+Knee-length track shorts	86	0	f18403427_39721170	18403427	18
+Fine-knit cotton jumper	86	0	f19589878_44655530	19589878	4
+Two-tone sock pack	86	0	f19782152_44701200	19782152	35
+Cotton-blend track pants	86	0	f19588646_44623880	19588646	17
+Underlay long-sleeved shirt	86	0	f15592650_34946143	15592650	2
+Cropped linen straight-leg drawstring trousers	86	0	f20169591_51496907	20169591	16
+Vintage Tropicalia cotton T-shirt	86	0	f20170377_50526856	20170377	0
+Plain polo shirt	86	0	f13654824_18654917	13654824	1
+Contrast-tipped polo shirt	86	0	f14891632_24171729	14891632	1
+Fish swim shorts	86	0	f20168763_50513121	20168763	19
+E-Basics tailored chinos	86	0	f12648848_13434217	12648848	14
+Logo-print swimming trunks	86	0	f17190747_41149935	17190747	19
+Round-neck knit jumper	86	0	f19588670_44691758	19588670	4
+Knee-length bermuda shorts	86	0	f18403790_42444838	18403790	18
+Flap-pocket long-sleeve shirt	86	0	f17986833_38599588	17986833	2
+Contrasting-border Bermuda swim shorts	86	0	f20170437_50513050	20170437	19
+Rainbow Stripes swim shorts	86	0	f15594507_34946155	15594507	19
+Photograph-print cotton T-Shirt	86	0	f19589836_44624639	19589836	0
+Melange-effect knit beanie	86	0	f19588698_44680301	19588698	28
+Multi-pocket track shorts	86	13	f19588702_44663482	19588702	18
+Contrast flax Bermuda shorts	86	0	f20168675_50514355	20168675	18
+Supersoft polo shirt	86	0	f14887900_27857557	14887900	1
+Rough Bike Project cotton T-shirt	86	0	f21108013_51497526	21108013	0
+Slogan-print jersey T-shirt	86	0	f20083861_45307646	20083861	0
+Bermuda shorts	86	0	f13167233_14657291	13167233	18
+Buttoned-up long-sleeved shirt	86	0	f18402624_42447555	18402624	2
+Two-pocket hooded windbreaker	86	0	f19589986_44624674	19589986	8
+Our Ocean logo-print T-shirt	86	0	f17190802_36743912	17190802	0
+Branded heel-counter slip-on sneakers	86	0	f18402621_41520779	18402621	21
+Soho low-top sneakers	86	0	f20169595_50516633	20169595	21
+Crinkled drawstring bucket hat	86	0	f20169684_50517937	20169684	28
+Flower Power Bermuda swim shorts	86	0	f20170429_50514238	20170429	19
+Gradient-effect swim shorts	86	0	f20168858_51976563	20168858	19
+Linen cargo shorts	86	0	f16434548_33202804	16434548	18
+Fluid linen tailored trousers	86	0	f15589623_34946139	15589623	16
+Marble-print drawstring-waist swim shorts	86	0	f17268709_35743882	17268709	19
+Graphic-print short-sleeve T-shirt	86	0	f18404542_39740574	18404542	0
+Chest palm-tree print T-shirt	86	0	f18847454_41491737	18847454	0
+Fold buckle-fastening backpack	86	0	f20168796_50527868	20168796	38
+Two-tone swim shorts	86	0	f18402336_42443898	18402336	19
+Floral-print short-sleeve shirt	86	0	f18404077_39953287	18404077	2
+Long sleeve T-shirt	86	0	f18404239_39720214	18404239	0
+Seventy Bermuda swim shorts	86	0	f20168775_50501673	20168775	19
+Long-sleeved buttoned shirt	86	0	f19588604_44621267	19588604	2
+Riva canvas trainers	86	0	f14892119_27682042	14892119	24
+Suede Bossanova sneakers	86	0	f15594581_28423513	15594581	21
+Floral-print swim-shorts	86	0	f18404047_39966875	18404047	19
+Double 6 slogan-print T-shirt	86	0	f20170415_50500575	20170415	0
+Yoga-print detail tank top	86	0	f18849051_41488722	18849051	0
+Perforated slip-on sneakers	86	0	f19588700_44678944	19588700	21
+ARPX side-stripe sneakers	86	0	f21040923_51966413	21040923	21
+Straight-leg melange-effect trousers	86	0	f18848299_41490809	18848299	16
+Chest Amazonia-print T-shirt	86	0	f19587713_44666968	19587713	0
+Short-sleeve cotton T-shirt	86	0	f20169573_51485234	20169573	0
+Striped trunks	86	0	f13179012_14653395	13179012	19
+Two-tone panel bermuda shorts	86	0	f20170503_50500421	20170503	18
+Short-sleeved pocket shirt	86	0	f19588537_44689831	19588537	2
+Flap-pockets buttoned shirt	86	0	f19587797_44624924	19587797	2
+Basic round-neck T-shirt	86	0	f18402400_41477778	18402400	0
+Logo-print detail T-shirt	86	0	f19588535_44656249	19588535	0
+Mavericks drawstring swim shorts	86	0	f20169583_50512971	20169583	19
+Straight-leg cotton jeans	86	0	f17195983_35281963	17195983	13
+Branded heel-counter low-top sneakers	86	0	f19587819_44692112	19587819	21
+Palm-tree print T-shirt	86	0	f19587818_44669051	19587818	0
+Knee-length swim shorts	86	0	f14887915_24352718	14887915	19
+Hybrid low-top sneakers	86	0	f20168780_50515436	20168780	21
+Suedine pocket T-shirt	86	0	f17190751_38143011	17190751	0
+Stone Yogi cotton T-shirt	86	1	f20168690_50526410	20168690	0
+Short-sleeved flax shirt	86	0	f18403782_42446808	18403782	2
+Cargo shorts	86	0	f12385127_11246296	12385127	18
+Knee-length chino shorts	86	0	f13654199_35281843	13654199	18
+Hybrid chelsea sneakers	86	0	f16490984_33365629	16490984	21
+Floral-print stretch-cotton shirt	86	0	f20170471_51489565	20170471	2
+Graphic-print straight-leg trousers	86	0	f20123099_50253857	20123099	16
+Faded slim-cut jeans	86	0	f18847434_45160548	18847434	13
+Creeper low-top sneakers	86	0	f19163497_45244688	19163497	21
+Leopard-print leather adjustable belt	86	0	f19588723_45162147	19588723	29
+Leather slip on sneakers	86	0	f13659532_16938165	13659532	21
+Knee-length cargo shorts	86	0	f18402602_42447433	18402602	18
+Slogan-print cotton T-shirt	86	0	f19589827_45307355	19589827	0
+Tropi striped thigh-length swim shorts	86	0	f20170357_50491533	20170357	19
+Maeva short-sleeved shirt	86	0	f20170454_50503434	20170454	2
+Taj-print cotton blend shirt	86	0	f20169688_51973530	20169688	2
+Carnaval logo-print crewneck T-shirt	86	0	f17988463_38143134	17988463	0
+Round-toe slip-on sneakers	86	0	f19588580_51147769	19588580	21
+Slogan-print short-sleeve T-shirt	86	0	f18403495_39743283	18403495	0
+Surf Maracaipe thigh-length swim shorts	86	0	f20169551_50491513	20169551	19
+Bicycle-print cotton T-shirt	86	0	f18315417_39401697	18315417	0
+Horizontal-stripe cotton T-shirt	86	0	f18402379_39955401	18402379	0
+Logo-print cotton hoodie	86	0	f19588594_50252910	19588594	6
+Bossa Record graphic-print T-shirt	86	0	f20168766_50491385	20168766	0
+Wave-print short-sleeved T-shirt	86	0	f19589893_44680039	19589893	0
+Montaria logo-print swim trunks	86	0	f20168773_50512422	20168773	19
+Logo-patch cotton track pants	86	0	f19587798_44655868	19587798	17
+Blithe linen-blend chino shorts	86	0	f21107019_51475764	21107019	18
+Fine-ribbed straight-leg trousers	86	0	f20168681_50505245	20168681	16
+Long-sleeve cargo shirt	86	0	f17986879_40997432	17986879	2
+Logo embossed flip-flops	86	0	f17986869_39379882	17986869	26
+Sweat shorts	86	0	f13654187_16963070	13654187	18
+Slip-on suede sneakers	86	0	f18045231_38357763	18045231	21
+Vintage Orixas cotton T-shirt	86	0	f20168672_50526977	20168672	0
+Graphic-print detail T-shirt	86	0	f18848259_41633921	18848259	0
+Drawstring waist pants	86	0	f13167285_15461846	13167285	16
+Samba Collection print T-shirt	86	0	f18849048_41494777	18849048	0
+Grid-pattern short-sleeved shirt	86	0	f19589845_44666553	19589845	2
+Straight-leg jeans	86	0	f17986902_39380717	17986902	13
+Embroidered-logo short-sleeved polo shirt	86	0	f19589835_44678708	19589835	1
+Alfaiataria cotton bermuda shorts	86	0	f20170356_50526039	20170356	18
+Vintage samba cotton T-shirt	86	0	f17192693_36748397	17192693	0
+Sleeveless tank top	86	0	f17986790_45477292	17986790	0
+New Aquaone Flex swim shorts	86	0	f20168710_50512452	20168710	19
+Scenery-print T-shirt	86	0	f18403440_39762514	18403440	0
+Cargo-pocket bermuda shorts	86	0	f17197743_35282908	17197743	18
+Short-sleeved cotton-blend shirt	86	0	f19588660_50263973	19588660	2
+Short-sleeve button-up shirt	86	0	f18403775_39739793	18403775	2
+Logo-patch cotton-blend top	86	0	f19588531_44625061	19588531	0
+Jute drawstring Bermuda shorts	86	0	f20168730_50502934	20168730	18
+Floral-print slip-on swim shorts	86	0	f19588613_44624976	19588613	19
+Plaid-check print shirt	86	0	f19587692_44661783	19587692	2
+Distressed-finish cotton T-shirt	86	0	f20168722_50487195	20168722	0
+Contrasting-trim detail T-shirt	86	0	f18848305_41490750	18848305	0
+Surf Sunset swim shorts	86	0	f20170350_50512341	20170350	19
+Raw-edge long-sleeved T-Shirt	86	0	f19589899_44624758	19589899	0
+Camouflage-print Bermuda shorts	86	0	f19587813_44654737	19587813	18
+Long-sleeved flap-pockets shirt	86	0	f19587727_44625285	19587727	2
+V-neck cotton shirt	86	0	f18403755_39740812	18403755	2
+Micro-stud pocket T-Shirt	86	0	f19587695_44664508	19587695	0
+Elasticated floral-print swim shorts	86	0	f18404171_42441933	18404171	19
+Drawstring-fastening waist shorts	86	0	f18849052_41489922	18849052	18
+Round-neck sleeveless T-shirt	86	0	f18404521_39765507	18404521	0
+State long-sleeved shirt	86	0	f20170441_50503060	20170441	2
+Short-sleeve piqué polo shirt	86	0	f20169734_50476122	20169734	1
+Coqueiros palm-tree print T-shirt	86	0	f20170343_50505093	20170343	0
+Three-pocket cotton track shorts	86	0	f19588715_44623787	19588715	18
+Arpx Super Light slip-on sneakers	86	0	f17190803_37131515	17190803	21
+Button-down long-sleeved shirt	86	0	f19589864_44681141	19589864	2
+Long sleeved linen shirt	86	0	f13654498_16963160	13654498	2
+Straight-leg cotton trousers	86	0	f20170469_51250964	20170469	16
+Multiple-pocket belt bag	86	0	f19590019_44670061	19590019	38
+Boardwalk Bermuda swim shorts	86	0	f20168733_50512934	20168733	19
+Rustic Under-layers T-shirt	86	0	f20169778_50499985	20169778	0
+Tropical stripe-print bermuda shorts	86	0	f20169668_50487338	20169668	18
+Short-sleeved stretch-jersey T-shirt	86	0	f19587719_50627857	19587719	0
+Logo-print cotton sweatshirt	86	0	f19588672_44623489	19588672	5
+Patch-pocket cotton shirt	86	0	f18404566_39744007	18404566	2
+Shortsleeved shirt	86	0	f12385171_12054506	12385171	2
+Vintage Bottom Turn cotton T-shirt	86	0	f20169588_50502740	20169588	0
+Straight-leg cargo trousers	86	0	f19588588_50252431	19588588	16
+Cropped-leg cotton trousers	86	0	f19588687_50253723	19588687	16
+Two-tone design swim shorts	86	0	f20169720_50491183	20169720	19
+Floral print shirt	86	0	f18403486_41177163	18403486	2
+Ribbed cotton tank top	86	0	f20169576_50487839	20169576	0
+Single-breasted linen blazer	86	0	f20170500_51260799	20170500	10
+AG canvas sneakers	86	0	f16049348_29960063	16049348	21
+Denim shirt jacket	86	3	f18136817_41155310	18136817	8
+Clipping Balance Bermuda shorts	86	0	f20168716_50503162	20168716	18
+Eyelet-detail skinny jeans	86	0	f19590020_45307461	19590020	13
+Side logo-print slip-on sneakers	86	0	f19587784_44695018	19587784	21
+Colour-block swim shorts	86	0	f20169757_50513896	20169757	19
+Double Tunnel bermuda shorts	86	0	f20169801_50491713	20169801	18
+Brasão soft used T-shirt	86	0	f15587710_28534811	15587710	0
+Panelled short-sleeved T-shirt	86	0	f20170399_50527555	20170399	0
+Chest-pocket shirt jacket	86	0	f18030433_38162921	18030433	8
+Crest-motif cotton T-shirt	86	0	f20168868_51985459	20168868	0
+Colour-block track shorts	86	0	f19588680_50407390	19588680	18
+Straight-leg track-pants	86	0	f18404577_39955443	18404577	17
+Debossed-logo cardholder	86	0	f12388779_34971126	12388779	39
+Santa Clara abstract-print T-shirt	86	0	f19590079_50068609	19590079	0
+Supersoft Pocket T-shirt	86	0	f14891601_27857637	14891601	0
+Cotton short-sleeve shirt	86	0	f18402429_39957394	18402429	2
+AG leather sneakers	86	0	f16049345_29960042	16049345	21
+Embroidered-logo detail polo shirt	86	0	f18402386_41479093	18402386	1
+Buttoned linen shirt	86	0	f14888017_27856675	14888017	2
+Side-stripe low-top sneakers	86	0	f18315408_39415908	18315408	21
+Created In Rio print T-shirt	86	0	f18849062_41498811	18849062	0
+Plain t-shirt	86	0	f12124972_10012456	12124972	0
+New Street backpack	86	0	f14892360_24354723	14892360	38
+Rustic stripe-embroidered deck shorts	86	0	f20168869_51980552	20168869	18
+Faded-effect cotton tank top	86	0	f20170376_50486233	20170376	0
+Floral-print short-sleeve T-shirt	86	0	f18402480_39718852	18402480	0
+Logo-patch cotton hoodie	86	0	f20123085_50254232	20123085	6
+Hybrid laceless low-top sneakers	86	0	f20169758_50515618	20169758	21
+Leblon straight-leg trousers	86	0	f20169670_51250814	20169670	16
+Stripe detail swimming trunks	86	0	f13179013_15461909	13179013	19
+Plaid-check print trousers	86	0	f19588697_50405918	19588697	16
+Short sleeved shirt	86	0	f14273380_20670644	14273380	2
+Soho Stripes Bermuda swim shorts	86	0	f20168844_50512974	20168844	19
+Leather belt	86	0	f13179078_15113469	13179078	29
+Tucano graphic-print short-sleeve T-shirt	86	0	f20169664_50491365	20169664	0
+Logo slip-on sneakers	86	0	f17987423_39380114	17987423	21
+Graphic-print cotton-hemp T-shirt	86	0	f18404133_41150994	18404133	0
+Trkk striped cotton T-shirt	86	0	f20168793_50501136	20168793	0
+Yogue patch-pocket shorts	86	0	f20169714_50504984	20169714	18
+Piano-print short-sleeved T-shirt	86	0	f19587749_44669112	19587749	0
+Stripe-print short-sleeve T-shirt	86	0	f18404232_39711429	18404232	0
+Chest logo-print detail T-shirt	86	0	f18847450_41478034	18847450	0
+Tartan-check flannel bermuda shorts	86	0	f21107023_51493598	21107023	18
+Thumb-slot long-sleeve T-shirt	86	0	f17987410_40942219	17987410	0
+Yogue cotton bermuda shorts	86	0	f20170406_50490621	20170406	18
+Triple sole canvas sneakers	86	0	f14892144_24345977	14892144	21
+Multiple-pocket military jacket	86	0	f19589869_44674287	19589869	8
+Surfing 7 graphic-print T-shirt	86	0	f20168765_50476126	20168765	0
+Tokyo oversize-sleeve T-shirt	86	0	f19590080_45809340	19590080	0
+Rear logo-patch swim shorts	86	0	f12655206_34944494	12655206	19
+Marine Communication cotton T-shirt	86	0	f20169560_50489858	20169560	0
+Buckle-fastening swim shorts	86	0	f20170473_50491725	20170473	19
+Basic straight-cut tank top	86	0	f17198252_39731320	17198252	0
+Terras De Aventura print T-shirt	86	0	f19589948_44673136	19589948	0
+Rose-print cotton T-shirt	86	17	f19587716_45308270	19587716	0
+Buckle-detail slip-on sneakers	86	0	f17988432_40996955	17988432	21
+ARPX Riva low-top sneakers	86	0	f20123086_50407949	20123086	21
+Logo print T-shirt	86	0	f18011206_41164138	18011206	0
+Surf Tucuns thigh-length swim shorts	86	0	f20168803_50491486	20168803	19
+Embroidered-pocket short-sleeved shirt	86	0	f20169586_50504076	20169586	2
+Crest-print cotton T-Shirt	86	0	f19588593_44624974	19588593	0
+AG low-top sneakers	86	0	f18315423_39390774	18315423	21
+Coroa logo-embroidered cotton T-shirt	86	0	f20169612_50488821	20169612	0
+Chest ASAP-print T-shirt	86	0	f19589947_44671222	19589947	0
+Stretch-denim skinny jeans	86	3	f19589930_45306662	19589930	13
+Vegan-print short-sleeved T-shirt	86	0	f19588534_44665092	19588534	0
+Pioneer Drifter Bermuda shorts	86	0	f20168771_50504790	20168771	18
+Low top sneakers	86	0	f13179089_23128985	13179089	21
+Reversible deck shorts	86	0	f18404581_39763417	18404581	18
+Trident cotton tank top	86	0	f20168709_50513481	20168709	0
+Mid-wash slim-fit jeans	86	0	f19588590_45306637	19588590	13
+Surf Retro Twin striped swim shorts	86	0	f20170439_50491653	20170439	19
+Logo-print linen T-shirt	86	0	f20169630_50488606	20169630	0
+Pocket cotton T-Shirt	86	0	f19589929_44625239	19589929	0
+Vintage Twinfins Go Faster cotton T-Shirt	86	0	f20169597_50505174	20169597	0
+Long-sleeved flax shirt	86	0	f19588629_45309087	19588629	2
+Tie-dye cotton T-shirt	86	0	f20169652_50476091	20169652	0
+Bold two-pocket denim jacket	86	3	f19590000_44623928	19590000	8
+Vintage Music Sessions cotton T-shirt	86	0	f20170358_50531714	20170358	0
+Geometric Ocre swim shorts	86	0	f20169707_50512504	20169707	19
+Mélange-effect cotton tank top	86	0	f20170353_51985970	20170353	0
+Zero plastico print T-shirt	86	0	f17191638_35283011	17191638	0
+Panelled leather sneakers	86	0	f13659516_21602416	13659516	21
+Three-pocket track pants	86	0	f19588676_44667583	19588676	17
+Embroidered short-sleeved shirt	86	0	f20168695_50505012	20168695	2
+Massambaba Bermuda swim shorts	86	0	f20168776_50513349	20168776	19
+Graphic 11 illustration-print T-shirt	86	0	f19587728_50069075	19587728	0
+Elasticated-waist track pants	86	0	f17986828_41022538	17986828	17
+Patch-detail button-up shirt	86	0	f19588640_45307521	19588640	2
+Created In Ipanema print T-shirt	86	0	f19587739_44678996	19587739	0
+V-neck long-sleeve shirt	86	0	f18404056_39765472	18404056	2
+All-over stripe-print shorts	86	0	f18402348_41477458	18402348	18
+Logo-print detail apron	86	0	f20140688_50253541	20140688	0
+Logo-patch low-rise swim trunks	86	0	f19589934_50264468	19589934	19
+Floral-print swim shorts	86	0	f17576489_36746576	17576489	19
+Quay New linen shorts	86	0	f20169649_51260599	20169649	18
+Tonal-panel low-top sneakers	86	0	f19590026_44681174	19590026	21
+Straight-leg bermuda shorts	86	0	f17257922_35433420	17257922	18
+Vintage Oceans cotton T-shirt	86	0	f20169593_50491286	20169593	0
+Surf-print cotton T-shirt	86	0	f20170365_50491787	20170365	0
+Roll-neck long-sleeved sweatshirt	86	0	f19588632_44679381	19588632	5
+Abstract-print drawstring swim shorts	86	0	f17267929_35743878	17267929	19
+Kite Icon logo-print T-shirt	86	0	f20169723_50491009	20169723	0
+Drop-crotch drawstring fastening trousers	86	0	f17986755_38240703	17986755	16
+Long-sleeved linen shirt	86	0	f20169739_50490803	20169739	2
+Chest patch-detail T-shirt	86	0	f18847475_41489612	18847475	0
+Blazon-print cotton polo shirt	86	0	f20168831_50487701	20168831	1
+Hybrid lace-up sneakers	86	0	f16490982_38354786	16490982	21
+T-shirt with front pocket	86	0	f13167841_14580672	13167841	0
+Drawstring-waistband cotton shorts	86	0	f20170387_50485973	20170387	18
+Zipped leather shoulder bag	86	0	f19589917_44673318	19589917	38
+Reversible textured jumper	86	0	f19589865_44655798	19589865	4
+All-over floral-print shorts	86	0	f18404089_41478131	18404089	18
+Piquet Sharp Brasão polo shirt	86	0	f14273896_20636904	14273896	1
+Sleeveless cotton tank top	86	0	f20168774_50491759	20168774	0
+Chest flap-pocket shirt	86	0	f19587748_44681113	19587748	2
+Canvas slip-on sneakers	86	0	f15594576_28371708	15594576	21
+Trkk logo-print T-shirt	86	0	f20168847_50490671	20168847	0
+Drawstring-waistband cropped trousers	86	0	f19587774_50263382	19587774	16
+Bossanova slip-on sneakers	86	0	f20169771_50531851	20169771	21
+Slim-fit sleeveless tank top	86	0	f14887925_24303157	14887925	0
+Floral Acqua-print drawstring swim shorts	86	0	f20170318_50628807	20170318	19
+Short-sleeve buttoned shirt	86	0	f18402327_39955409	18402327	2
+Pj Texture drawstring cotton shorts	86	0	f20168772_50627606	20168772	18
+Text-print round-neck T-shirt	86	0	f20123094_50068395	20123094	0
+Logo-print short-sleeve T-shirt	86	0	f18403540_39752513	18403540	0
+E-brigader cotton T-shirt	86	0	f20170419_50491218	20170419	0
+Drawstring straight-leg trousers	86	0	f19588544_44620324	19588544	17
+Brazilian Soul Capoeira T-shirt	86	0	f18847467_41495376	18847467	0
+Lace-up high-top sneakers	86	0	f17986845_40999697	17986845	21
+Tenis Soho Masc sneakers	86	0	f17196858_41167040	17196858	21
+Sneakers	86	0	f10733230_4183116	10733230	21
+Rustics E-Basics shorts	86	0	f14273393_20636889	14273393	18
+Contrasting-stripe detail T-shirt	86	0	f19588561_44672883	19588561	0
+Logo-embroidered tank top	86	0	f18404561_39763959	18404561	0
+Floral straight shorts	86	0	f14273421_34944498	14273421	18
+Hybrid Monochromatic low-top sneakers	86	0	f20169731_50514602	20169731	21
+Short-sleeved round-neck T-shirt	86	0	f19588616_44681222	19588616	0
+Ribbed long-sleeved T-Shirt	86	0	f19589920_44664951	19589920	0
+Over logo-print T-Shirt	86	0	f20169644_50514099	20169644	0
+Two-tone zipped-up jacket	86	0	f19587708_44668677	19587708	8
+Floral-print track shorts	86	0	f18028852_38195359	18028852	18
+Striped swim trunks	86	0	f12385151_11246340	12385151	18
+Tridente Box logo-print cotton tank top	86	0	f20170418_50487353	20170418	0
+Sleeveless round-neck T-shirt	86	0	f18404211_39720121	18404211	0
+Long-sleeve denim jacket	86	3	f18403771_39763747	18403771	8
+Utility Element short-sleeved shirt	86	0	f20169793_50503717	20169793	2
+Taj Bermuda swim shorts	86	0	f20170389_50513638	20170389	19
+Detachable-hood cotton military jacket	86	0	f19589969_50263089	19589969	8
+Panelled lace-up fastening sneakers	86	0	f19588645_44701161	19588645	21
+Urban Stripes Bermuda swim shorts	86	0	f20169719_50512205	20169719	19
+E-Basics leather slides	86	0	f20169679_51503934	20169679	26
+Knee-length drawstring surf shorts	86	0	f18403428_42444433	18403428	19
+Logo-print detail T-shirt	86	0	f19588605_44696532	19588605	5
+Branded heel-counter lace-up sneakers	86	0	f19589965_44654911	19589965	21
+Blithe cotton chino shorts	86	0	f21107029_51475682	21107029	18
+Zip-up long-sleeve jacket	86	0	f18402363_39714595	18402363	8
+Branch-print elasticated swim-shorts	86	0	f18404040_39953281	18404040	19
+Yogue crew-neck T-shirt	86	0	f20170478_51260768	20170478	0
+All-over floral-print shirt	86	0	f19589832_44673739	19589832	2
+Front zip-fastening knit cardigan	86	0	f19589935_44668505	19589935	4
+Vintage Guitar Colors graphic-print T-Shirt	86	0	f20169579_50511939	20169579	0
+Double Tropicalia short-sleeve T-shirt	86	0	f20169671_50490711	20169671	0
+Animal-print short-sleeved shirt	86	0	f19589957_44664905	19589957	2
+Patch-pocket cotton T-shirt	86	0	f20169633_50486434	20169633	0
+Striped track shorts	86	0	f17986908_38141555	17986908	18
+Soho Bossanova juta Eco sneakers	86	0	f16492959_33389023	16492959	21
+Aquaone Flex swim shorts	86	0	f20169594_51485983	20169594	19
+Tailored Bermuda shorts	86	0	f20168862_50505283	20168862	18
+Check-print long-sleeve shirt	86	0	f18402320_39742846	18402320	2
+Stripe-print buttoned shirt	86	0	f19587783_44623952	19587783	2
+Logo-tag swim shorts	86	0	f19588673_44623444	19588673	19
+Rolled-trim long-sleeved T-shirt	86	0	f20170420_50491593	20170420	0
+Flap-pocket cotton-blend shorts	86	0	f18402380_42445562	18402380	18
+Rear logo-detail shorts	86	0	f18404009_41476621	18404009	18
+Ribbed knit T-shirt	86	0	f19588589_44679397	19588589	0
+Tropicalism-print cotton T-shirt	86	0	f20170393_50489607	20170393	0
+Vintage Tail Boards photograph-print T-Shirt	86	0	f20169598_50504907	20169598	0
+Camouflage logo-print T-shirt	86	0	f19589843_44672445	19589843	0
+Super Light backpack	86	0	f20168860_50526526	20168860	38
+Logo patch T-shirt	86	0	f18136819_41173088	18136819	0
+Mid-rise straight-leg jeans	86	0	f18404025_51147773	18404025	13
+Check-print long-sleeved shirt	86	0	f19587698_44624717	19587698	2
+Multi-pocket V-neck gilet	86	13	f17987415_38188319	17987415	12
+Yogue long-sleeved T-shirt	86	0	f20168797_50491305	20168797	0
+Stone Kite Trace graphic-print cotton T-shirt	86	1	f20169626_50488159	20169626	0
+Embroidered-crown cotton T-shirt	86	0	f20168795_50491735	20168795	0
+Colour-block print surf shorts	86	0	f18404063_42447437	18404063	19
+Banana Pop illustration-print T-Shirt	86	0	f20169681_50504970	20169681	0
+Trkk graphic-print cotton T-shirt	86	0	f20168756_50491047	20168756	0
+Botanical-print swim shorts	86	0	f19589971_44656039	19589971	19
+Coloured-Squares cotton T-shirt	86	0	f20170384_50500382	20170384	0
+Vintage 67-69 cotton T-Shirt	86	0	f20169553_50505376	20169553	0
+Mesh knee-length shorts	86	0	f17987543_38155793	17987543	18
+ARPX Knit low-top sneakers	86	0	f20168825_50515281	20168825	21
+Short-sleeved button-down shirt	86	0	f18849038_41636470	18849038	2
+Film-tape print T-shirt	86	0	f19589910_44625168	19589910	0
+Faded-effect cotton T-shirt	86	0	f20170348_50487966	20170348	0
+Stone Samba crew-neck cotton T-shirt	86	1	f21107024_51470015	21107024	0
+Striped shorts	86	0	f10793781_3860848	10793781	18
+Straight-leg trousers	86	0	f19588563_50405798	19588563	16
+Logo-print t-shirt	86	0	f17986889_38164624	17986889	0
+Hooded lightweight jacket	86	0	f18521139_41173953	18521139	8
+Trident-print short-sleeved T-shirt	86	0	f18404291_42448073	18404291	0
+Motif-print long-sleeve sweatshirt	86	0	f19589875_45159924	19589875	5
+Flap pockets shirt	86	0	f14273366_20699230	14273366	2
+Amazon Focus graphic-print T-Shirt	86	0	f20169614_50513816	20169614	0
+Stone Flag Diving cotton T-shirt	86	1	f20170360_50527805	20170360	0
+Asymmetric cotton T-Shirt	86	0	f20168815_50513725	20168815	0
+Cotton vest T-shirt	86	0	f18404146_39954748	18404146	0
+Logo-patch cotton T-shirt	86	0	f19587707_45322178	19587707	0
+Colour-block panelled sneakers	86	0	f17987427_46670919	17987427	21
+Drawstring-waist cotton straight trousers	86	0	f19587765_44625362	19587765	16
+Graphic-print cotton vest	86	0	f19588540_44623853	19588540	0
+Slogan-print T-shirt	86	0	f18404154_39718704	18404154	0
+Reforest-print detail T-shirt	86	0	f18849070_41478455	18849070	0
+Coqueiros palm-tree print cotton T-shirt	86	0	f20169607_50503540	20169607	0
+V-neck short-sleeve shitt	86	0	f18402617_39739714	18402617	2
+All-over floral print swim shorts	86	0	f17202682_35283019	17202682	19
+Two-pocket cotton-blend shirt	86	0	f19589963_44623808	19589963	2
+Double Old cotton T-shirt	86	0	f20170332_50501008	20170332	0
+Logo-print sleeve sweatshirt	86	0	f19589995_44692537	19589995	5
+Stripe-print detail swim shorts	86	0	f18847491_41628550	18847491	19
+Single-breasted blazer	86	0	f18402626_39732354	18402626	10
+Tie dye-print swimming trunks	86	0	f20170477_50491783	20170477	19
+Surf Gili thigh-length swim shorts	86	0	f20168741_50491470	20168741	19
+Text print T-shirt	86	0	f18011190_41173757	18011190	0
+Logo-print short-sleeved T-shirt	86	0	f19589924_44680084	19589924	0
+Buttoned bermuda shorts	86	0	f12385121_11246287	12385121	18
+Detachable hood twill jacket	86	0	f19587763_45317288	19587763	8
+Pocket short-sleeved shirt	86	0	f19588536_44690627	19588536	2
+Lace-up low-top sneakers	86	0	f18404139_40091743	18404139	21
+Carnaval-print detail T-shirt	86	0	f18847455_41493627	18847455	0
+Riva two-tone swim shorts	86	0	f20170470_50501257	20170470	19
+Tropicalia Stripes Bermuda swim shorts	86	0	f20169608_50491342	20169608	19
+Drawstring-fastening detail shorts	86	0	f18402433_41635743	18402433	18
+Abstract-print short-sleeved shirt	86	0	f19588566_44700569	19588566	2
+Touch Yoke long-sleeve shirt	86	0	f20170428_51984793	20170428	2
+Straight-leg track pants	86	0	f18404034_39720023	18404034	17
+Leopard-print track shorts	86	0	f17987553_38219241	17987553	18
+Eco Blend E-Basics II tank top	86	0	f15589676_28459375	15589676	0
+Save Your Lifestyle print T-shirt	86	0	f19590040_44664114	19590040	0
+Chest logo-print T-shirt	86	0	f19588633_44656000	19588633	0
+Over Tropical Stripes cotton T-Shirt	86	0	f20168760_50504886	20168760	0
+Wide-leg concealed-fastening trousers	86	0	f19587821_50254250	19587821	16
+Graphic-print drawstring hoodie	86	0	f19587770_44675534	19587770	6
+Elasticated-waist cycling shorts	86	0	f18091908_38940049	18091908	18
+Panelled sneakers	86	0	f11648039_7618743	11648039	21
+Linene Classic shirt	86	0	f14888019_27857578	14888019	2
+Buttoned cotton waistcoat	86	0	f17987468_38219208	17987468	12
+Short-sleeve polo shirt	86	0	f17987478_41023691	17987478	1
+Colour-block leather trainers	86	0	f18138118_38587339	18138118	21
+Long t-shirt	86	0	f11669716_7737413	11669716	0
+Plain shirt	86	0	f13167306_18754967	13167306	2
+Striped logo-print swimming trunks	86	0	f18404544_41150564	18404544	19
+Quilted logo-patch shoulder bag	86	0	f19587814_44664746	19587814	38
+Graphic print T-shirt	86	0	f17986884_41177151	17986884	0
+Reptile-print swim-shorts	86	0	f17988414_39394450	17988414	19
+Tropicalia linen over shirt	86	0	f20170374_50476499	20170374	2
+Logo colour-block sneakers	86	0	f17987493_39417021	17987493	21
+ASAP Oceans print T-shirt	86	0	f18848263_41492035	18848263	0
+Palm tree print T-shirt	86	0	f18404118_41155200	18404118	0
+Diving graphic-print T-shirt	86	0	f20170385_50487605	20170385	0
+Wide-leg denim jeans	86	3	f18404004_42448089	18404004	13
+Polo shirt	86	0	f13654822_16969247	13654822	1
+Tropicalia panelled-design shirt	86	0	f20168728_50488555	20168728	2
+Oceans cotton tank-top	86	0	f20168725_50503402	20168725	0
+Logo-print long-sleeved T-Shirt	86	0	f19589896_44621808	19589896	0
+Round-neck sleeveless tank top	86	0	f19589838_44662855	19589838	0
+Stripe-detail drawstring swim shorts	86	0	f18402306_50628791	18402306	19
+Patch-pocket short-sleeved shirt	86	0	f20170468_50500754	20170468	2
+Chenille-texture short-sleeved shirt	86	0	f17190682_35417151	17190682	2
+Cotton-blend tank top	86	0	f19589915_45307237	19589915	0
+Patch-pocket denim shorts	86	3	f18404541_42445463	18404541	18
+Palm-tree print tank top	86	0	f20168778_50491684	20168778	0
+Drawstring deck shorts	86	0	f18091909_39403645	18091909	18
+Quilted zip-fastening bomber jacket	86	0	f19588615_50407756	19588615	8
+Crest-motif cotton polo shirt	86	0	f19587720_44666630	19587720	1
+Contrasting pull-tab high-top sneakers	86	0	f19587830_44660974	19587830	21
+Mid-rise straight-leg cotton shorts	86	0	f21108011_51489571	21108011	18
+Short-sleeve button shirt	86	0	f18404027_41173018	18404027	2
+Stripe-print design belt	86	0	f18404537_41537815	18404537	29
+Landscape-print T-shirt	86	0	f20169557_50490730	20169557	0
+Over Echor striped bermuda shorts	86	0	f20168762_50627381	20168762	18
+Round-neck short-sleeved T-shirt	86	0	f19589912_44625436	19589912	0
+Jersey cotton hoodie	86	0	f19589852_44695218	19589852	6
+Contrast-trim cotton T-Shirt	86	0	f19588650_44653964	19588650	0
+Cotton T-shirt	86	0	f14891604_24353755	14891604	0
+Ipanema-print cotton T-shirt	86	0	f20168717_50491034	20168717	0
+Textured-effect cotton shirt	86	0	f20168784_50491566	20168784	2
+Change Starts With Your Choices T-shirt	86	0	f19589842_44678575	19589842	0
+Coconut Tree swim shorts	86	0	f20168801_50513193	20168801	19
+Stone Since 1989 cotton T-Shirt	86	1	f20169694_50514368	20169694	0
+Tie-dye drawstring swim shorts	86	0	f20168718_50628828	20168718	19
+Floral print thigh-length swim shorts	86	0	f20169601_50489012	20169601	19
+Leather buckle belt	86	0	f15594588_35945542	15594588	29
+Elasticated-waist swim-shorts	86	0	f18404014_39965472	18404014	19
+Sanur swim shorts	86	0	f20170397_50513011	20170397	19
+Tropicalia linen trousers	86	0	f20168686_51251042	20168686	16
+Flower-patch cotton hoodie	86	0	f19590050_44689438	19590050	6
+Grid-print short-sleeved shirt	86	0	f19587696_44686915	19587696	2
+Organic Rough Planet Rebalance T-shirt	86	0	f16445117_33196847	16445117	0
+Floral-print cotton T-Shirt	86	0	f19588545_44623520	19588545	0
+Two-tone design shorts	86	0	f18404517_41476751	18404517	18
+Knit Light E-Fabrics shorts	86	0	f15594527_28430149	15594527	18
+Lona logo-stamp sneakers	86	0	f20170476_50503154	20170476	21
+Rive stripe-print swim shorts	86	0	f19588637_44657134	19588637	19
+Raw-edge cotton T-Shirt	86	0	f19588538_44624942	19588538	0
+Tapered drawstring-waist trousers	86	0	f18030443_39393497	18030443	17
+Crown-print detail T-shirt	86	0	f18847485_41498854	18847485	0
+Eco Rustic sweatpants	86	0	f12649041_16963055	12649041	17
+Fine-knit round-neck jumper	86	0	f19587722_44685999	19587722	4
+Padded-ankle high-top sneakers	86	0	f19588682_44696928	19588682	21
+Drawstring straight-leg trousers	86	0	f20168678_50528773	20168678	16
+Short sleeve shirt	86	0	f18402371_39740635	18402371	2
+Lisa sleeveless tank top	86	0	f20169748_50502448	20169748	0
+Amazon Guardians cotton T-shirt	86	0	f20169578_50501155	20169578	0
+Short-sleeved cotton polo shirt	86	0	f19589978_44624689	19589978	1
+Stretch-design leggings	86	0	f18137466_39382992	18137466	16
+Chest patch-pocket shirt	86	0	f19588642_44668346	19588642	2
+Rainbow-print surf shorts	86	0	f18404029_42444282	18404029	19
+Jardins Tropicais cotton T-shirt	86	0	f19588543_50068874	19588543	0
+Platform-sole high-top sneakers	86	0	f19587792_44655772	19587792	21
+Abstract-print Bermuda shorts	86	0	f19589888_44624178	19589888	18
+Slip-on round-toe sneakers	86	0	f19588651_44692971	19588651	21
+Palm Bermuda swim shorts	86	0	f20170333_50512689	20170333	19
+Logo-print chest pocket T-shirt	86	0	f17986756_38162904	17986756	0
+Side touch-strap sneakers	86	0	f19589938_44691353	19589938	21
+Bossanova nobuck trainers	86	0	f16491659_33386699	16491659	21
+Cotton drawstring-fastening trousers	86	0	f18402606_39967719	18402606	17
+Flower-print cotton T-shirt	86	0	f18404278_39969112	18404278	0
+Calca slim-cut washed-effect jeans	86	0	f16434557_39439066	16434557	13
+Logo-print Music T-shirt	86	0	f19589872_44621732	19589872	0
+Textured leather bi-fold wallet	86	0	f12388785_41172503	12388785	39
+Toucan-print cotton T-shirt	86	0	f20170367_50499453	20170367	0
+Logo-print padded jacket	86	0	f19588621_44624591	19588621	8
+Plano Geral cotton T-shirt	86	0	f19588602_50069005	19588602	0
+Cotton flower-print shirt	86	0	f18404028_39967864	18404028	2
+Camouflage-print cotton hoodie	86	0	f19589871_44624908	19589871	6
+Surfing 7 cotton T-shirt	86	0	f20169611_50487135	20169611	0
+Stone 'Inspired By The Ocean' T-shirt	86	1	f20168704_50501525	20168704	0
+Trkk ripstop shirt jacket	86	0	f20170361_51481321	20170361	8
+Three-pocket swim shorts	86	0	f19587846_44620054	19587846	19
+Coconut Trees Bermuda swim shorts	86	0	f20169602_50501769	20169602	19
+Long sleeves Visual Linen Yoke top	86	0	f12103025_9864298	12103025	0
+Long sleeved linen top	86	0	f13167326_14594154	13167326	2
+Straight jeans	86	0	f13167290_14575929	13167290	13
+Small logo-print shoulder bag	86	0	f19589962_44680237	19589962	38
+Two-tone surf shorts	86	0	f20168697_50505260	20168697	19
+Rough Sk8 Commuting mélange-effect cotton T-shirt	86	0	f21108012_51475524	21108012	0
+Logo-print low-rise swim trunks	86	0	f20170395_51795486	20170395	19
+Leather E-Basics flip flops	86	0	f15594583_28422225	15594583	26
+Low-top lace-up sneakers	86	0	f17480477_36343653	17480477	21
+Lightweight zip-up backpack	86	0	f18404072_45320172	18404072	38
+Graphic-print cotton shorts	86	0	f20123092_50407833	20123092	18
+Slim-fit shirt	86	0	f12385198_11246378	12385198	2
+Samba-print detail T-shirt	86	0	f18847443_41635737	18847443	0
+Reversible ASAP-print hooded jacket	86	0	f20123102_50253704	20123102	6
+Floral-print cotton shirt	86	0	f19589913_44680151	19589913	2
+Flower Power cotton-blend T-shirt	86	0	f20168750_50502180	20168750	0
+Vintage Record-Label cotton T-shirt	86	0	f20170321_50527366	20170321	0
+Drawstring bermuda swim shorts	86	0	f20170369_50513315	20170369	19
+Yogi sleeveless cut-off tank top	86	0	f20170379_50502118	20170379	0
+Slim-cut cotton jeans	86	0	f19590013_50253896	19590013	13
+Palm-tree print hoodie	86	0	f19589966_44694890	19589966	6
+Rear embroidered-detail shirt	86	0	f19587723_44677354	19587723	2
+V-neck long-sleeved shirt	86	0	f20170392_50505062	20170392	2
+Whale-print detail T-shirt	86	0	f18847453_41487281	18847453	0
+Logo-print detail bucket hat	86	0	f19588681_44693469	19588681	28
+Garment-dyed scoop-neck tank top	86	0	f18404547_50627875	18404547	0
+Drawstring-fastening swim-shorts	86	0	f17986763_39403769	17986763	19
+Frayed-edge low top sneakers	86	0	f17988422_38354895	17988422	21
+Slogan crew-neck T-shirt	86	0	f17987475_38164643	17987475	0
+Used Uki cotton T-shirt	86	0	f20168748_50504948	20168748	0
+Leaf-print cargo shorts	86	0	f20169713_51110479	20169713	18
+Floral-print cotton cargo shorts	86	0	f21107021_51489615	21107021	18
+Bossa Nova sneakers	86	0	f12655625_23129057	12655625	21
+Graphic-print T-shirt	86	0	f19588614_45809339	19588614	0
+Front zip-fastening cardigan	86	0	f19589853_44678802	19589853	4
+Side-stripe swim trunks	86	0	f19588585_45321755	19588585	19
+Scoop-neck tank top	86	0	f19590006_50406098	19590006	0
+Asymmetric-hem soft-cotton jumper	86	0	f20168757_50505214	20168757	4
+Flap-pockets trucker jacket	86	0	f19587829_44623968	19587829	8
+Tree-print detail T-shirt	86	0	f19587747_44679120	19587747	0
+Flower-print swim-shorts	86	0	f18402395_39967959	18402395	19
+Crumple long-sleeve cotton shirt	86	0	f20170388_51983737	20170388	2
+Soho Sections low-top sneakers	86	0	f20169692_50514917	20169692	21
+Brazilian Soul cotton T-shirt	86	0	f20168724_50526150	20168724	0
+Contrast short-sleeved shirt	86	0	f20168782_50505140	20168782	2
+Tie-dye print cotton T-shirt	86	0	f19589880_50252585	19589880	0
+Stripe-print drawstring-waist deck shorts	86	0	f17192670_35744757	17192670	18
+Surf-sketch print T-shirt	86	0	f20170400_50491252	20170400	0
+Made In Brazil low top sneakers	86	0	f17190739_36738606	17190739	21
+Elasticated-waistband straight-leg trousers	86	0	f19590030_44663949	19590030	16
+Dark-wash slim-cut jeans	86	0	f17987460_39395273	17987460	13
+Knitted Bermuda shorts	86	0	f19588655_44661648	19588655	18
+Samba print short-sleeve T-shirt	86	0	f17987463_38220429	17987463	0
+Rose-print jersey T-shirt	86	17	f19589907_45308135	19589907	0
+Hybrid Tennis sneakers	86	0	f14892125_24344925	14892125	21
+Slogan-print raglan T-shirt	86	0	f17987531_38599699	17987531	0
+Stoned long-sleeved shirt	86	0	f20169672_50501858	20169672	2
+Overcut denim jacket	86	3	f20169590_51489592	20169590	8
+Basic short-sleeved T-shirt	86	0	f19588617_44678918	19588617	0
+Single-breasted shirt jacket	86	0	f19589932_44691342	19589932	10
+Linen shirt	86	0	f13167328_15461859	13167328	2
+Long-sleeved cotton T-Shirt	86	0	f19588529_44666100	19588529	0
+Graphic-print slim-cut trousers	86	0	f19588685_50406192	19588685	16
+Logo colour-block ankle socks	86	0	f18028873_39453866	18028873	35
+Abstract-print drawstring surf shorts	86	0	f18402315_42442574	18402315	19
+Contrasting-waistband jersey trousers	86	0	f19587740_44672820	19587740	16
+Comfort Paper cotton trousers	86	0	f14887991_35281850	14887991	16
+Vintage Guitar Draw T-shirt	86	0	f16438309_33435408	16438309	0
+Capoeira-print cotton T-shirt	86	0	f20169661_50491638	20169661	0
+Side stripes trunks	86	0	f12681157_12405500	12681157	19
+Stone palm tree-print cotton T-shirt	86	1	f20169574_50501390	20169574	0
+Sleeveless cotton vest-top	86	0	f18403779_39955248	18403779	0
+Drawstring-waist jersey shorts	86	0	f19587782_44655861	19587782	18
+Slogan print short-sleeve T-shirt	86	0	f17986888_38219179	17986888	0
+Pocket long-sleeved T-Shirt	86	0	f19588565_44664251	19588565	0
+Embroidered-rose detail sock pack	86	17	f18442109_41520430	18442109	35
+Waikiki Bermuda swim shorts	86	0	f20169685_50514561	20169685	19
+Tailored-cut trousers	86	0	f15589614_36691977	15589614	14
+Riva lona sneakers	86	0	f15594578_28423364	15594578	24
+'Cause Life Is An Endless Experience T-shirt	86	0	f19588609_44670871	19588609	0
+Logo-print sock pack	86	0	f18442110_41525040	18442110	35
+Cotton chino shorts	86	0	f17988478_39389706	17988478	18
+Round-neck long-sleeve T-shirt	86	0	f18402303_39741888	18402303	0
+Ribbed Yogue sleeveless tank top	86	0	f20169673_50504203	20169673	0
+Hybrid Laces leather sneakers	86	0	f14253725_20760905	14253725	21
+E-Basics II T-shirt	86	0	f14891642_24308493	14891642	0
+Boardwalk swim shorts	86	0	f20169555_50512804	20169555	19
+Long-sleeves cotton T-shirt	86	0	f19587743_45284031	19587743	0
+Arpx Garden slip-on sneakers	86	0	f20170480_50515518	20170480	21
+Two-tone cargo-pocket swim shorts	86	0	f20169642_50490583	20169642	19
+Aquaone thigh-length swim shorts	86	0	f20168755_50491404	20168755	19
+Floral-print cotton shorts	86	0	f17987487_51489602	17987487	18
+Gradient-effect swim trunks	86	0	f19589900_50264790	19589900	19
+Logo-print jersey T-shirt	86	0	f19589944_45305991	19589944	0
+Stud-embellished design belt	86	0	f19589926_44681155	19589926	29
+Long-sleeved textured shirt	86	0	f19589863_44700815	19589863	2
+Brasão print T-shirt	86	0	f14268671_20642593	14268671	0
+Vintage Afro Samba cotton T-shirt	86	0	f20169563_50526785	20169563	0
+Palm tree-print thigh-length swim shorts	86	0	f20168786_50491620	20168786	19
+Tridente cotton tank top	86	0	f20169797_50490979	20169797	0
+Logo-patch swim-shorts	86	0	f18010269_39402404	18010269	19
+Palm tree-print T-shirt	86	0	f18404065_42446054	18404065	0
+Sunga Volcano swim trunks	86	0	f20169678_50525791	20169678	19
+Chest patch pocket shirt	86	0	f17200021_35281971	17200021	2
+Pet Oceans cotton T-shirt	86	0	f20168749_50529836	20168749	0
+Sketch-print cotton T-shirt	86	0	f19588539_45307729	19588539	0
+Oil Blush casual shorts	86	0	f15594484_34946148	15594484	18
+Short-sleeve linen shirt	86	0	f20170485_51979683	20170485	2
+Drawstring-waist track pants	86	0	f18403766_39720108	18403766	17
+Tapered linen trousers	86	0	f17988477_39383002	17988477	16
+Arpx slip-on sneakers	86	0	f17192722_37131518	17192722	21
+Check-print shorts	86	0	f17987539_39404296	17987539	18
+Chest pocket t-shirt	86	0	f13167840_14580667	13167840	0
+Cotton long-sleeve shirt	86	0	f18403424_39957365	18403424	2
+Colour-block floral-print surf shorts	86	0	f18404003_42441908	18404003	19
+Chest logo-print padded vest	86	0	f19589841_44665265	19589841	12
+Botanical-print cotton T-Shirt	86	0	f19589988_44673721	19589988	0
+E-brigade print T-shirt	86	0	f19588688_44665368	19588688	0
+Graphic-print raw-cut T-shirt	86	0	f18402469_41150609	18402469	0
+Basic tailored shorts	86	0	f20169766_51112563	20169766	18
+Regata sleeveless tank top	86	0	f20170501_50503982	20170501	0
+Lightweight straight-leg trousers	86	0	f14887983_24354825	14887983	16
+E-Basics long-sleeved T-shirt	86	0	f20168863_51261135	20168863	0
+Floral Acqua swim shorts	86	0	f20169623_50512986	20169623	19
+Contrasting-stitch detail T-shirt	86	0	f20170394_50490767	20170394	0
+We Are Nature cotton T-shirt	86	0	f20169651_50513622	20169651	0
+Embossed-logo sole sneakers	86	0	f18847431_44679274	18847431	21
+Three-pocket cotton shorts	86	0	f19587836_44673119	19587836	18
+Short-sleeved linen-blend shirt	86	0	f17190677_36746028	17190677	2
+Strong samba axe T-shirt	86	0	f17192713_36747641	17192713	0
+Butterfly-print drawstring-waist swim shorts	86	0	f17192668_35743814	17192668	18
+Two-tone panel shorts	86	0	f19587815_44675081	19587815	18
+Concealed-fastening straight-leg trousers	86	0	f20168759_50490597	20168759	16
+Heel-counter low-top sneakers	86	0	f19589985_44655745	19589985	21
+Two-tone design bermuda shorts	86	0	f18403796_39714290	18403796	18
+Banana-print cotton T-shirt	86	0	f20169629_50491186	20169629	0
+Eyelet panelled swimming trunks	86	0	f15617082_28822211	15617082	19
+Loose-fit drawstring track pants	86	0	f19589972_45309115	19589972	17
+Pure Longboard graphic-print T-shirt	86	0	f20168713_50491069	20168713	0
+Side pockets shorts	86	0	f17986918_38143093	17986918	18
+Swirl-print drawstring surf shorts	86	0	f18404031_42441458	18404031	19
+Jersey pocket T-Shirt	86	0	f19588611_44625228	19588611	0
+Bicycle-print short-sleeve T-shirt	86	0	f18011185_40993401	18011185	0
+Graphic-print jersey T-shirt	86	0	f19589885_45284043	19589885	0
+Long-sleeve cotton blend utility shirt	86	0	f20170453_51971934	20170453	2
+Cut-out touch-strap sneakers	86	0	f18402309_40095001	18402309	21
+Graphic-print short-sleeved shirt	86	0	f19589918_44678872	19589918	2
+Floral-print Bermuda shorts	86	0	f18402383_39727293	18402383	18
+Foldover multi-pocket backpack	86	13	f18403763_41170758	18403763	38
+Round-neck shortsleeved T-shirt	86	0	f18848264_41498184	18848264	0
+Slogan-print cotton tote bag	86	0	f20169561_51721604	20169561	38
+Waikiki-print drawstring swim shorts	86	0	f18404008_50628780	18404008	19
+Vintage Samba mélange-effect cotton T-shirt	86	0	f21104989_51489607	21104989	0
+Colour-block panelled surf shorts	86	0	f18402351_42446002	18402351	19
+Marine-print drawstring surf shorts	86	0	f18402375_42442843	18402375	19
+Motif-print short-sleeve T-shirt	86	0	f19589857_45159930	19589857	0
+Vintage Bike cotton T-shirt	86	0	f20169596_50503794	20169596	0
+Botanical-print pocket shirt	86	0	f19587694_44623609	19587694	2
+Stone Morro 2 Irmaos cotton T-Shirt	86	1	f20169609_50505181	20169609	0
+Two-tone slip-on sneakers	86	0	f19589943_44696359	19589943	21
+Stone Brazilian Soul cotton T-shirt	86	1	f20168740_50491778	20168740	0
+Amazonia graphic-print T-Shirt	86	0	f20169665_50513711	20169665	0

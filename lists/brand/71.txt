@@ -1,0 +1,785 @@
+Structured Straight Non-Stretch Jeans	71	3	g0057/764/673/cn57764673.jpg		13
+Structured Straight Non-Stretch Jeans	71	2	g0060/644/796/cn60644796.jpg		13
+Tapered Jogger Sweatpants	71	3	g0053/834/239/cn53834239.jpg		17
+Tapered Jogger Sweatpants	71	2	g0053/757/016/cn53757016.jpg		17
+Tapered Jogger Sweatpants	71	9	g0052/450/624/cn52450624.jpg		17
+Tapered Jogger Sweatpants	71	1	g0052/450/620/cn52450620.jpg		17
+Long-Sleeve Textured Camp Shirt	71	1	g0064/389/039/cn64389039.jpg		2
+Long-Sleeve Textured Camp Shirt	71	19	g0064/478/623/cn64478623.jpg		2
+Athletic Taper Jeans	71	3	g0056/137/080/cn56137080.jpg		13
+Athletic Taper Jeans	71	1	g0054/572/177/cn54572177.jpg		13
+Athletic Taper Jeans	71	2	g0052/539/990/cn52539990.jpg		13
+Classic Fit Everyday Oxford Shirt	71	3	g0060/620/460/cn60620460.jpg		2
+Classic Fit Everyday Oxford Shirt	71	19	g0063/775/858/cn63775858.jpg		2
+Classic Fit Everyday Oxford Shirt	71	16	g0063/108/696/cn63108696.jpg		2
+Classic Fit Everyday Oxford Shirt	71	4	g0063/239/636/cn63239636.jpg		2
+Classic Fit Everyday Oxford Shirt	71	8	g0063/925/922/cn63925922.jpg		2
+Classic Fit Everyday Oxford Shirt	71	22	g0063/105/308/cn63105308.jpg		2
+Classic Fit Everyday Oxford Shirt	71	2	g0060/620/522/cn60620522.jpg		2
+Rotation Popover Hoodie	71	2	g0052/597/669/cn52597669.jpg		6
+Rotation Popover Hoodie	71	1	g0064/286/817/cn64286817.jpg		6
+Rotation Popover Hoodie	71	3	g0064/247/667/cn64247667.jpg		6
+Rotation Popover Hoodie	71	19	g0064/295/296/cn64295296.jpg		6
+Rotation Popover Hoodie	71	8	g0064/355/975/cn64355975.jpg		6
+Rotation Popover Hoodie	71	4	g0063/812/929/cn63812929.jpg		6
+Rotation Popover Hoodie	71	18	g0063/325/521/cn63325521.jpg		6
+Rotation Popover Hoodie	71	23	g0062/758/279/cn62758279.jpg		6
+Rotation Popover Hoodie	71	22	g0063/005/887/cn63005887.jpg		6
+Structured Loose Non-Stretch Jeans	71	2	g0063/214/066/cn63214066.jpg		13
+Structured Loose Non-Stretch Jeans	71	3	g0061/840/515/cn61840515.jpg		13
+2000s Super Baggy Jeans	71	2	g0063/582/633/cn63582633.jpg		13
+2000s Super Baggy Jeans	71	3	g0064/051/735/cn64051735.jpg		13
+Graphic Rotation Sweatshirt	71	2	g0052/462/557/cn52462557.jpg		5
+Graphic Rotation Sweatshirt	71	1	g0064/211/275/cn64211275.jpg		5
+Graphic Rotation Sweatshirt	71	8	g0064/309/054/cn64309054.jpg		5
+Graphic Rotation Sweatshirt	71	22	g0057/487/421/cn57487421.jpg		5
+Graphic Rotation Sweatshirt	71	3	g0053/724/670/cn53724670.jpg		5
+Graphic Rotation Sweatshirt	71	9	g0052/462/391/cn52462391.jpg		5
+Denim Chore Jacket	71	3	g0064/353/664/cn64353664.jpg		8
+Denim Chore Jacket	71	8	g0064/383/947/cn64383947.jpg		8
+Denim Chore Jacket	71	4	g0064/383/936/cn64383936.jpg		8
+Loose Built-In Flex Jeans	71	3	g0060/451/938/cn60451938.jpg		13
+Loose Built-In Flex Jeans	71	2	g0061/840/493/cn61840493.jpg		13
+Loose Built-In Flex Jeans	71	9	g0056/634/284/cn56634284.jpg		13
+Long-Sleeve Linen-Blend Sweater	71	4	g0064/452/087/cn64452087.jpg		4
+Long-Sleeve Linen-Blend Sweater	71	23	g0064/452/058/cn64452058.jpg		4
+Sherpa-Lined Full-Zip Hoodie	71	9	g0064/213/154/cn64213154.jpg		7
+Sherpa-Lined Full-Zip Hoodie	71	8	g0063/928/929/cn63928929.jpg		7
+Sherpa-Lined Full-Zip Hoodie	71	2	g0063/816/885/cn63816885.jpg		7
+Sherpa Quarter Zip	71	2	g0063/240/674/cn63240674.jpg		7
+Sherpa Quarter Zip	71	9	g0063/776/587/cn63776587.jpg		7
+Sherpa Quarter Zip	71	4	g0063/954/897/cn63954897.jpg		7
+Sherpa Quarter Zip	71	3	g0063/549/877/cn63549877.jpg		7
+Sherpa Quarter Zip	71	16	g0063/234/886/cn63234886.jpg		7
+Crew-Neck Waffle T-Shirt	71	22	g0063/229/474/cn63229474.jpg		0
+Crew-Neck Waffle T-Shirt	71	23	g0063/972/435/cn63972435.jpg		0
+Crew-Neck Waffle T-Shirt	71	3	g0064/138/238/cn64138238.jpg		0
+Crew-Neck Waffle T-Shirt	71	8	g0064/295/378/cn64295378.jpg		0
+Crew-Neck Waffle T-Shirt	71	9	g0064/332/110/cn64332110.jpg		0
+Crew-Neck Waffle T-Shirt	71	4	g0064/002/840/cn64002840.jpg		0
+Crew-Neck Waffle T-Shirt	71	19	g0063/771/258/cn63771258.jpg		0
+Crew-Neck Waffle T-Shirt	71	2	g0063/241/175/cn63241175.jpg		0
+90s Straight Jeans	71	3	g0064/248/892/cn64248892.jpg		13
+90s Loose Canvas Workwear Pants	71	8	g0063/236/378/cn63236378.jpg		16
+90s Loose Canvas Workwear Pants	71	4	g0063/240/540/cn63240540.jpg		16
+90s Loose Canvas Workwear Pants	71	2	g0063/240/548/cn63240548.jpg		16
+Slim Tech Ultimate 4.0 Chino Pants	71	1	g0063/582/171/cn63582171.jpg		14
+Slim Tech Ultimate 4.0 Chino Pants	71	8	g0064/324/320/cn64324320.jpg		14
+Slim Tech Ultimate 4.0 Chino Pants	71	9	g0061/212/605/cn61212605.jpg		14
+Slim Tech Ultimate 4.0 Chino Pants	71	2	g0057/777/315/cn57777315.jpg		14
+Slim Tech Ultimate 4.0 Chino Pants	71	4	g0057/777/317/cn57777317.jpg		14
+Slim Tech Ultimate 4.0 Chino Pants	71	3	g0057/515/078/cn57515078.jpg		14
+Water-Resistant Insulated Bomber Jacket	71	4	g0063/116/621/cn63116621.jpg		20
+Water-Resistant Insulated Bomber Jacket	71	2	g0063/045/732/cn63045732.jpg		20
+Water-Resistant Zip Bomber Jacket	71	2	g0053/972/720/cn53972720.jpg		8
+Water-Resistant Zip Bomber Jacket	71	8	g0064/626/978/cn64626978.jpg		8
+Modern Jogger 2.0	71	4	g0059/532/918/cn59532918.jpg		17
+Modern Jogger 2.0	71	3	g0059/474/350/cn59474350.jpg		17
+Modern Jogger 2.0	71	9	g0060/142/725/cn60142725.jpg		17
+Modern Jogger 2.0	71	1	g0060/371/165/cn60371165.jpg		17
+Modern Jogger 2.0	71	8	g0059/767/336/cn59767336.jpg		17
+Modern Jogger 2.0	71	2	g0064/656/502/cn64656502.jpg		17
+Sweater Fleece Quarter-Zip	71	9	g0063/381/463/cn63381463.jpg		7
+Sweater Fleece Quarter-Zip	71	4	g0063/904/395/cn63904395.jpg		7
+Sweater Fleece Quarter-Zip	71	2	g0063/324/449/cn63324449.jpg		7
+Water-Resistant Puffer Jacket	71	8	g0063/528/272/cn63528272.jpg		8
+Water-Resistant Puffer Jacket	71	3	g0063/387/454/cn63387454.jpg		8
+Water-Resistant Puffer Jacket	71	2	g0063/529/619/cn63529619.jpg		8
+Oversized Long-Sleeve Crew-Neck T-Shirt	71	1	g0064/320/921/cn64320921.jpg		0
+Oversized Long-Sleeve Crew-Neck T-Shirt	71	9	g0064/138/039/cn64138039.jpg		0
+Oversized Long-Sleeve Crew-Neck T-Shirt	71	23	g0064/320/942/cn64320942.jpg		0
+Oversized Long-Sleeve Crew-Neck T-Shirt	71	2	g0064/149/523/cn64149523.jpg		0
+Oversized Long-Sleeve Crew-Neck T-Shirt	71	3	g0064/183/958/cn64183958.jpg		0
+Dynamic Fleece T-Shirt	71	3	g0061/825/111/cn61825111.jpg		20
+Dynamic Fleece T-Shirt	71	8	g0064/195/296/cn64195296.jpg		20
+Dynamic Fleece T-Shirt	71	18	g0064/507/737/cn64507737.jpg		20
+Dynamic Fleece T-Shirt	71	22	g0061/825/089/cn61825089.jpg		20
+Dynamic Fleece T-Shirt	71	2	g0061/637/126/cn61637126.jpg		20
+Essential Crew-Neck T-Shirt	71	2	g0062/718/478/cn62718478.jpg		0
+Essential Crew-Neck T-Shirt	71	3	g0062/718/471/cn62718471.jpg		0
+Essential Crew-Neck T-Shirt	71	8	g0063/018/730/cn63018730.jpg		0
+Essential Crew-Neck T-Shirt	71	4	g0062/765/195/cn62765195.jpg		0
+Essential Crew-Neck T-Shirt	71	18	g0063/049/572/cn63049572.jpg		0
+Essential Crew-Neck T-Shirt	71	22	g0062/758/105/cn62758105.jpg		0
+Essential Crew-Neck T-Shirt	71	9	g0063/005/760/cn63005760.jpg		0
+Essential Crew-Neck T-Shirt	71	1	g0063/046/191/cn63046191.jpg		0
+Essential Crew-Neck T-Shirt	71	19	g0062/757/245/cn62757245.jpg		0
+Crew-Neck Sweater	71	9	g0064/355/862/cn64355862.jpg		5
+Crew-Neck Sweater	71	3	g0064/391/437/cn64391437.jpg		5
+Crew-Neck Sweater	71	1	g0064/391/385/cn64391385.jpg		5
+Crew-Neck Sweater	71	4	g0064/492/458/cn64492458.jpg		5
+90s Loose Lived-In Cargo Pants	71	8	g0062/616/824/cn62616824.jpg		16
+90s Loose Lived-In Cargo Pants	71	1	g0064/616/250/cn64616250.jpg		16
+90s Loose Lived-In Cargo Pants	71	9	g0062/662/576/cn62662576.jpg		16
+90s Loose Lived-In Cargo Pants	71	2	g0062/607/754/cn62607754.jpg		16
+Faux-Leather Loafers	71	2	g0059/840/646/cn59840646.jpg		23
+Faux-Leather Loafers	71	4	g0062/677/183/cn62677183.jpg		23
+CloudMotion T-Shirt	71	2	g0053/817/716/cn53817716.jpg		20
+CloudMotion T-Shirt	71	3	g0053/824/301/cn53824301.jpg		20
+CloudMotion T-Shirt	71	8	g0064/480/227/cn64480227.jpg		20
+CloudMotion T-Shirt	71	19	g0063/234/382/cn63234382.jpg		20
+CloudMotion T-Shirt	71	9	g0061/488/495/cn61488495.jpg		20
+CloudMotion T-Shirt	71	1	g0064/489/377/cn64489377.jpg		20
+Bounce Fleece Baggy Sweatpants	71	9	g0063/235/131/cn63235131.jpg		17
+Bounce Fleece Baggy Sweatpants	71	18	g0064/089/769/cn64089769.jpg		17
+Bounce Fleece Baggy Sweatpants	71	1	g0063/235/218/cn63235218.jpg		17
+Bounce Fleece Baggy Sweatpants	71	2	g0063/200/757/cn63200757.jpg		17
+Bounce Fleece Baggy Sweatpants	71	4	g0063/045/322/cn63045322.jpg		17
+Bounce Fleece Oversized Half-Zip Pullover	71	9	g0063/046/006/cn63046006.jpg		20
+Bounce Fleece Oversized Half-Zip Pullover	71	18	g0064/543/512/cn64543512.jpg		20
+Bounce Fleece Oversized Half-Zip Pullover	71	16	g0064/411/004/cn64411004.jpg		20
+Bounce Fleece Oversized Half-Zip Pullover	71	3	g0063/045/758/cn63045758.jpg		20
+Bounce Fleece Oversized Half-Zip Pullover	71	2	g0063/545/759/cn63545759.jpg		20
+Slim Fit Performance Vent T-Shirt	71	9	g0054/818/469/cn54818469.jpg		20
+Slim Fit Performance Vent T-Shirt	71	3	g0064/015/346/cn64015346.jpg		20
+Slim Fit Performance Vent T-Shirt	71	19	g0063/200/914/cn63200914.jpg		20
+Slim Fit Performance Vent T-Shirt	71	22	g0057/489/897/cn57489897.jpg		20
+Slim Fit Performance Vent T-Shirt	71	2	g0054/802/652/cn54802652.jpg		20
+Baseline Fleece Jogger Sweatpants	71	8	g0063/430/364/cn63430364.jpg		17
+Baseline Fleece Jogger Sweatpants	71	2	g0063/430/289/cn63430289.jpg		17
+Baseline Fleece Jogger Sweatpants	71	3	g0063/430/395/cn63430395.jpg		17
+Baseline Fleece Jogger Sweatpants	71	9	g0063/431/720/cn63431720.jpg		17
+Relaxed Mesh Performance T-Shirt	71	2	g0064/526/310/cn64526310.jpg		20
+Relaxed Mesh Performance T-Shirt	71	22	g0064/509/443/cn64509443.jpg		20
+Recharge Knit Quarter-Zip Pullover	71	9	g0063/045/669/cn63045669.jpg		20
+StretchTech Workout Joggers	71	2	g0056/054/945/cn56054945.jpg		17
+StretchTech Workout Joggers	71	9	g0056/054/910/cn56054910.jpg		17
+StretchTech Workout Shorts -- 7-inch inseam	71	3	g0064/063/983/cn64063983.jpg		18
+StretchTech Workout Shorts -- 7-inch inseam	71	9	g0052/550/252/cn52550252.jpg		18
+StretchTech Workout Shorts -- 7-inch inseam	71	8	g0064/388/825/cn64388825.jpg		18
+StretchTech Workout Shorts -- 7-inch inseam	71	18	g0063/380/926/cn63380926.jpg		18
+StretchTech Workout Shorts -- 7-inch inseam	71	4	g0063/380/931/cn63380931.jpg		18
+StretchTech Workout Shorts -- 7-inch inseam	71	2	g0063/381/838/cn63381838.jpg		18
+StretchTech Workout Shorts -- 7-inch inseam	71	19	g0063/440/754/cn63440754.jpg		18
+StretchTech Workout Shorts -- 7-inch inseam	71	22	g0063/198/720/cn63198720.jpg		18
+Lived-In Pro Long-Sleeve Graphic T-Shirt	71	8	g0064/611/537/cn64611537.jpg		20
+Lived-In Pro Long-Sleeve Graphic T-Shirt	71	3	g0064/195/806/cn64195806.jpg		20
+Lived-In Pro Long-Sleeve Graphic T-Shirt	71	22	g0064/571/982/cn64571982.jpg		20
+Lived-In Pro Long-Sleeve Graphic T-Shirt	71	4	g0064/459/586/cn64459586.jpg		20
+Recharge Knit Joggers	71	2	g0061/072/975/cn61072975.jpg		17
+Recharge Knit Joggers	71	3	g0063/234/256/cn63234256.jpg		17
+Recharge Knit Joggers	71	9	g0061/680/374/cn61680374.jpg		17
+CloudMotion Polo	71	19	g0054/698/839/cn54698839.jpg		20
+CloudMotion Polo	71	3	g0062/198/469/cn62198469.jpg		20
+CloudMotion Polo	71	8	g0064/526/413/cn64526413.jpg		20
+CloudMotion Polo	71	4	g0064/526/350/cn64526350.jpg		20
+CloudMotion Polo	71	9	g0054/916/048/cn54916048.jpg		20
+CloudMotion Polo	71	22	g0054/857/838/cn54857838.jpg		20
+CloudMotion Polo	71	2	g0054/689/455/cn54689455.jpg		20
+Performance Pullover Hoodie	71	3	g0063/339/388/cn63339388.jpg		6
+Performance Pullover Hoodie	71	8	g0064/297/936/cn64297936.jpg		6
+Performance Pullover Hoodie	71	9	g0063/604/663/cn63604663.jpg		6
+Performance Pullover Hoodie	71	19	g0063/548/271/cn63548271.jpg		6
+Performance Pullover Hoodie	71	2	g0063/579/637/cn63579637.jpg		6
+Cold-Weather Run Tight	71	2	g0064/616/264/cn64616264.jpg		20
+Baggy Utility Cargo Pants	71	9	g0063/579/762/cn63579762.jpg		17
+Baggy Utility Cargo Pants	71	1	g0064/015/494/cn64015494.jpg		17
+Straight Tech Hybrid Pants	71	2	g0063/435/897/cn63435897.jpg		17
+Straight Tech Hybrid Pants	71	1	g0061/724/522/cn61724522.jpg		17
+Straight Tech Hybrid Pants	71	3	g0063/413/902/cn63413902.jpg		17
+Straight Tech Hybrid Pants	71	9	g0063/212/950/cn63212950.jpg		17
+Dynamic Fleece 4.0 Cinched Cargo Pants	71	9	g0060/911/844/cn60911844.jpg		17
+Dynamic Fleece 4.0 Cinched Cargo Pants	71	2	g0060/169/750/cn60169750.jpg		17
+Dynamic Fleece 4.0 Cinched Cargo Pants	71	1	g0060/169/720/cn60169720.jpg		17
+Base Layer Shorts	71	2	g0063/064/007/cn63064007.jpg		18
+Base Layer Shorts	71	9	g0056/069/091/cn56069091.jpg		18
+Dynamic Fleece Straight-Leg Pants	71	3	g0064/616/549/cn64616549.jpg		17
+Dynamic Fleece Straight-Leg Pants	71	2	g0063/046/558/cn63046558.jpg		17
+Dynamic Fleece Straight-Leg Pants	71	9	g0063/046/520/cn63046520.jpg		17
+StretchTech Workout Joggers and Shorts Set	71	9	g0064/210/301/cn64210301.jpg		18
+StretchTech Workout Joggers and Shorts Set	71	2	g0056/337/150/cn56337150.jpg		18
+Solid Baselayer Tights	71	9	g0063/045/700/cn63045700.jpg		20
+Solid Baselayer Tights	71	2	g0063/200/729/cn63200729.jpg		20
+Relaxed Mesh T-Shirt	71	2	g0062/446/316/cn62446316.jpg		20
+Relaxed Mesh T-Shirt	71	9	g0063/030/608/cn63030608.jpg		20
+Sherpa Quarter-Zip Hooded Jacket	71	2	g0064/130/404/cn64130404.jpg		20
+Sherpa Quarter-Zip Hooded Jacket	71	3	g0064/130/427/cn64130427.jpg		20
+Winterized Run Jogger Pants	71	2	g0064/088/276/cn64088276.jpg		17
+Winterized Run Jogger Pants	71	3	g0064/656/180/cn64656180.jpg		17
+Baggy Rotation Sweatpants	71	3	g0058/064/847/cn58064847.jpg		17
+Baggy Rotation Sweatpants	71	8	g0064/232/671/cn64232671.jpg		17
+Baggy Rotation Sweatpants	71	13	g0063/836/833/cn63836833.jpg		17
+Baggy Rotation Sweatpants	71	19	g0063/813/614/cn63813614.jpg		17
+Baggy Rotation Sweatpants	71	9	g0061/303/786/cn61303786.jpg		17
+Baggy Rotation Sweatpants	71	2	g0058/064/861/cn58064861.jpg		17
+Dynamic Fleece 4.0 Joggers	71	2	g0064/195/780/cn64195780.jpg		17
+Dynamic Fleece 4.0 Joggers	71	3	g0064/331/859/cn64331859.jpg		17
+Dynamic Fleece 4.0 Joggers	71	8	g0064/195/378/cn64195378.jpg		17
+Dynamic Fleece 4.0 Joggers	71	19	g0062/765/240/cn62765240.jpg		17
+Dynamic Fleece 4.0 Joggers	71	18	g0063/113/787/cn63113787.jpg		17
+Dynamic Fleece 4.0 Joggers	71	9	g0063/067/863/cn63067863.jpg		17
+Logo Tapered Jogger Sweatpants	71	2	g0056/068/013/cn56068013.jpg		17
+Logo Tapered Jogger Sweatpants	71	9	g0064/017/557/cn64017557.jpg		17
+Logo Tapered Jogger Sweatpants	71	3	g0056/075/339/cn56075339.jpg		17
+Logo Tapered Jogger Sweatpants	71	19	g0063/827/610/cn63827610.jpg		17
+Logo Tapered Jogger Sweatpants	71	1	g0056/076/057/cn56076057.jpg		17
+Dynamic Fleece 4.0 Tapered Pants	71	9	g0063/749/020/cn63749020.jpg		17
+Dynamic Fleece 4.0 Tapered Pants	71	2	g0056/035/486/cn56035486.jpg		17
+Dynamic Fleece 4.0 Tapered Pants	71	3	g0060/189/528/cn60189528.jpg		17
+Slim Tech Hybrid Pants	71	2	g0054/257/669/cn54257669.jpg		17
+Slim Tech Hybrid Pants	71	1	g0054/432/595/cn54432595.jpg		17
+Slim Tech Hybrid Pants	71	9	g0054/070/384/cn54070384.jpg		17
+Slim Tech Hybrid Pants	71	3	g0064/084/624/cn64084624.jpg		17
+Baggy Waffle-Knit Utility Sweatpants	71	4	g0064/001/988/cn64001988.jpg		17
+Lived-In Pro Short-Sleeve Graphic T-Shirt	71	2	g0063/740/354/cn63740354.jpg		20
+Lived-In Pro Short-Sleeve Graphic T-Shirt	71	22	g0064/578/144/cn64578144.jpg		20
+Lived-In Pro Short-Sleeve Graphic T-Shirt	71	3	g0064/568/547/cn64568547.jpg		20
+Lived-In Pro Short-Sleeve Graphic T-Shirt	71	1	g0063/740/375/cn63740375.jpg		20
+Lived-In Pro Short-Sleeve Graphic T-Shirt	71	8	g0064/459/610/cn64459610.jpg		20
+Washed Rotation Hoodie	71	2	g0056/188/434/cn56188434.jpg		6
+Washed Rotation Hoodie	71	19	g0064/388/944/cn64388944.jpg		6
+Washed Rotation Hoodie	71	4	g0063/774/772/cn63774772.jpg		6
+Washed Rotation Hoodie	71	1	g0064/232/541/cn64232541.jpg		6
+Washed Rotation Hoodie	71	3	g0063/366/415/cn63366415.jpg		6
+Washed Rotation Hoodie	71	8	g0062/322/391/cn62322391.jpg		6
+Washed Rotation Hoodie	71	9	g0057/786/660/cn57786660.jpg		6
+Lived-In Pro Hoodie	71	2	g0063/381/809/cn63381809.jpg		20
+Lived-In Pro Hoodie	71	8	g0063/381/933/cn63381933.jpg		20
+Lived-In Pro Hoodie	71	1	g0063/237/477/cn63237477.jpg		20
+Lived-In Pro Hoodie	71	18	g0063/200/982/cn63200982.jpg		20
+Lived-In Pro Hoodie	71	3	g0064/051/206/cn64051206.jpg		20
+Rotation Quarter Zip	71	2	g0060/402/569/cn60402569.jpg		7
+Rotation Quarter Zip	71	22	g0060/143/835/cn60143835.jpg		7
+Shawl-Collar Sherpa Pullover	71	1	g0063/827/172/cn63827172.jpg		5
+Shawl-Collar Sherpa Pullover	71	3	g0063/992/269/cn63992269.jpg		5
+Shawl-Collar Sherpa Pullover	71	4	g0063/969/369/cn63969369.jpg		5
+Sweater Fleece Sherpa-Lined Full-Zip Jacket	71	9	g0063/927/144/cn63927144.jpg		7
+Sweater Fleece Sherpa-Lined Full-Zip Jacket	71	2	g0064/213/739/cn64213739.jpg		7
+Sweater Fleece Sherpa-Lined Full-Zip Jacket	71	3	g0063/994/402/cn63994402.jpg		7
+Oversized Heavyweight Full-Zip Rotation Hoodie	71	9	g0062/323/949/cn62323949.jpg		7
+Oversized Heavyweight Full-Zip Rotation Hoodie	71	2	g0062/571/112/cn62571112.jpg		7
+Oversized Heavyweight Full-Zip Rotation Hoodie	71	1	g0062/609/157/cn62609157.jpg		7
+Sherpa Full-Zip Jacket	71	4	g0063/925/455/cn63925455.jpg		7
+Sherpa Full-Zip Jacket	71	3	g0063/927/107/cn63927107.jpg		7
+Graphic Ringer T-Shirt	71	9	g0064/642/825/cn64642825.jpg		20
+Graphic Ringer T-Shirt	71	3	g0064/577/597/cn64577597.jpg		20
+Graphic Ringer T-Shirt	71	22	g0064/577/541/cn64577541.jpg		20
+Baseline Fleece Crew-Neck Sweatshirt	71	22	g0064/628/202/cn64628202.jpg		20
+Baseline Fleece Crew-Neck Sweatshirt	71	19	g0064/628/182/cn64628182.jpg		20
+Baseline Fleece Crew-Neck Sweatshirt	71	9	g0064/187/050/cn64187050.jpg		20
+Baseline Fleece Popover Hoodie	71	9	g0064/129/918/cn64129918.jpg		20
+Baseline Fleece Popover Hoodie	71	8	g0063/438/924/cn63438924.jpg		20
+Baseline Fleece Popover Hoodie	71	3	g0063/368/300/cn63368300.jpg		20
+Baseline Fleece Popover Hoodie	71	1	g0064/480/514/cn64480514.jpg		20
+Baseline Fleece Popover Hoodie	71	4	g0063/741/327/cn63741327.jpg		20
+Baseline Fleece Popover Hoodie	71	2	g0063/368/240/cn63368240.jpg		20
+TrekTech Track Jacket	71	8	g0064/524/951/cn64524951.jpg		20
+TrekTech Track Jacket	71	3	g0064/285/080/cn64285080.jpg		20
+TrekTech Track Pants	71	8	g0064/684/282/cn64684282.jpg		17
+TrekTech Track Pants	71	19	g0064/284/949/cn64284949.jpg		17
+TrekTech Track Pants	71	3	g0064/284/951/cn64284951.jpg		17
+Mesh Track Shorts -- 5-inch inseam	71	19	g0064/594/132/cn64594132.jpg		18
+Mesh Track Shorts -- 5-inch inseam	71	3	g0064/384/516/cn64384516.jpg		18
+Mesh Track Shorts -- 5-inch inseam	71	8	g0064/594/086/cn64594086.jpg		18
+Mesh Track Shorts -- 5-inch inseam	71	2	g0064/684/494/cn64684494.jpg		18
+Short-Sleeve Linen-Blend Camp Shirt	71	3	g0064/492/284/cn64492284.jpg		2
+Short-Sleeve Linen-Blend Camp Shirt	71	19	g0064/492/309/cn64492309.jpg		2
+Short-Sleeve Linen-Blend Camp Shirt	71	1	g0064/630/405/cn64630405.jpg		2
+Slim Fit Everyday Shirt	71	3	g0063/145/905/cn63145905.jpg		2
+Slim Fit Everyday Shirt	71	2	g0060/436/053/cn60436053.jpg		2
+Slim Fit Everyday Shirt	71	22	g0060/382/163/cn60382163.jpg		2
+Long-Sleeve Flannel Hooded Shirt	71	3	g0063/437/430/cn63437430.jpg		2
+Long-Sleeve Flannel Hooded Shirt	71	8	g0063/240/713/cn63240713.jpg		2
+Long-Sleeve Flannel Hooded Shirt	71	4	g0063/167/253/cn63167253.jpg		2
+Relaxed Long-Sleeve Flannel Pocket Shirt	71	1	g0063/045/358/cn63045358.jpg		2
+Relaxed Long-Sleeve Flannel Pocket Shirt	71	2	g0063/045/370/cn63045370.jpg		2
+Relaxed Long-Sleeve Flannel Pocket Shirt	71	3	g0063/816/974/cn63816974.jpg		2
+Relaxed Long-Sleeve Flannel Pocket Shirt	71	19	g0063/792/643/cn63792643.jpg		2
+Relaxed Long-Sleeve Flannel Pocket Shirt	71	8	g0063/415/135/cn63415135.jpg		2
+Classic Fit Everyday Dobby Shirt	71	22	g0057/492/153/cn57492153.jpg		2
+Classic Fit Everyday Dobby Shirt	71	3	g0057/497/214/cn57497214.jpg		2
+Slim Fit Pro Signature Performance Dress Shirt	71	3	g0056/801/523/cn56801523.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	2	g0056/771/910/cn56771910.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	4	g0063/198/240/cn63198240.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	9	g0063/238/848/cn63238848.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	18	g0062/242/900/cn62242900.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	8	g0062/445/221/cn62445221.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	22	g0055/671/633/cn55671633.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	17	g0055/671/622/cn55671622.jpg		3
+Slim Fit Pro Signature Performance Dress Shirt	71	1	g0055/671/669/cn55671669.jpg		3
+Plaid Flannel Shacket	71	2	g0063/381/695/cn63381695.jpg		2
+Plaid Flannel Shacket	71	4	g0063/381/719/cn63381719.jpg		2
+Long-Sleeve Tweed Button-Down Shirt	71	4	g0064/016/998/cn64016998.jpg		2
+Long-Sleeve Tweed Button-Down Shirt	71	2	g0063/971/956/cn63971956.jpg		2
+Loose Fit Long-Sleeve Twill Shirt	71	3	g0064/308/438/cn64308438.jpg		2
+Loose Fit Long-Sleeve Twill Shirt	71	19	g0063/991/399/cn63991399.jpg		2
+Loose Fit Long-Sleeve Twill Shirt	71	4	g0063/954/035/cn63954035.jpg		2
+Loose Fit Long-Sleeve Twill Shirt	71	1	g0063/993/802/cn63993802.jpg		2
+Relaxed Long-Sleeve Flannel Pocket Shirt	71	4	g0063/437/496/cn63437496.jpg		2
+Loose Fit Heavy-Brushed Twill Button-Down Shirt	71	19	g0064/411/345/cn64411345.jpg		2
+Loose Fit Heavy-Brushed Twill Button-Down Shirt	71	18	g0064/384/107/cn64384107.jpg		2
+Loose Fit Long-Sleeve Corduroy Shirt	71	19	g0063/927/296/cn63927296.jpg		2
+Loose Fit Long-Sleeve Corduroy Shirt	71	8	g0063/926/553/cn63926553.jpg		2
+Loose Fit Long-Sleeve Corduroy Shirt	71	4	g0063/582/749/cn63582749.jpg		2
+Loose Fit Long-Sleeve Denim Shirt	71	3	g0064/136/308/cn64136308.jpg		2
+Loose Fit Long-Sleeve Chambray Shirt	71	3	g0064/275/817/cn64275817.jpg		2
+Slim 360° Tech Stretch Performance Jeans	71	3	g0055/974/227/cn55974227.jpg		13
+Slim 360° Tech Stretch Performance Jeans	71	2	g0053/959/656/cn53959656.jpg		13
+90s Loose Jeans	71	4	g0061/851/885/cn61851885.jpg		13
+90s Loose Jeans	71	9	g0061/851/896/cn61851896.jpg		13
+90s Loose Jeans	71	3	g0061/973/799/cn61973799.jpg		13
+90s Loose Jeans	71	1	g0061/836/986/cn61836986.jpg		13
+Collared Fleece Quarter-Zip Pullover	71	22	g0064/459/657/cn64459657.jpg		7
+Collared Fleece Quarter-Zip Pullover	71	8	g0064/459/679/cn64459679.jpg		7
+Collared Fleece Quarter-Zip Pullover	71	4	g0063/326/439/cn63326439.jpg		7
+Flannel Pajama Joggers	71	13	g0064/459/544/cn64459544.jpg		17
+Flannel Pajama Joggers	71	19	g0064/098/291/cn64098291.jpg		17
+Flannel Pajama Joggers	71	3	g0064/507/711/cn64507711.jpg		17
+Essential Crew-Neck Sweater	71	19	g0064/453/204/cn64453204.jpg		4
+Essential Crew-Neck Sweater	71	3	g0064/650/440/cn64650440.jpg		4
+Essential Crew-Neck Sweater	71	2	g0063/413/988/cn63413988.jpg		4
+Essential Crew-Neck Sweater	71	22	g0064/650/396/cn64650396.jpg		4
+Essential Crew-Neck Sweater	71	8	g0064/650/407/cn64650407.jpg		4
+Essential Crew-Neck Sweater	71	4	g0064/650/451/cn64650451.jpg		4
+Essential Crew-Neck Sweater	71	1	g0063/436/199/cn63436199.jpg		4
+Essential Crew-Neck Sweater	71	9	g0063/775/803/cn63775803.jpg		4
+90s Baggy Jeans	71	3	g0063/168/789/cn63168789.jpg		13
+90s Baggy Jeans	71	2	g0059/510/658/cn59510658.jpg		13
+90s Baggy Jeans	71	8	g0064/304/921/cn64304921.jpg		13
+90s Baggy Jeans	71	9	g0064/240/426/cn64240426.jpg		13
+Logo Graphic Pullover Hoodie	71	3	g0063/991/439/cn63991439.jpg		6
+Logo Graphic Pullover Hoodie	71	19	g0063/825/790/cn63825790.jpg		6
+Logo Graphic Pullover Hoodie	71	9	g0064/002/572/cn64002572.jpg		6
+Cable-Knit Crew-Neck Sweater	71	19	g0064/331/329/cn64331329.jpg		4
+Cable-Knit Crew-Neck Sweater	71	22	g0063/792/311/cn63792311.jpg		4
+Fleece Anorak Quarter Zip	71	19	g0062/544/423/cn62544423.jpg		7
+Soft-Washed Crew-Neck Graphic T-Shirt	71	22	g0062/960/714/cn62960714.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	4	g0063/308/090/cn63308090.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	8	g0063/308/042/cn63308042.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	3	g0062/961/205/cn62961205.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	9	g0062/662/067/cn62662067.jpg		0
+Rocky T-Shirt	71	2	g0062/830/900/cn62830900.jpg		0
+Graphic T-Shirt	71	1	g0061/630/661/cn61630661.jpg		0
+Graphic T-Shirt	71	9	g0063/304/402/cn63304402.jpg		0
+Graphic T-Shirt	71	22	g0064/329/584/cn64329584.jpg		0
+WWE The Rock T-Shirt	71	2	g0063/326/218/cn63326218.jpg		0
+Lived-In Pro Quarter Zip	71	8	g0064/459/575/cn64459575.jpg		20
+Lived-In Pro Quarter Zip	71	9	g0063/824/379/cn63824379.jpg		20
+Lived-In Pro Quarter Zip	71	1	g0063/324/652/cn63324652.jpg		20
+Lived-In Pro Quarter Zip	71	2	g0064/165/949/cn64165949.jpg		20
+Lived-In Pro Quarter Zip	71	19	g0064/130/306/cn64130306.jpg		20
+Licensed Football-Style Graphic T-Shirt	71	2	g0063/739/981/cn63739981.jpg		0
+Licensed Football-Style Graphic T-Shirt	71	22	g0063/387/521/cn63387521.jpg		0
+Workwear Collared Fleece Chore Pullover	71	23	g0062/661/965/cn62661965.jpg		5
+Sherpa-Lined Logo Graphic Full-Zip Hoodie	71	3	g0063/926/072/cn63926072.jpg		7
+Sherpa-Lined Logo Graphic Full-Zip Hoodie	71	19	g0063/992/835/cn63992835.jpg		7
+Sherpa-Lined Logo Graphic Full-Zip Hoodie	71	13	g0063/837/735/cn63837735.jpg		7
+Loose Heavyweight Graphic T-Shirt	71	1	g0063/304/303/cn63304303.jpg		0
+Loose Heavyweight Graphic T-Shirt	71	9	g0062/662/216/cn62662216.jpg		0
+Loose Heavyweight Graphic T-Shirt	71	3	g0063/199/065/cn63199065.jpg		0
+Loose Cable-Knit Sweater	71	1	g0063/185/225/cn63185225.jpg		4
+Loose Cable-Knit Sweater	71	19	g0063/415/103/cn63415103.jpg		4
+Loose Cable-Knit Sweater	71	3	g0063/185/202/cn63185202.jpg		4
+Ford T-Shirt	71	3	g0062/013/869/cn62013869.jpg		0
+Formula 1 T-Shirt	71	22	g0062/785/050/cn62785050.jpg		0
+Baggy Workwear Pants	71	22	g0063/436/764/cn63436764.jpg		16
+Baggy Workwear Pants	71	4	g0063/436/647/cn63436647.jpg		16
+Baggy Workwear Pants	71	2	g0063/436/671/cn63436671.jpg		16
+Crew-Neck Sweater	71	16	g0064/449/097/cn64449097.jpg		4
+Crew-Neck Sweater	71	3	g0064/453/174/cn64453174.jpg		4
+Crew-Neck Sweater	71	4	g0063/568/304/cn63568304.jpg		4
+Crew-Neck Sweater	71	2	g0063/568/323/cn63568323.jpg		4
+Crew-Neck Sweater	71	9	g0063/824/536/cn63824536.jpg		4
+Crew-Neck Sweater	71	1	g0063/434/454/cn63434454.jpg		4
+Crew-Neck Sweater	71	8	g0063/648/431/cn63648431.jpg		4
+The Simpsons T-Shirt	71	3	g0063/548/469/cn63548469.jpg		0
+Oversized Zip Canvas Hoodie	71	1	g0063/387/416/cn63387416.jpg		8
+Relaxed Houndstooth Topcoat	71	2	g0063/762/649/cn63762649.jpg		9
+Relaxed Houndstooth Topcoat	71	4	g0063/548/241/cn63548241.jpg		9
+Relaxed Houndstooth Topcoat	71	9	g0064/054/526/cn64054526.jpg		9
+Raw Denim Utility Jacket	71	3	g0063/887/914/cn63887914.jpg		8
+Raw Denim Utility Jacket	71	2	g0063/959/690/cn63959690.jpg		8
+Insulated Canvas Barn Jacket	71	4	g0064/383/741/cn64383741.jpg		8
+Insulated Canvas Barn Jacket	71	3	g0062/617/325/cn62617325.jpg		8
+Shearling Flight Jacket	71	4	g0064/086/383/cn64086383.jpg		8
+Relaxed Canvas Fireman Jacket	71	4	g0064/460/691/cn64460691.jpg		8
+Water-Resistant Hooded Utility Parka	71	2	g0064/054/570/cn64054570.jpg		9
+Textured Chore Jacket	71	9	g0063/528/386/cn63528386.jpg		8
+Textured Chore Jacket	71	8	g0064/205/346/cn64205346.jpg		8
+Textured Chore Jacket	71	3	g0063/529/828/cn63529828.jpg		8
+Textured Chore Jacket	71	4	g0063/528/327/cn63528327.jpg		8
+Light-Padded USB Vest	71	2	g0063/045/938/cn63045938.jpg		20
+Light-Padded USB Vest	71	3	g0064/630/369/cn64630369.jpg		20
+Water-Resistant Narrow Channel Jacket	71	2	g0063/436/894/cn63436894.jpg		8
+Water-Resistant Narrow Channel Jacket	71	8	g0063/387/376/cn63387376.jpg		8
+Water-Resistant Narrow Channel Jacket	71	3	g0063/541/299/cn63541299.jpg		8
+Frost-Free Water-Resistant Puffer Vest	71	2	g0062/716/454/cn62716454.jpg		8
+Frost-Free Water-Resistant Puffer Vest	71	3	g0063/582/692/cn63582692.jpg		8
+Frost-Free Water-Resistant Puffer Vest	71	4	g0062/716/484/cn62716484.jpg		8
+Oversized Washed Utility Jacket	71	2	g0063/215/093/cn63215093.jpg		20
+Double-Breasted Classic Peacoat	71	3	g0063/956/792/cn63956792.jpg		9
+Water-Resistant Utility Puffer Jacket	71	2	g0063/545/391/cn63545391.jpg		8
+Water-Resistant Utility Puffer Jacket	71	4	g0063/045/850/cn63045850.jpg		8
+Wool-Blend Zip Bomber Jacket	71	4	g0064/054/603/cn64054603.jpg		8
+Oversized Full-Zip Anorak	71	8	g0064/611/510/cn64611510.jpg		20
+Straight Built-In Flex Jeans	71	3	g0064/337/386/cn64337386.jpg		13
+Straight Built-In Flex Jeans	71	2	g0062/004/226/cn62004226.jpg		13
+90s Loose Jeans	71	2	g0064/523/628/cn64523628.jpg		13
+90s Loose Jeans	71	8	g0062/848/135/cn62848135.jpg		13
+Straight 360° Tech Stretch Performance Jeans	71	3	g0061/840/456/cn61840456.jpg		13
+Straight 360° Tech Stretch Performance Jeans	71	2	g0053/946/502/cn53946502.jpg		13
+Slim Built-In-Flex Jeans	71	3	g0056/469/354/cn56469354.jpg		13
+Slim Built-In-Flex Jeans	71	9	g0056/622/549/cn56622549.jpg		13
+Slim Built-In-Flex Jeans	71	2	g0054/752/827/cn54752827.jpg		13
+Boot-Cut Built-In Flex Jeans	71	3	g0064/612/237/cn64612237.jpg		13
+Boot-Cut Built-In Flex Jeans	71	2	g0061/840/494/cn61840494.jpg		13
+Boot-Cut Built-In Flex Jeans	71	1	g0055/705/708/cn55705708.jpg		13
+90s Baggy Jeans	71	4	g0062/515/458/cn62515458.jpg		13
+90s Baggy Jeans	71	1	g0064/324/400/cn64324400.jpg		13
+Relaxed Loose Built-In Flex Jeans	71	3	g0063/436/544/cn63436544.jpg		13
+90s Straight Double Knee Carpenter Jeans	71	3	g0064/599/275/cn64599275.jpg		13
+90s Straight Double Knee Carpenter Jeans	71	2	g0060/525/193/cn60525193.jpg		13
+90s Straight Double Knee Carpenter Jeans	71	1	g0059/076/472/cn59076472.jpg		13
+90s Straight Double Knee Carpenter Jeans	71	4	g0063/792/511/cn63792511.jpg		13
+SoSoft Cardigan Sweater	71	8	g0063/166/981/cn63166981.jpg		4
+SoSoft Cardigan Sweater	71	4	g0064/449/702/cn64449702.jpg		4
+SoSoft Cardigan Sweater	71	3	g0062/827/429/cn62827429.jpg		4
+SoSoft Cardigan Sweater	71	9	g0063/323/021/cn63323021.jpg		4
+SoSoft Crew-Neck Sweater	71	22	g0063/738/998/cn63738998.jpg		4
+SoSoft Crew-Neck Sweater	71	8	g0063/762/191/cn63762191.jpg		4
+SoSoft Crew-Neck Sweater	71	3	g0063/773/958/cn63773958.jpg		4
+SoSoft Crew-Neck Sweater	71	19	g0064/449/426/cn64449426.jpg		4
+SoSoft Crew-Neck Sweater	71	4	g0064/449/354/cn64449354.jpg		4
+SoSoft Crew-Neck Sweater	71	9	g0064/449/413/cn64449413.jpg		4
+SoSoft Crew-Neck Sweater	71	2	g0064/449/382/cn64449382.jpg		4
+SoSoft Crew-Neck Sweater	71	13	g0063/925/671/cn63925671.jpg		4
+Wool-Blend Henley Sweater	71	4	g0063/792/837/cn63792837.jpg		4
+Wool-Blend Henley Sweater	71	9	g0063/740/003/cn63740003.jpg		4
+Wool-Blend Henley Sweater	71	8	g0063/777/001/cn63777001.jpg		4
+Long-Sleeve Polo Sweater	71	3	g0063/437/184/cn63437184.jpg		4
+Long-Sleeve Polo Sweater	71	9	g0064/477/022/cn64477022.jpg		4
+Long-Sleeve Polo Sweater	71	1	g0063/437/211/cn63437211.jpg		4
+V-Neck Sweater	71	3	g0063/322/943/cn63322943.jpg		4
+V-Neck Sweater	71	2	g0063/322/967/cn63322967.jpg		4
+V-Neck Sweater	71	9	g0063/903/102/cn63903102.jpg		4
+V-Neck Sweater	71	4	g0063/762/616/cn63762616.jpg		4
+V-Neck Sweater	71	18	g0063/816/866/cn63816866.jpg		4
+Long-Sleeve Wool-Blend Polo Sweater	71	3	g0064/015/594/cn64015594.jpg		4
+Long-Sleeve Wool-Blend Polo Sweater	71	4	g0063/739/001/cn63739001.jpg		4
+Full-Zip Cardigan	71	9	g0063/904/027/cn63904027.jpg		4
+Wool-Blend Snap-Button Pullover Sweater	71	3	g0064/449/680/cn64449680.jpg		4
+Crew-Neck Popcorn Stitch Sweater	71	8	g0064/449/666/cn64449666.jpg		4
+Crew-Neck Popcorn Stitch Sweater	71	1	g0064/449/709/cn64449709.jpg		4
+Crew-Neck Chenille Sweater	71	19	g0064/449/735/cn64449735.jpg		4
+Buffalo Bills Oversized Graphic T-Shirt	71	2	g0063/623/935/cn63623935.jpg		0
+Buffalo Bills Oversized Graphic T-Shirt	71	22	g0063/737/691/cn63737691.jpg		0
+Buffalo Bills Oversized Graphic T-Shirt	71	9	g0063/578/829/cn63578829.jpg		0
+Buffalo Bills Graphic T-Shirt Adults	71	22	g0063/496/214/cn63496214.jpg		0
+Jaws T-Shirt	71	2	g0062/718/954/cn62718954.jpg		0
+Dragon Ball Z T-Shirt	71	2	g0063/402/217/cn63402217.jpg		0
+Pokémon T-Shirt	71	2	g0064/371/981/cn64371981.jpg		0
+The Godfather T-Shirt	71	2	g0063/857/727/cn63857727.jpg		0
+Led Zeppelin T-Shirt	71	22	g0064/417/218/cn64417218.jpg		0
+The Legend of Zelda T-Shirt	71	8	g0063/857/061/cn63857061.jpg		0
+Budweiser Long-Sleeve T-Shirt	71	1	g0064/329/389/cn64329389.jpg		0
+NASA Graphic T-Shirt	71	2	g0063/857/273/cn63857273.jpg		0
+Nintendo Game Boy Color T-Shirt	71	22	g0064/001/113/cn64001113.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	19	g0064/297/837/cn64297837.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	2	g0064/210/530/cn64210530.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	1	g0064/341/967/cn64341967.jpg		0
+Soft-Washed Crew-Neck Graphic T-Shirt	71	23	g0064/335/802/cn64335802.jpg		0
+Ford Graphic T-Shirt	71	4	g0064/010/862/cn64010862.jpg		0
+Oasis Definitely Maybe T-Shirt	71	22	g0064/099/915/cn64099915.jpg		0
+Nirvana T-Shirt	71	2	g0063/569/150/cn63569150.jpg		0
+X Marvel Spider-Man T-Shirt Adults	71	22	g0063/868/589/cn63868589.jpg		0
+Lil' Wayne T-Shirt	71	2	g0064/160/696/cn64160696.jpg		0
+Graphic T-Shirt	71	4	g0064/297/875/cn64297875.jpg		0
+Graphic T-Shirt	71	8	g0063/349/351/cn63349351.jpg		0
+Graphic T-Shirt	71	2	g0064/437/907/cn64437907.jpg		0
+Graphic T-Shirt	71	3	g0064/238/676/cn64238676.jpg		0
+Peanuts Snoopy T-Shirt	71	22	g0063/856/791/cn63856791.jpg		0
+Crew-Neck Waffle Graphic T-Shirt	71	1	g0063/993/758/cn63993758.jpg		0
+Crew-Neck Waffle Graphic T-Shirt	71	2	g0064/134/383/cn64134383.jpg		0
+Marvel Dr. Doom T-Shirt	71	2	g0064/000/891/cn64000891.jpg		0
+Ford Mustang T-Shirt	71	2	g0064/461/768/cn64461768.jpg		0
+Chevrolet Corvette T-Shirt	71	2	g0064/341/934/cn64341934.jpg		0
+Super Mario Bros. \\	71	9	g0050/514/154/cn50514154.jpg		0
+Heavyweight Logo Graphic T-Shirt	71	22	g0064/134/430/cn64134430.jpg		0
+Heavyweight Logo Graphic T-Shirt	71	8	g0063/774/753/cn63774753.jpg		0
+The Beatles T-Shirt	71	22	g0063/857/758/cn63857758.jpg		0
+DC Comics Batman T-Shirt	71	9	g0050/514/635/cn50514635.jpg		0
+Flannel Pajama Set	71	9	g0064/002/780/cn64002780.jpg		37
+Flannel Pajama Set	71	17	g0064/331/395/cn64331395.jpg		37
+Flannel Pajama Set	71	3	g0063/740/102/cn63740102.jpg		37
+Flannel Pajama Set	71	13	g0063/740/112/cn63740112.jpg		37
+Flannel Pajama Set	71	19	g0063/402/171/cn63402171.jpg		37
+Flannel Pajama Pants	71	19	g0064/224/099/cn64224099.jpg		37
+Flannel Pajama Pants	71	9	g0063/045/147/cn63045147.jpg		37
+Flannel Pajama Pants	71	22	g0063/914/982/cn63914982.jpg		37
+Flannel Pajama Pants	71	8	g0063/797/464/cn63797464.jpg		37
+Flannel Pajama Pants	71	13	g0064/112/586/cn64112586.jpg		37
+Flannel Pajama Pants	71	3	g0064/194/708/cn64194708.jpg		37
+Flannel Pajama Pants	71	4	g0063/776/244/cn63776244.jpg		37
+Flannel Pajama Pants	71	2	g0064/526/452/cn64526452.jpg		37
+Puff Slide Slippers	71	2	g0063/367/186/cn63367186.jpg		23
+Puff Slide Slippers	71	4	g0063/603/822/cn63603822.jpg		23
+Poplin Pajama Shorts Set	71	3	g0064/580/842/cn64580842.jpg		16
+Poplin Pajama Shorts Set	71	13	g0063/225/598/cn63225598.jpg		16
+Puffer Slippers	71	2	g0063/600/200/cn63600200.jpg		23
+Puffer Slippers	71	8	g0063/600/170/cn63600170.jpg		23
+Puffer Slippers	71	4	g0063/600/144/cn63600144.jpg		23
+Satin Pajama Pant Set	71	19	g0063/324/085/cn63324085.jpg		16
+Satin Pajama Pant Set	71	2	g0063/108/524/cn63108524.jpg		16
+Flannel Pajama Joggers	71	2	g0064/005/106/cn64005106.jpg		37
+Faux-Suede Clog Slippers	71	4	g0063/602/604/cn63602604.jpg		23
+Poplin Pajama Set	71	22	g0064/001/859/cn64001859.jpg		36
+Poplin Pajama Set	71	3	g0064/029/400/cn64029400.jpg		36
+Lightweight Jersey-Knit Joggers	71	3	g0050/602/492/cn50602492.jpg		17
+Lightweight Jersey-Knit Joggers	71	2	g0028/576/873/cn28576873.jpg		17
+Lightweight Jersey-Knit Joggers	71	9	g0053/859/946/cn53859946.jpg		17
+Moccasin Slippers	71	2	g0063/657/533/cn63657533.jpg		23
+Moccasin Slippers	71	4	g0063/657/696/cn63657696.jpg		23
+X Disney Poplin Pajama Pants	71	3	g0063/836/244/cn63836244.jpg		37
+Bounce Fleece Baggy Jogger Sweatpants	71	9	g0063/045/284/cn63045284.jpg		17
+Bounce Fleece Baggy Jogger Sweatpants	71	2	g0063/387/559/cn63387559.jpg		17
+Bounce Fleece Baggy Jogger Sweatpants	71	8	g0064/089/765/cn64089765.jpg		17
+Dynamic Fleece 4.0 Zip Hoodie	71	3	g0064/480/290/cn64480290.jpg		20
+Dynamic Fleece 4.0 Zip Hoodie	71	2	g0056/035/469/cn56035469.jpg		20
+Dynamic Fleece 4.0 Zip Hoodie	71	9	g0056/076/706/cn56076706.jpg		20
+Dynamic Fleece 4.0 Zip Hoodie	71	18	g0063/041/840/cn63041840.jpg		20
+Dynamic Fleece 4.0 Zip Hoodie	71	8	g0064/247/627/cn64247627.jpg		20
+Bounce Fleece Oversized Pullover Hoodie	71	2	g0062/796/163/cn62796163.jpg		20
+Bounce Fleece Oversized Pullover Hoodie	71	16	g0064/130/516/cn64130516.jpg		20
+Bounce Fleece Oversized Pullover Hoodie	71	9	g0063/367/656/cn63367656.jpg		20
+Bounce Fleece Oversized Pullover Hoodie	71	1	g0063/235/259/cn63235259.jpg		20
+Dynamic Fleece 4.0 Hoodie	71	3	g0063/228/718/cn63228718.jpg		20
+Dynamic Fleece 4.0 Hoodie	71	2	g0056/025/439/cn56025439.jpg		20
+Dynamic Fleece 4.0 Hoodie	71	9	g0056/076/722/cn56076722.jpg		20
+Dynamic Fleece 4.0 Hoodie	71	18	g0063/041/821/cn63041821.jpg		20
+StretchTech Workout Shorts -- 9-inch inseam	71	2	g0052/510/402/cn52510402.jpg		18
+StretchTech Workout Shorts -- 9-inch inseam	71	3	g0053/208/281/cn53208281.jpg		18
+StretchTech Workout Shorts -- 9-inch inseam	71	9	g0053/620/035/cn53620035.jpg		18
+Performance Vent Run Shorts -- 5-inch inseam	71	2	g0061/826/445/cn61826445.jpg		18
+Performance Vent Run Shorts -- 5-inch inseam	71	19	g0063/213/097/cn63213097.jpg		18
+Performance Vent Run Shorts -- 5-inch inseam	71	9	g0063/029/243/cn63029243.jpg		18
+Performance Vent Run Shorts -- 5-inch inseam	71	3	g0063/434/784/cn63434784.jpg		18
+Swim Trunks -- 7-inch inseam	71	3	g0061/598/823/cn61598823.jpg		19
+Swim Trunks -- 7-inch inseam	71	2	g0061/398/842/cn61398842.jpg		19
+Swim Trunks -- 7-inch inseam	71	19	g0062/159/035/cn62159035.jpg		19
+Swim Trunks -- 7-inch inseam	71	8	g0062/158/607/cn62158607.jpg		19
+StretchTech Workout Shorts -- 5-inch inseam	71	2	g0059/095/280/cn59095280.jpg		18
+StretchTech Workout Shorts -- 5-inch inseam	71	9	g0061/687/115/cn61687115.jpg		18
+StretchTech Workout Shorts -- 5-inch inseam	71	3	g0058/064/748/cn58064748.jpg		18
+Tech Hybrid Chino Shorts -- 8-inch inseam	71	9	g0064/188/225/cn64188225.jpg		18
+Tech Hybrid Chino Shorts -- 8-inch inseam	71	2	g0061/613/531/cn61613531.jpg		18
+Tech Hybrid Chino Shorts -- 8-inch inseam	71	3	g0061/613/574/cn61613574.jpg		18
+Tech Hybrid Chino Shorts -- 8-inch inseam	71	1	g0061/613/581/cn61613581.jpg		18
+Rotation Baggy Fleece Shorts -- 10-inch inseam	71	2	g0061/680/972/cn61680972.jpg		16
+Rotation Baggy Fleece Shorts -- 10-inch inseam	71	9	g0061/680/963/cn61680963.jpg		16
+Rotation Baggy Fleece Shorts -- 10-inch inseam	71	3	g0061/681/006/cn61681006.jpg		16
+ProTrain Lined Shorts -- 7-inch inseam	71	9	g0059/076/292/cn59076292.jpg		18
+ProTrain Lined Shorts -- 7-inch inseam	71	2	g0059/076/374/cn59076374.jpg		18
+ProTrain Shorts -- 7-inch inseam	71	9	g0057/990/839/cn57990839.jpg		18
+ProTrain Shorts -- 7-inch inseam	71	3	g0063/413/837/cn63413837.jpg		18
+ProTrain Shorts -- 7-inch inseam	71	2	g0057/804/309/cn57804309.jpg		18
+Performance Vent Run Shorts -- 7-inch inseam	71	9	g0061/826/395/cn61826395.jpg		18
+Performance Vent Run Shorts -- 7-inch inseam	71	2	g0061/826/297/cn61826297.jpg		18
+2-In-1 Performance Run Shorts -- 5-inch inseam	71	2	g0063/437/231/cn63437231.jpg		18
+2-In-1 Performance Run Shorts -- 5-inch inseam	71	9	g0063/370/597/cn63370597.jpg		18
+2-In-1 Performance Run Shorts -- 5-inch inseam	71	3	g0063/367/253/cn63367253.jpg		18
+2-In-1 Performance Run Shorts -- 5-inch inseam	71	19	g0063/437/260/cn63437260.jpg		18
+Pigment-Dyed ProTrain Shorts -- 7-inch inseam	71	1	g0063/045/834/cn63045834.jpg		18
+Pigment-Dyed ProTrain Shorts -- 7-inch inseam	71	4	g0063/215/098/cn63215098.jpg		18
+Pigment-Dyed ProTrain Shorts -- 7-inch inseam	71	18	g0063/045/482/cn63045482.jpg		18
+Pigment-Dyed ProTrain Shorts -- 7-inch inseam	71	9	g0063/045/408/cn63045408.jpg		18
+Baggy Creased Twill Dress Shorts -- 8-inch inseam	71	1	g0064/326/230/cn64326230.jpg		16
+Baggy Creased Twill Dress Shorts -- 8-inch inseam	71	3	g0064/004/841/cn64004841.jpg		16
+Baggy Creased Twill Dress Shorts -- 8-inch inseam	71	2	g0064/308/104/cn64308104.jpg		16
+Short-Sleeve Polo Sweater	71	3	g0064/510/985/cn64510985.jpg		4
+Short-Sleeve Polo Sweater	71	8	g0064/479/969/cn64479969.jpg		4
+Pique Polo	71	2	g0055/182/962/cn55182962.jpg		1
+Pique Polo	71	22	g0055/203/707/cn55203707.jpg		1
+Pique Polo	71	3	g0064/507/662/cn64507662.jpg		1
+Pique Polo	71	23	g0063/380/961/cn63380961.jpg		1
+Pique Polo	71	9	g0052/464/380/cn52464380.jpg		1
+Pique Polo	71	19	g0052/464/129/cn52464129.jpg		1
+Pique Polo	71	8	g0064/309/088/cn64309088.jpg		1
+Pique Polo	71	4	g0063/239/204/cn63239204.jpg		1
+Pique Polo	71	16	g0063/166/230/cn63166230.jpg		1
+Long-Sleeve Sweater Shirt	71	3	g0063/324/555/cn63324555.jpg		4
+Long-Sleeve Rugby Polo	71	9	g0063/166/898/cn63166898.jpg		1
+Long-Sleeve Rugby Polo	71	3	g0063/166/921/cn63166921.jpg		1
+Long-Sleeve Rugby Polo	71	19	g0063/307/413/cn63307413.jpg		1
+Long-Sleeve Rugby Polo Sweater	71	3	g0063/322/730/cn63322730.jpg		4
+Long-Sleeve Rugby Polo Sweater	71	4	g0063/105/622/cn63105622.jpg		4
+Long-Sleeve Polo Sweater	71	9	g0064/417/234/cn64417234.jpg		1
+Long-Sleeve Polo Sweater	71	19	g0064/417/296/cn64417296.jpg		1
+Long-Sleeve Polo Sweater	71	4	g0064/308/504/cn64308504.jpg		1
+Long-Sleeve Rugby Polo Shirt	71	3	g0064/233/450/cn64233450.jpg		1
+Long-Sleeve Rugby Polo Shirt	71	19	g0064/240/557/cn64240557.jpg		1
+Tube Socks 3-Pack	71	4	g0062/849/393/cn62849393.jpg		35
+Tube Socks 3-Pack	71	2	g0059/266/630/cn59266630.jpg		35
+Tube Socks 3-Pack	71	13	g0062/849/424/cn62849424.jpg		35
+Tube Socks 3-Pack	71	22	g0059/266/624/cn59266624.jpg		35
+Tube Socks 3-Pack	71	1	g0062/849/381/cn62849381.jpg		35
+6-Pack Athletic Crew Socks	71	2	g0057/397/753/cn57397753.jpg		35
+6-Pack Athletic Crew Socks	71	22	g0057/407/612/cn57407612.jpg		35
+Crew Socks 4-Pack	71	2	g0055/179/529/cn55179529.jpg		35
+Crew Socks 4-Pack	71	22	g0055/179/427/cn55179427.jpg		35
+Crew Socks 4-Pack	71	9	g0055/179/448/cn55179448.jpg		35
+Crew Socks 4-Pack	71	13	g0055/179/551/cn55179551.jpg		35
+4-Pack No Show Socks	71	2	g0055/235/191/cn55235191.jpg		35
+4-Pack No Show Socks	71	13	g0055/235/098/cn55235098.jpg		35
+Marled Boot Socks 3-Pack	71	13	g0062/886/146/cn62886146.jpg		35
+Marled Boot Socks 3-Pack	71	3	g0062/886/169/cn62886169.jpg		35
+Marled Boot Socks 3-Pack	71	8	g0062/849/365/cn62849365.jpg		35
+3-Pack Athletic Ankle Socks	71	22	g0062/064/973/cn62064973.jpg		35
+Cozy-Lined Crew Socks	71	8	g0063/527/277/cn63527277.jpg		35
+Cozy-Lined Crew Socks	71	3	g0063/568/448/cn63568448.jpg		35
+Cozy-Lined Crew Socks	71	2	g0063/401/480/cn63401480.jpg		35
+Cozy-Lined Crew Socks	71	4	g0063/401/460/cn63401460.jpg		35
+Cozy-Lined Crew Socks	71	22	g0063/401/511/cn63401511.jpg		35
+V-Neck Pullover Windbreaker	71	3	g0062/547/956/cn62547956.jpg		20
+Shelby G.T. Pullover Hoodie	71	1	g0062/372/478/cn62372478.jpg		6
+Shelby G.T. Pullover Hoodie	71	2	g0064/383/790/cn64383790.jpg		6
+Shelby G.T. Pullover Hoodie	71	22	g0063/378/588/cn63378588.jpg		6
+Shelby G.T. Pullover Hoodie	71	3	g0063/992/296/cn63992296.jpg		6
+Shelby G.T. Pullover Hoodie	71	9	g0063/605/821/cn63605821.jpg		6
+Shelby G.T. Pullover Hoodie	71	4	g0064/137/786/cn64137786.jpg		6
+Shelby G.T. Pullover Hoodie	71	8	g0063/927/130/cn63927130.jpg		6
+PGA TOUR Heavyweight Loose T-Shirt	71	22	g0063/739/624/cn63739624.jpg		0
+PGA TOUR Heavyweight Loose T-Shirt	71	1	g0063/739/640/cn63739640.jpg		0
+Miller T-Shirt	71	2	g0061/094/995/cn61094995.jpg		0
+Modern Tech Ringer T-Shirt	71	22	g0062/337/444/cn62337444.jpg		20
+Modern Tech Ringer T-Shirt	71	8	g0062/200/838/cn62200838.jpg		20
+Modern Tech Zip Polo	71	8	g0062/543/589/cn62543589.jpg		20
+Michelob Ultra T-Shirt	71	22	g0064/329/643/cn64329643.jpg		0
+PGA TOUR T-Shirt	71	8	g0062/418/002/cn62418002.jpg		0
+PGA TOUR T-Shirt	71	3	g0062/936/634/cn62936634.jpg		0
+PGA TOUR T-Shirt	71	22	g0062/936/620/cn62936620.jpg		0
+90s Straight-Fit Textured Twill Pants	71	4	g0064/004/864/cn64004864.jpg		16
+90s Straight-Fit Textured Twill Pants	71	3	g0063/816/943/cn63816943.jpg		16
+90s Straight-Fit Textured Twill Pants	71	9	g0064/240/336/cn64240336.jpg		16
+Athletic Tech Ultimate 4.0 Chino Pants	71	4	g0057/523/273/cn57523273.jpg		14
+Athletic Tech Ultimate 4.0 Chino Pants	71	2	g0057/505/573/cn57505573.jpg		14
+Athletic Tech Ultimate 4.0 Chino Pants	71	3	g0057/441/787/cn57441787.jpg		14
+Athletic Tech Ultimate 4.0 Chino Pants	71	1	g0057/408/852/cn57408852.jpg		14
+Athletic Tech Ultimate 4.0 Chino Pants	71	9	g0063/582/204/cn63582204.jpg		14
+Athletic Tech Ultimate 4.0 Chino Pants	71	8	g0064/100/541/cn64100541.jpg		14
+90s Straight-Fit Twill Dress Pants	71	3	g0060/685/126/cn60685126.jpg		16
+90s Straight-Fit Twill Dress Pants	71	2	g0059/518/457/cn59518457.jpg		16
+90s Straight-Fit Twill Dress Pants	71	9	g0060/635/365/cn60635365.jpg		16
+Athletic Taper Rotation Chino Pants	71	4	g0063/855/824/cn63855824.jpg		14
+Athletic Taper Rotation Chino Pants	71	3	g0053/972/696/cn53972696.jpg		14
+Athletic Taper Rotation Chino Pants	71	1	g0050/568/946/cn50568946.jpg		14
+Athletic Taper Rotation Chino Pants	71	2	g0053/879/712/cn53879712.jpg		14
+Athletic Taper Rotation Chino Pants	71	8	g0057/384/729/cn57384729.jpg		14
+Athletic Taper Rotation Chino Pants	71	9	g0056/045/831/cn56045831.jpg		14
+Slim Rotation Chino Pants	71	2	g0053/843/453/cn53843453.jpg		14
+Slim Rotation Chino Pants	71	9	g0060/655/658/cn60655658.jpg		14
+Slim Rotation Chino Pants	71	8	g0057/417/961/cn57417961.jpg		14
+Slim Rotation Chino Pants	71	3	g0053/946/508/cn53946508.jpg		14
+Slim Rotation Chino Pants	71	4	g0050/560/827/cn50560827.jpg		14
+Slim Rotation Chino Pants	71	1	g0063/657/212/cn63657212.jpg		14
+Straight Rotation Chino Pants	71	2	g0053/843/345/cn53843345.jpg		14
+Straight Rotation Chino Pants	71	3	g0063/674/487/cn63674487.jpg		14
+Straight Rotation Chino Pants	71	4	g0054/551/057/cn54551057.jpg		14
+Straight Rotation Chino Pants	71	8	g0057/389/128/cn57389128.jpg		14
+Straight Rotation Chino Pants	71	9	g0064/656/929/cn64656929.jpg		14
+Straight Rotation Chino Pants	71	1	g0050/671/378/cn50671378.jpg		14
+90s Loose Soft Trouser	71	4	g0064/326/199/cn64326199.jpg		16
+90s Loose Soft Trouser	71	2	g0064/016/690/cn64016690.jpg		16
+90s Loose Corduroy Pants	71	4	g0063/582/569/cn63582569.jpg		16
+90s Loose Corduroy Pants	71	3	g0063/324/244/cn63324244.jpg		16
+90s Loose Corduroy Pants	71	1	g0063/436/716/cn63436716.jpg		16
+Baggy Built-In Flex Rotation Chino Pants	71	1	g0064/460/663/cn64460663.jpg		14
+Baggy Built-In Flex Rotation Chino Pants	71	2	g0061/611/632/cn61611632.jpg		14
+Baggy Built-In Flex Rotation Chino Pants	71	3	g0063/895/272/cn63895272.jpg		14
+Baggy Built-In Flex Rotation Chino Pants	71	4	g0061/825/030/cn61825030.jpg		14
+Baggy Built-In Flex Rotation Chino Pants	71	9	g0061/611/600/cn61611600.jpg		14
+90s Loose Flight Pants	71	2	g0063/548/365/cn63548365.jpg		16
+90s Loose Flight Pants	71	4	g0064/114/576/cn64114576.jpg		16
+Straight Tech Ultimate 4.0 Chino Pants	71	1	g0057/420/397/cn57420397.jpg		14
+Straight Tech Ultimate 4.0 Chino Pants	71	8	g0064/355/243/cn64355243.jpg		14
+Straight Tech Ultimate 4.0 Chino Pants	71	9	g0061/225/088/cn61225088.jpg		14
+Straight Tech Ultimate 4.0 Chino Pants	71	3	g0063/601/878/cn63601878.jpg		14
+Straight Tech Ultimate 4.0 Chino Pants	71	4	g0057/420/441/cn57420441.jpg		14
+Straight Tech Ultimate 4.0 Chino Pants	71	2	g0057/379/501/cn57379501.jpg		14
+90s Loose Track Pants	71	2	g0064/307/944/cn64307944.jpg		17
+90s Loose Track Pants	71	3	g0064/308/020/cn64308020.jpg		17
+Slim-Fit Twill Dress Pants	71	2	g0061/320/387/cn61320387.jpg		16
+Slim-Fit Twill Dress Pants	71	3	g0060/437/945/cn60437945.jpg		16
+Slim-Fit Twill Dress Pants	71	9	g0061/072/631/cn61072631.jpg		16
+Loose Tech Hybrid Chino Pants	71	9	g0064/536/132/cn64536132.jpg		17
+Loose Tech Hybrid Chino Pants	71	3	g0063/741/374/cn63741374.jpg		17
+Loose Tech Hybrid Chino Pants	71	1	g0064/126/516/cn64126516.jpg		17
+Loose Tech Hybrid Chino Pants	71	2	g0063/428/567/cn63428567.jpg		17
+Athletic-Fit Twill Dress Pants	71	2	g0059/518/431/cn59518431.jpg		16
+Athletic-Fit Twill Dress Pants	71	3	g0059/789/445/cn59789445.jpg		16
+Athletic-Fit Twill Dress Pants	71	9	g0061/072/818/cn61072818.jpg		16
+Loose Logo Zip Hoodie	71	16	g0064/515/293/cn64515293.jpg		6
+Loose Logo Zip Hoodie	71	1	g0064/239/609/cn64239609.jpg		6
+Loose Logo Zip Hoodie	71	9	g0064/308/686/cn64308686.jpg		6
+Loose Logo Zip Hoodie	71	2	g0056/153/438/cn56153438.jpg		6
+Loose Logo Zip Hoodie	71	3	g0056/490/192/cn56490192.jpg		6
+Garment-Dyed Heavyweight Cropped T-Shirt	71	8	g0064/356/004/cn64356004.jpg		0
+Garment-Dyed Heavyweight Cropped T-Shirt	71	3	g0064/355/990/cn64355990.jpg		0
+Garment-Dyed Heavyweight Cropped T-Shirt	71	16	g0064/356/014/cn64356014.jpg		0
+Garment-Dyed Heavyweight Cropped T-Shirt	71	22	g0064/276/646/cn64276646.jpg		0
+Garment-Dyed Heavyweight Cropped T-Shirt	71	4	g0064/138/206/cn64138206.jpg		0
+Garment-Dyed Heavyweight Cropped T-Shirt	71	2	g0061/179/432/cn61179432.jpg		0
+Garment-Dyed Heavyweight Cropped T-Shirt	71	9	g0062/632/924/cn62632924.jpg		0
+Garment-Dyed Heavyweight Cropped T-Shirt	71	19	g0062/615/350/cn62615350.jpg		0
+Short-Sleeve Ribbed T-Shirt	71	3	g0064/308/845/cn64308845.jpg		0
+Short-Sleeve Ribbed T-Shirt	71	2	g0064/308/859/cn64308859.jpg		0
+Short-Sleeve Ribbed T-Shirt	71	8	g0064/239/593/cn64239593.jpg		0
+Short-Sleeve Ribbed T-Shirt	71	19	g0064/232/409/cn64232409.jpg		0
+Long-Sleeve Ribbed T-Shirt	71	2	g0064/246/734/cn64246734.jpg		0
+Long-Sleeve Ribbed T-Shirt	71	3	g0064/231/575/cn64231575.jpg		0
+Long-Sleeve Ribbed T-Shirt	71	9	g0064/304/899/cn64304899.jpg		0
+Long-Sleeve Ribbed T-Shirt	71	8	g0064/293/955/cn64293955.jpg		0
+Long-Sleeve Ribbed T-Shirt	71	4	g0064/304/870/cn64304870.jpg		0
+Long-Sleeve Ribbed T-Shirt	71	19	g0064/087/557/cn64087557.jpg		0
+Quarter-Zip Pullover	71	1	g0064/307/916/cn64307916.jpg		0
+Quarter-Zip Pullover	71	3	g0064/246/697/cn64246697.jpg		0
+Quarter-Zip Pullover	71	8	g0064/411/688/cn64411688.jpg		0
+Quarter-Zip Pullover	71	9	g0064/246/683/cn64246683.jpg		0
+Fleece Button-Down Shirt	71	3	g0064/331/526/cn64331526.jpg		0
+Fleece Button-Down Shirt	71	1	g0064/411/373/cn64411373.jpg		0
+Fleece Button-Down Shirt	71	4	g0064/304/831/cn64304831.jpg		0
+Fleece Button-Down Shirt	71	8	g0064/307/940/cn64307940.jpg		0
+Sweater Fleece Joggers	71	3	g0063/825/966/cn63825966.jpg		17
+Sweater Fleece Joggers	71	2	g0063/548/323/cn63548323.jpg		17
+Sweater Fleece Joggers	71	4	g0063/916/332/cn63916332.jpg		17
+Faux-Leather Flip-Flops	71	4	g0057/651/381/cn57651381.jpg		23
+Faux-Leather Flip-Flops	71	2	g0057/661/104/cn57661104.jpg		23
+Prep Sneakers	71	8	g0062/230/837/cn62230837.jpg		21
+Flip-Flop Sandals	71	2	g0064/286/190/cn64286190.jpg		23
+Flip-Flop Sandals	71	3	g0055/278/923/cn55278923.jpg		23
+Flip-Flop Sandals	71	9	g0055/278/849/cn55278849.jpg		23
+Faux-Suede Derby Boots	71	4	g0063/625/246/cn63625246.jpg		23
+Chelsea Boots	71	2	g0063/146/472/cn63146472.jpg		23
+Chelsea Boots	71	4	g0063/146/509/cn63146509.jpg		23
+Recharge Knit Pullover Hoodie	71	2	g0060/918/034/cn60918034.jpg		6
+Recharge Knit Pullover Hoodie	71	3	g0063/379/603/cn63379603.jpg		6
+Recharge Knit Pullover Hoodie	71	9	g0063/233/070/cn63233070.jpg		6
+Oversized Heavyweight Crew-Neck Sweatshirt	71	1	g0062/585/972/cn62585972.jpg		5
+Oversized Heavyweight Crew-Neck Sweatshirt	71	8	g0062/275/753/cn62275753.jpg		5
+Oversized Heavyweight Crew-Neck Sweatshirt	71	3	g0062/617/341/cn62617341.jpg		5
+Jacquard Mock-Neck Half-Zip	71	3	g0063/813/530/cn63813530.jpg		7
+Linen-Blend Blazer	71	4	g0062/679/520/cn62679520.jpg		10
+Linen-Blend Blazer	71	2	g0064/355/784/cn64355784.jpg		10
+Relaxed Unlined Blazer	71	4	g0064/029/743/cn64029743.jpg		10
+Relaxed Unlined Blazer	71	3	g0064/251/267/cn64251267.jpg		10
+Loose Faux-Suede Sherpa-Lined Vest	71	4	g0063/972/013/cn63972013.jpg		8
+Soft-Washed Crew-Neck T-Shirt	71	2	g0062/727/404/cn62727404.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	22	g0063/108/135/cn63108135.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	8	g0063/166/223/cn63166223.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	3	g0062/839/412/cn62839412.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	4	g0062/632/344/cn62632344.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	9	g0062/579/591/cn62579591.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	1	g0064/656/940/cn64656940.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	23	g0063/108/151/cn63108151.jpg		0
+Soft-Washed Crew-Neck T-Shirt	71	19	g0064/571/940/cn64571940.jpg		0
+Soft-Washed V-Neck T-Shirt	71	2	g0054/741/888/cn54741888.jpg		0
+Soft-Washed V-Neck T-Shirt	71	9	g0054/752/476/cn54752476.jpg		0
+Soft-Washed V-Neck T-Shirt	71	1	g0060/288/133/cn60288133.jpg		0
+Soft-Washed V-Neck T-Shirt	71	3	g0054/908/945/cn54908945.jpg		0
+Soft-Washed V-Neck T-Shirt	71	22	g0056/911/357/cn56911357.jpg		0
+Soft-Washed V-Neck T-Shirt	71	19	g0054/735/933/cn54735933.jpg		0
+Long-Sleeve Waffle Henley T-Shirt	71	9	g0063/229/873/cn63229873.jpg		0
+Long-Sleeve Waffle Henley T-Shirt	71	3	g0064/309/016/cn64309016.jpg		0
+Long-Sleeve Waffle Henley T-Shirt	71	1	g0063/201/147/cn63201147.jpg		0
+Long-Sleeve Waffle Henley T-Shirt	71	8	g0063/229/841/cn63229841.jpg		0
+Long-Sleeve Waffle Henley T-Shirt	71	2	g0063/244/771/cn63244771.jpg		0
+Long-Sleeve Waffle Henley T-Shirt	71	4	g0064/232/923/cn64232923.jpg		0

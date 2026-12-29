@@ -1,0 +1,36 @@
+// The app at its own address, with nothing behind it but the browser. Run: node test/local.mjs [screenshot folder]
+import { createRequire } from 'node:module'; import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT || 'playwright');
+const root = path.resolve(import.meta.dirname, '..'), out = process.argv[2] || '/tmp/shots'; fs.mkdirSync(out, { recursive: true });
+const type = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.txt': 'text/plain' };
+const srv = http.createServer((q, r) => { const u = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (!u.startsWith('/my-style/')) { r.writeHead(404); return r.end(); } const f = path.join(root, u.slice(9) === '/' ? 'index.html' : u.slice(9)); fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': type[path.extname(f)] || 'application/octet-stream' }); r.end(b); }); });
+await new Promise(k => srv.listen(0, k)); const url = `http://localhost:${srv.address().port}/my-style/`;
+let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } else if (process.env.V) console.log('ok  ', m); };
+const jpg = fs.readFileSync(path.join(root, 'icon-512.png')), browser = await chromium.launch();
+async function run(name, viewport, isMobile) {
+  const ctx = await browser.newContext({ viewport, isMobile, hasTouch: isMobile, acceptDownloads: true }), page = await ctx.newPage(), errors = []; page.setDefaultTimeout(9000);
+  await ctx.route(/^https:\/\/(?!fonts)/, r => r.fulfill({ contentType: 'image/png', body: jpg }));     // shop photos: a stand-in, so the test needs no shop
+  page.on('pageerror', e => errors.push(e.message)); page.on('console', m => m.type() === 'error' && !/ERR_|status of/.test(m.text()) && errors.push(m.text()));
+  const tap = (t, exact) => page.getByRole('button', { name: t, exact }).first().click(), go = h => page.evaluate(h => { location.hash = h; }, h), shot = s => page.waitForTimeout(400).then(() => page.screenshot({ path: `${out}/${name}-${s}.png` })), flat = async m => ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${name} ${m}: no sideways scroll`);
+  await page.goto(url); await page.waitForSelector('.finder'); await flat('first page'); await shot('1-home');
+  await page.fill('#home-q', 'ralph lauren oxford'); await tap('Search', true); await page.waitForSelector('.tile'); ok((await page.locator('.tile .cap b').allTextContents()).every(b => b === 'Polo Ralph Lauren') && /oxford/i.test(await page.locator('.tile .cap span').first().textContent()), `${name}: a search finds the brand and the piece`);
+  ok(await page.locator('.brandhead h2').textContent() === 'Polo Ralph Lauren', `${name}: brand page`); await page.waitForFunction(() => [...document.querySelectorAll('.tile img')].some(i => i.naturalWidth)); await page.locator('.tile').nth(0).click(); await shot('2-brand'); await flat('brand');
+  for (const [q, want] of [['levis 501', "Levi's"], ['h&m', 'H&M'], ['northface jacket', null], ['nike hoodies', 'Nike'], ['zara', 'Zara']]) { await page.fill('#cat-q', q); await page.waitForTimeout(900); if (want) { await page.waitForSelector('.tile'); ok((await page.locator('.tile .cap b').allTextContents()).every(b => b === want), `${name}: “${q}” is ${want}`); } }
+  await page.fill('#cat-q', 'navy chino'); await page.waitForTimeout(400); await page.waitForSelector('.tile'); ok(await page.locator('.tile').count() > 10, `${name}: search without a brand`);
+  await page.fill('#cat-q', 'qqqqzz'); await page.getByText('No match in the catalog').waitFor({ timeout: 40000 }); ok(true, `${name}: nothing found offers another way`); await tap('Clear search');
+  await tap(/^All 3/); await page.fill('#brand-q', 'patagonia'); await page.locator('.brandlist button').first().click(); await page.waitForSelector('.tile'); await page.locator('.tile').nth(1).click(); ok(await page.getByText('2 selected').count() === 1, `${name}: picks are kept across brands`);
+  await tap(/^All brands/); await page.waitForSelector('.groups'); await tap('Shoes', true); await tap(/^Sneakers/); await page.waitForSelector('.tile'); await page.locator('.tile').nth(2).click(); await page.mouse.wheel(0, 9000); await page.waitForTimeout(900); ok(await page.locator('.tile').count() > 48, `${name}: more pieces while scrolling`);
+  await tap('Set sizes and add'); await page.locator('dialog input.sz').first().fill('M'); await shot('3-sizes'); await flat('sizes'); await tap(/^Add 3 pieces/); await page.waitForFunction(() => !document.querySelector('dialog[open]'));
+  await go('add'); await page.setInputFiles('input[type=file]', { name: 'shirt.png', mimeType: 'image/png', buffer: jpg }); await page.waitForTimeout(1500); await shot('4-add');
+  const stored = () => page.evaluate(() => new Promise(r => { const q = indexedDB.open('my-style'); q.onsuccess = () => { const t = q.result.transaction(['records', 'photos']), a = t.objectStore('records').getAll(), b = t.objectStore('photos').count(); t.oncomplete = () => r({ items: a.result.filter(x => 'owned' in x), photos: b.result }); }; }));
+  let s = await stored(); ok(s.items.length === 4 && s.photos >= 1, `${name}: kept in the browser (${s.items.length} pieces, ${s.photos} photos)`); ok(s.items.some(i => i.size === 'M' && i.brand === 'Polo Ralph Lauren'), `${name}: size and brand saved`);
+  const id = s.items.find(i => i.draft)?.photos[0].id; ok(await page.evaluate(id => fetch('_blob/' + id).then(r => r.ok && r.headers.get('content-type')), id) === 'image/jpeg', `${name}: own photos open`);
+  await page.reload(); await page.evaluate(() => { location.hash = 'wardrobe'; }); await page.waitForSelector('.card'); await page.waitForTimeout(700); ok(await page.locator('.card').count() === 3 && await page.evaluate(() => [...document.querySelectorAll('.card img')].every(i => i.naturalWidth)), `${name}: still there after a reload`); await shot('5-wardrobe'); await flat('wardrobe');
+  await go('home'); await page.waitForSelector('.stage'); await page.waitForTimeout(500); await page.screenshot({ path: `${out}/${name}-6-home.png`, fullPage: true }); await flat('first page with clothes');
+  for (const h of ['outfits', 'shopping', 'fit-profile', 'fit-history', 'appearance', 'preferences']) { await go(h); await page.waitForTimeout(350); await flat(h); await shot('p-' + h); }
+  const [file] = await Promise.all([page.waitForEvent('download'), tap(/^Records and photos/)]); ok(file.suggestedFilename().endsWith('.zip'), `${name}: export`);
+  await ctx.setOffline(true); await page.reload(); await page.waitForSelector('.stage, .settings'); ok(true, `${name}: opens without a connection`);
+  ok(!errors.length, `${name}: no errors: ${errors.join(' | ').slice(0, 500)}`);
+}
+for (const r of await Promise.allSettled([run('d', { width: 1360, height: 900 }, false), run('m', { width: 390, height: 844 }, true)])) if (r.status === 'rejected') { bad++; console.log('FAIL', r.reason.message.slice(0, 600)); }
+await browser.close(); srv.close(); console.log(`${n - bad}/${n} checks passed`); process.exit(bad ? 1 : 0);

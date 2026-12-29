@@ -1,0 +1,935 @@
+Hooded padded coat	146	0	f17413278_37073921	17413278	9
+Detachable-hood padded parka	146	0	f21993127_51851241	21993127	9
+Single-breasted blazer	146	0	f19946190_44935065	19946190	10
+High-neck concealed-fastening coat	146	0	f20544177_50897371	20544177	9
+High-neck layered padded jacket	146	0	f21066200_51182836	21066200	8
+Padded gilet	146	0	f13253261_14667364	13253261	12
+Logo-plaque fine-ribbed parka coat	146	0	f22107408_51918986	22107408	9
+Detachable hooded coat	146	0	f14270250_20410948	14270250	9
+Padded down jacket	146	0	f19119931_41955559	19119931	8
+Logo-plaque padded gilet	146	0	f22106194_52062327	22106194	12
+Padded-panel fine-knit cardigan	146	0	f19750166_45040922	19750166	4
+Padded button-up jacket	146	0	f20502757_50559008	20502757	8
+Long-sleeve zip-up hoodie jacket	146	0	f19835859_44531462	19835859	8
+Zip-up hooded jacket	146	0	f19922120_44843522	19922120	8
+High-neck hooded jacket	146	0	f19810374_44463993	19810374	8
+Long sleeve padded shirt jacket	146	0	f19633932_43911134	19633932	8
+Padded jacket	146	0	f14132739_18913715	14132739	8
+Water-repellent padded parka	146	0	f21557355_51754714	21557355	9
+Contrasting-sleeves padded jacket	146	0	f20961251_51083391	20961251	8
+Long-sleeve cotton-linen/flax jacket	146	0	f19836732_44735726	19836732	8
+Collared hooded jacket	146	0	f19973995_44993157	19973995	8
+Hooded parka jacket	146	0	f18542212_40000445	18542212	9
+High-neck long-sleeve quilted jacket	146	0	f21451579_51424529	21451579	8
+Ribbed-knit hooded coat	146	0	f19336822_42473513	19336822	9
+Reversible hooded coat	146	0	f13614948_16454890	13614948	9
+Zip-fastening wool hooded jacket	146	0	f20852975_50804663	20852975	8
+Hooded waterproof raincoat	146	0	f19626136_43909082	19626136	9
+Flap-pocket detail sweatshirt	146	0	f20309879_50361871	20309879	5
+Quilted padded jacket	146	0	f20901254_50881029	20901254	8
+Classic-collar padded jacket	146	0	f19774626_44377002	19774626	8
+Notched-collar double-breasted coat	146	0	f21781064_51703187	21781064	9
+Laminar roll-neck jumper	146	0	f22118462_52032820	22118462	4
+Resort hooded jacket	146	0	f21288729_51339739	21288729	8
+Button-up padded shirt jacket	146	0	f20243065_50240436	20243065	8
+Zip-up hooded parka	146	0	f20474693_50614669	20474693	9
+Logo-embroidered cotton sweatshirt	146	0	f21715425_51849994	21715425	5
+Press-stud fastening padded jacket	146	0	f20860546_50788954	20860546	8
+Panelled hooded field jacket	146	0	f19539661_43618526	19539661	8
+High-neck zip-fastening gilet	146	0	f19862475_44561471	19862475	12
+Quilted hooded padded coat	146	0	f20943148_51011023	20943148	9
+Lightweight parka jacket	146	0	f14211860_20110243	14211860	9
+Long-sleeve down-feather jacket	146	0	f16989352_33917963	16989352	8
+Lightweight bomber jacket	146	0	f19943722_44849460	19943722	8
+Single-breasted coat	146	0	f20103440_50175918	20103440	9
+Il Cappotto padded jacket	146	0	f21634728_51668595	21634728	8
+Zip-up padded jacket	146	0	f21281642_51339519	21281642	8
+Drawstring-hood twill hooded coat	146	0	f21449810_51426592	21449810	9
+Logo-patch padded down jacket	146	0	f20941117_50979143	20941117	8
+Solid-colour hooded jacket	146	0	f19675163_44125335	19675163	8
+Button-down jacket	146	0	f12719834_12547308	12719834	9
+Drawstring hooded down jacket	146	0	f19621898_43863664	19621898	8
+Logo-print cotton T-shirt	146	0	f20868034_50865579	20868034	0
+Feather-down padded hooded jacket	146	0	f20981179_51049211	20981179	8
+Hooded down jacket	146	0	f18615676_40711251	18615676	8
+Faux fur-trimmed hooded jacket	146	0	f21711228_51643628	21711228	8
+Corduroy tapered cargo pants	146	0	f20982787_51091234	20982787	17
+Quilted-panel hooded jacket	146	0	f21688322_51599264	21688322	8
+Goat suede shirt jacket	146	0	f21321412_51294795	21321412	8
+Padded quilted coat	146	0	f17391984_36224702	17391984	9
+Waterproof button-up trench coat	146	0	f21925302_51769021	21925302	9
+Zip-up bomber jacket	146	0	f19606165_43849883	19606165	8
+Intarsia-knit zipped jumper	146	0	f18730621_40596044	18730621	4
+Down-feather hooded jacket	146	0	f18703681_40507436	18703681	8
+Embossed-logo cotton polo shirt	146	0	f20868033_50864754	20868033	1
+Two-tone padded gilet	146	0	f19225172_42147386	19225172	12
+Button-fastening padded jacket	146	0	f20012233_45177948	20012233	8
+Classic-collar long-sleeve raincoat	146	0	f16487747_32144162	16487747	9
+Resort Ponente hooded parka	146	0	f20929441_51027004	20929441	9
+High-neck quilted down jacket	146	0	f15057153_25466573	15057153	8
+Detachable-hood padded jacket	146	0	f20904526_50914007	20904526	8
+Button-up longsleeved polo shirt	146	0	f19697946_44129607	19697946	1
+Single-breasted layered coat	146	0	f15851961_29249710	15851961	9
+Zip-fastening bomber jacket	146	0	f19913352_44778723	19913352	8
+Hooded longline padded coat	146	0	f18803539_40863195	18803539	9
+Spray-paint effect knit sweatshirt	146	0	f19911535_44791410	19911535	5
+Drawstring straight-leg trousers	146	0	f20617794_50668170	20617794	16
+Hooded denim jacket	146	3	f12560210_11949377	12560210	8
+Padded hooded jacket	146	0	f16228062_30983875	16228062	8
+Single-breasted notch-lapels coat	146	0	f21943068_51750411	21943068	9
+Button-up shirt jacket	146	0	f21391968_51379546	21391968	8
+Crew-neck cotton T-shirt	146	0	f19781593_44452323	19781593	0
+Padded bomber jacket	146	0	f13577344_16487087	13577344	8
+Logo-plaque hooded jacket	146	0	f22022592_51830046	22022592	8
+Padded down gilet	146	0	f19863771_44692430	19863771	12
+Ribbed knit cotton blend cardigan	146	0	f19825005_44517161	19825005	4
+Panelled-design lightweight jacket	146	0	f19966937_50072166	19966937	8
+Buttoned padded gilet	146	0	f20319894_50409238	20319894	12
+Reversible padded down jacket	146	0	f19223833_42133074	19223833	8
+Panelled hooded padded jacket	146	0	f21769170_51892934	21769170	8
+Quilted hooded gilet	146	0	f18685408_40832528	18685408	12
+Globe hooded padded jacket	146	0	f19542023_43766855	19542023	8
+Buttoned up padded jacket	146	0	f14388143_20857835	14388143	8
+Single-breasted virgin wool blazer	146	0	f20482426_50517969	20482426	10
+Single-breasted hooded parka coat	146	0	f18516290_39942528	18516290	9
+Single-breasted linen coat	146	0	f15212199_26345452	15212199	9
+Button-fastened mid-length trench coat	146	0	f21241531_51230989	21241531	9
+High-shine logo-patch jacket	146	0	f18035011_38230478	18035011	8
+Zip-up knitted hoodie	146	0	f19036446_41557240	19036446	7
+Logo-plaque ribbed wool beanie	146	0	f21490407_51470439	21490407	28
+Polished-finish padded jacket	146	0	f20616641_50667293	20616641	8
+Short-sleeve cotton T-shirt	146	0	f19745248_44241983	19745248	0
+Colour-block cotton T-shirt	146	0	f19775921_44872742	19775921	0
+Globe intarsia-knit wool jumper	146	0	f18916057_42148594	18916057	4
+Ribbed-knit logo-plaque beanie	146	0	f21943098_51749564	21943098	28
+Zipped hooded jacket	146	0	f18781129_40844174	18781129	8
+Felted padded jacket	146	0	f22005541_51798921	22005541	8
+Down-feather knitted coat	146	0	f18532545_39951000	18532545	9
+Arandelle hooded padded parka	146	0	f20560197_51458097	20560197	9
+Logo-plaque cotton T-shirt	146	0	f20889778_50850861	20889778	0
+Padded zip-up gilet	146	0	f21286929_51201743	21286929	12
+Padded-design hooded jacket	146	0	f20638068_50606125	20638068	8
+Panelled padded jacket	146	0	f22023543_51831772	22023543	8
+Double-breasted wool-blend short coat	146	0	f20863183_51513348	20863183	9
+Ribbed button-up jacket	146	0	f21358322_51349170	21358322	8
+Chest-pockets shirt	146	0	f19752081_44366586	19752081	2
+Short-sleeve cotton polo shirt	146	0	f20868023_50876962	20868023	1
+Flap-pocket short-sleeve T-shirt	146	0	f20867507_50875459	20867507	0
+Zipped gilet jacket	146	0	f13099238_15040408	13099238	12
+Zip-up hooded down jacket	146	0	f20859897_50786866	20859897	8
+Zipped-up hooded jacket	146	0	f19532543_43605388	19532543	8
+Hooded feather-down jacket	146	0	f22208669_52058754	22208669	8
+Chantilly buttoned jacket	146	0	f19804926_44529587	19804926	8
+Layered down jacket	146	0	f14082183_18498564	14082183	8
+Padded hooded down jacket	146	0	f18918968_41174898	18918968	8
+Abstract-pattern knitted crew-neck jumper	146	0	f18542210_40031749	18542210	4
+Padded zip-up hooded jacket	146	0	f18965216_42117686	18965216	8
+Casual button jacket	146	0	f12604360_12110414	12604360	8
+Quilted double-breasted coat	146	0	f19124072_41849788	19124072	9
+Padded single breasted jacket	146	0	f13003808_13731751	13003808	8
+Panelled-design hooded jacket	146	0	f19904773_44868918	19904773	8
+Stand-up collar wool jacket	146	0	f20953506_51099918	20953506	9
+Hooded zip-up padded coat	146	0	f19911333_44927187	19911333	9
+Double-breasted wool-cashmere coat	146	0	f20978275_51081343	20978275	9
+Corduroy drawstring cargo trousers	146	0	f20920653_50937210	20920653	16
+Funnel-neck virgin wool bomber jacket	146	0	f21708737_51642873	21708737	8
+Quilted button-up down jacket	146	0	f18691607_40441914	18691607	8
+Feather-down puffer jacket	146	0	f20606449_50592028	20606449	9
+Drawstring virgin-wool hoodie	146	0	f20617784_50668843	20617784	6
+Chest-pocket wool shirt jacket	146	0	f20617511_50640817	20617511	8
+Padded drawstring-hooded jacket	146	0	f19103833_41941216	19103833	8
+Pleat-detail corduroy tapered trousers	146	0	f20896155_50864195	20896155	16
+Down-feather shirt jacket	146	0	f21120469_51187553	21120469	8
+Arendelle puffer blazer	146	0	f21555039_51584971	21555039	10
+Virgin-wool shirt jacket	146	0	f20245996_50282099	20245996	8
+Ribbed-knit cashmere beanie	146	0	f21447147_51449820	21447147	28
+Reversible zip-up padded jacket	146	0	f20874765_50824067	20874765	8
+Drawstring tapered-leg trousers	146	0	f21001113_51055220	21001113	16
+High-neck zipped puffer jacket	146	0	f22123878_51995221	22123878	8
+Padded hooded down coat	146	0	f19261938_42367516	19261938	9
+Two-pocket belted waist coat	146	0	f19576327_43667942	19576327	9
+Padded blazer	146	0	f13039761_13952823	13039761	10
+High-neck double-breasted coat	146	0	f21857007_51739047	21857007	9
+Hooded down-feather jacket	146	0	f21447514_51453511	21447514	8
+Down-padded bomber jacket	146	0	f19849958_44629166	19849958	8
+Hooded parka coat	146	0	f19699735_44075979	19699735	12
+Laminar down coat	146	0	f21750683_51668819	21750683	8
+High-neck knitted padded jacket	146	0	f19625195_43886490	19625195	8
+Drawstring-hood zipped parka	146	0	f20873349_50792078	20873349	9
+Funnel-neck hooded padded coat	146	0	f21258988_51242778	21258988	9
+Zipped padded gilet	146	0	f18772767_40845217	18772767	12
+Notched-lapels padded jacket	146	0	f19834973_44519963	19834973	8
+Single-breasted shirt coat	146	0	f19864991_44619511	19864991	9
+7-Dernier reversible padded jacket	146	0	f20559486_51460477	20559486	8
+Feather-down padded hooded jacket	146	0	f20924335_50951540	20924335	9
+Buttoned short coat	146	0	f11954218_9611273	11954218	9
+Baseball-collar padded jacket	146	0	f20873360_50793585	20873360	8
+Padded hood jacket	146	0	f17281661_35646023	17281661	8
+Felted hooded jacket	146	0	f21979768_51937412	21979768	8
+Logo-patch zip-up hooded jacket	146	0	f19833274_44659423	19833274	8
+Textured reversible gilet jacket	146	0	f18889781_41236621	18889781	12
+Drawstring-waistband slim-cut trousers	146	0	f21735141_51734739	21735141	16
+Flap pockets padded coat	146	0	f14303502_20873935	14303502	9
+Logo-patch hooded puffer jacket	146	0	f18704403_40529927	18704403	8
+Multi-print pattern shirt jacket	146	13	f19952541_44885857	19952541	8
+Hooded zipped-up jacket	146	0	f19285768_42644065	19285768	8
+Spread-collar padded jacket	146	0	f20896367_50870536	20896367	8
+Padded-design hooded coat	146	0	f20891988_50919410	20891988	9
+Plumífero Laminar puffer coat	146	0	f14331297_20900074	14331297	9
+Drawstring tapered trousers	146	0	f19864252_44779282	19864252	16
+Fine-knit sweatshirt	146	0	f20667835_50657725	20667835	5
+Zip-up hooded puffer jacket	146	0	f21548638_51946843	21548638	8
+Long-sleeve hooded wool jumper	146	0	f20703529_50642283	20703529	6
+Zip-up hooded raincoat	146	0	f20534140_50612503	20534140	9
+Reversible padded jacket	146	0	f18747017_40850630	18747017	8
+Panelled hooded down jacket	146	0	f20963210_51082993	20963210	8
+Cazadora cotton-linen bomber jacket	146	0	f19965234_45220899	19965234	8
+Zip-up padded gilet	146	0	f19589331_43743337	19589331	12
+Padded sleeveless gilet	146	0	f18539130_39996961	18539130	12
+Panelled down mid coat	146	0	f19381656_43332875	19381656	9
+Zip-pocket bomber jacket	146	0	f17785957_37483744	17785957	8
+Laminar feather-down padded coat	146	0	f17800664_37629208	17800664	9
+Hooded raincoat	146	0	f13577359_16305051	13577359	9
+Intarsia-knit bomber jacket	146	0	f18542204_40001160	18542204	8
+Funnel-neck padded coat	146	0	f21990140_51780287	21990140	9
+Logo-plaque wool beanie	146	0	f18994378_41532627	18994378	28
+Chaqueta Legend puffer set	146	0	f17820745_37626665	17820745	8
+Padded goose down jacket	146	0	f19612954_43864733	19612954	8
+Logo-patch bomber jacket	146	0	f19521291_43864439	19521291	8
+Goose-down reversible hooded jacket	146	0	f20845176_50834815	20845176	8
+Felted single-breasted coat	146	0	f21978962_51806408	21978962	9
+Hooded overcoat	146	0	f14772105_23695901	14772105	9
+Panelled zipped hooded jacket	146	0	f19576323_43675766	19576323	8
+Padded mid-length coat	146	0	f18915627_41267040	18915627	9
+Cotton polo shirt	146	0	f19477633_43428060	19477633	1
+Hooded zipped parka	146	0	f18942127_41221104	18942127	9
+Single-breasted mid-length coat	146	0	f15798867_29519298	15798867	9
+Quilted hooded down jacket	146	0	f21451583_51424705	21451583	9
+Packable press-stud jacket	146	0	f18548975_40011546	18548975	8
+High-neck padded coat	146	0	f20891906_50880564	20891906	9
+Round-neck short-sleeve T-shirt	146	0	f19708024_44283218	19708024	0
+Quilted puffer coat	146	0	f14132269_18791322	14132269	9
+Contrast-trim padded coat	146	0	f19202815_42171932	19202815	9
+Knitted-sleeves quilted jacket	146	0	f21943095_51749919	21943095	8
+Padded goose-down jacket	146	0	f21062595_51266914	21062595	8
+Puffer jacket with button detail	146	0	f15690100_28584583	15690100	9
+Logo-patch padded hooded jacket	146	0	f20928928_50993477	20928928	8
+Logo-patch patent padded jacket	146	0	f20711950_50651367	20711950	8
+Hooded press-stud sleeveless gilet	146	0	f18644128_40364543	18644128	12
+Zip-up hooded coat	146	0	f20899662_50880724	20899662	9
+Logo-patch T-shirt	146	0	f18225602_38992923	18225602	0
+Zipped hooded padded jacket	146	0	f19768296_44568849	19768296	8
+Single breasted coat	146	0	f13078447_14093152	13078447	9
+Lisa parka coat	146	0	f18644125_40360896	18644125	9
+Long-sleeve puffer jacket	146	0	f20544178_50904874	20544178	8
+Hooded jacket	146	0	f13723980_16939585	13723980	8
+Cotton-linen blend military jacket	146	0	f19923051_44834162	19923051	8
+Single-breasted lightweight jacket	146	0	f18171999_40501186	18171999	8
+Reversible padded vest	146	0	f17991839_40579777	17991839	8
+Globe fast5degradable bomber	146	0	f18901144_41080377	18901144	8
+Classic-collar waterproof coat	146	0	f20716658_50672506	20716658	9
+Front zipped overall coat	146	0	f13344554_15153712	13344554	9
+Long-sleeved cotton sweatshirt	146	0	f20809802_50705006	20809802	5
+Button-front bomber jacket	146	0	f19606164_43851401	19606164	8
+Hooded padded midi coat	146	0	f20726693_50708171	20726693	9
+Round-neck cotton sweatshirt	146	0	f20703484_50674105	20703484	5
+Padded zip-up jacket	146	0	f19985984_50166700	19985984	8
+Zip-up reversible gilet	146	0	f20970896_51121054	20970896	12
+Plain regular t-shirt	146	0	f19736967_44454740	19736967	0
+Hybrid single breasted coat	146	0	f12332427_50921279	12332427	9
+Wool-blend hooded parka coat	146	0	f20309876_50362609	20309876	9
+Nuage padded jacket	146	0	f12991342_13732671	12991342	8
+Short-sleeved polo shirt	146	0	f19605751_43850688	19605751	1
+Drawstring-waist tapered trousers	146	0	f20962392_51082628	20962392	16
+Goose-down hooded puffer jacket	146	0	f20793650_50758780	20793650	8
+Padded single-breasted blazer	146	0	f19603054_43850537	19603054	10
+Quilted zip-up gilet	146	0	f20941114_50980584	20941114	12
+Logo patch cotton sweatshirt	146	0	f18222222_39002418	18222222	5
+Zip-up utility jacket	146	0	f19921228_44846532	19921228	8
+Layered-effect cotton-blend hoodie	146	0	f19951149_45126310	19951149	6
+Belted cotton trench coat	146	0	f19707034_50057059	19707034	9
+Padded hooded gilet	146	0	f19815134_44537510	19815134	12
+Scuba padded hooded parka	146	0	f22006011_51796919	22006011	9
+Classic padded gilet	146	0	f13125590_14218582	13125590	12
+Padded panelled jacket	146	0	f17779127_37360654	17779127	8
+Laminar sleeveless waistcoat	146	0	f20098880_50040675	20098880	12
+Button-down trench coat	146	0	f18234700_39149220	18234700	9
+Hooded sleeveless gilet	146	0	f19840605_44559182	19840605	12
+Zip-up padded down coat	146	0	f19213059_42093133	19213059	9
+Single-breasted hooded coat	146	0	f20475612_50614797	20475612	9
+Logo-print high-neck jacket	146	0	f17957424_38053481	17957424	8
+Zip-up hooded bomber jacket	146	0	f19854630_44705070	19854630	8
+Quilted-finish padded jacket	146	0	f19708027_44137897	19708027	8
+Funnel neck padded jacket	146	0	f10869150_4214635	10869150	8
+Padded down-feather jacket	146	0	f20645872_50623472	20645872	8
+Padded zip-front hooded coat	146	0	f16905771_34549488	16905771	9
+Hooded goose-down coat	146	0	f20978447_51080821	20978447	9
+Plain shirt jacket	146	0	f19835632_44835479	19835632	8
+Detachable-hood padded jacket	146	0	f21361203_51377841	21361203	9
+Concealed-hood jacket	146	0	f19754486_44879745	19754486	8
+Logo-plaque hooded down gilet	146	0	f22096526_51925467	22096526	12
+Garment-dyed field jacket	146	0	f18049908_38245968	18049908	8
+Zip-up puffer gilet	146	0	f20955425_51349019	20955425	12
+Hybrid high-neck single-breasted coat	146	0	f20867187_50854425	20867187	9
+Tapered drawstring trousers	146	0	f20543094_50640057	20543094	16
+Wool-blend peacoat	146	0	f19194118_42175571	19194118	9
+Single-breasted wool coat	146	0	f17292897_36033074	17292897	9
+Sleeve patch-pocket cotton sweatshirt	146	0	f20586253_50574360	20586253	5
+Padded-panel zipped jacket	146	0	f19899713_44876856	19899713	8
+Infinity reversible hooded jacket	146	0	f20636881_50623508	20636881	8
+Quilted puffer jacket	146	0	f18676383_40778097	18676383	9
+Gilet-lined single-breasted coat	146	0	f18845659_43559438	18845659	9
+Quilted reversible down gilet	146	0	f19516446_43602086	19516446	12
+Felted single-breasted trench coat	146	0	f20711949_50651995	20711949	9
+Resort tapered-leg trousers	146	0	f20866345_50856688	20866345	16
+High-neck layered parka	146	0	f21857010_51741484	21857010	9
+Hooded zip-up puffer coat	146	0	f21923694_51892701	21923694	9
+Laminar Gore-Tex Infinium Windstopper baseball cap	146	0	f21523127_51532280	21523127	28
+Single-breasted chevron-knit coat	146	0	f20922065_50944425	20922065	9
+Long-sleeved light jacket	146	0	f20011320_45142194	20011320	8
+Zip-up padded jacket	146	0	f19263796_43279550	19263796	4
+Drawstring-hood padded down jacket	146	0	f21272445_51232491	21272445	8
+Quilted zip-up hooded jacket	146	0	f18614575_40665306	18614575	8
+Padded straight-fit jacket	146	0	f13313675_15015704	13313675	8
+Knitted hooded jacket	146	0	f19667960_44020779	19667960	6
+Shortsleeved crew-neck T-shirt	146	0	f19743675_44142352	19743675	0
+Ribbed knit padded vest	146	0	f19738588_44492210	19738588	12
+Funnel-neck padded jacket	146	0	f21632347_51716534	21632347	8
+Single-breasted cashmere coat	146	0	f20901256_50891150	20901256	9
+Plain single-breasted blazer	146	0	f19882615_44797949	19882615	10
+Roll-neck wool jumper	146	0	f20839914_50801516	20839914	4
+Padded down coat	146	0	f18566044_40054936	18566044	9
+Laminar padded coat	146	0	f21010614_51088304	21010614	9
+High-neck brushed peacoat	146	0	f22004855_51796995	22004855	9
+Hooded quilted padded jacket	146	0	f21924103_51892526	21924103	9
+Quilted hooded bomber jacket	146	0	f21254940_51958440	21254940	8
+Camicia button-up padded jacket	146	0	f20645873_50622302	20645873	8
+Keystone fur-lined hooded parka	146	0	f20311275_50363805	20311275	9
+High-neck padded shirt jacket	146	0	f20868025_50864671	20868025	8
+Resort straight-leg trousers	146	0	f20867503_50864997	20867503	16
+Button-up hooded raincoat	146	0	f13560724_16225355	13560724	9
+Padded high-neck coat	146	0	f20954727_51099785	20954727	9
+Crew-neck cotton sweatshirt	146	0	f21613359_51784510	21613359	5
+Padded hooded down jacket	146	0	f18920247_41667642	18920247	9
+Single-breasted high-neck blazer	146	0	f19528164_43580555	19528164	10
+Logo-patch chunky-knit beanie	146	0	f21525066_51534207	21525066	28
+Wool bomber jacket	146	0	f20963240_51020857	20963240	8
+Mélange-effect single-breasted padded jacket	146	0	f22098512_51944098	22098512	8
+Reversible two-tone waistcoat	146	0	f19750385_44374367	19750385	12
+Padded-detail single-breasted blazer	146	0	f15889322_30019711	15889322	10
+Buttoned-up single-breasted blazer	146	0	f19914511_45042268	19914511	10
+Padded-hoot knit jacket	146	0	f19254937_42239032	19254937	6
+Padded blazer jacket	146	0	f19082056_41756592	19082056	10
+Padded single-breasted jacket	146	0	f19603056_43847386	19603056	8
+Padded zip-up windbreaker	146	0	f20975321_51088713	20975321	8
+Laminar water-resistant hooded jacket	146	0	f17765199_37458514	17765199	8
+Zip-up goose down jacket	146	0	f21294324_51356629	21294324	8
+Zipped padded gilet	146	0	f18803536_40862395	18803536	8
+Single-breasted layered padded blazer	146	0	f21357918_51348396	21357918	10
+Logo-embroidered cotton T-shirt	146	0	f20928926_51009316	20928926	0
+Layered single-breasted coat	146	0	f21011196_51087660	21011196	9
+Hooded padded jacket	146	0	f22119251_51930319	22119251	8
+Zipped hooded padded coat	146	0	f20810322_50718119	20810322	9
+Logo-print quilted padded coat	146	0	f22005556_51798835	22005556	9
+Concealed-fastening hooded coat	146	0	f22012704_51780982	22012704	8
+Chest-pockets shirt	146	0	f20134007_50209272	20134007	8
+Zipped down hooded coat	146	0	f17175567_34941105	17175567	9
+Logo-print zip-up hooded down coat	146	0	f21357919_51356360	21357919	9
+Gilet insert padded coat	146	0	f14283098_20972249	14283098	9
+Padded gloss bomber jacket	146	0	f19630394_43988278	19630394	8
+High-neck padded hooded jacket	146	0	f21271590_51233761	21271590	8
+Logo-embroidered crew neck jumper	146	0	f19720717_44145355	19720717	4
+Plain linen shirt jacket	146	0	f19883352_44732340	19883352	8
+Long-sleeve hooded jacket	146	0	f19886369_44773347	19886369	9
+Contrasting-sleeves padded gilet	146	0	f14905460_24532915	14905460	8
+Button-up single-breasted blazer	146	0	f20116060_50038472	20116060	10
+Panelled zip-up hooded jacket	146	0	f19865014_44714075	19865014	8
+Hooded waterproof jacket	146	0	f15100413_25713135	15100413	8
+Button-up funnel neck sweater	146	0	f18898839_41122252	18898839	4
+Padded press-stud vest	146	0	f19867985_44714470	19867985	12
+Long-sleeve button-up coat	146	0	f18676384_40407749	18676384	9
+Metropolitan hooded parka coat	146	0	f19346379_42691704	19346379	9
+Logo-patch padded puffer jacket	146	0	f18542198_39998728	18542198	8
+Zip-fastening hooded jacket	146	0	f19597109_43864784	19597109	8
+Chunky-knit hooded jacket	146	0	f19338484_42474071	19338484	8
+Hooded goose down jacket	146	0	f20506754_50537302	20506754	8
+Logo-embossed cotton T-shirt	146	0	f20867513_50864470	20867513	0
+Concealed zip-fastening parka	146	0	f21004131_51117094	21004131	9
+Quilted hooded jacket	146	0	f18745518_40575300	18745518	8
+Double-breasted blazer	146	0	f22004853_51797520	22004853	10
+High-neck padded jacket	146	0	f20506751_50535266	20506751	8
+Logo-embroidered jersey sweatshirt	146	0	f20853217_50808065	20853217	5
+Hooded parka coat	146	0	f14222798_20164420	14222798	9
+Ultralight down bomber jacket	146	0	f19630392_43949820	19630392	8
+Laminar panelled sneakers	146	0	f21981306_51808761	21981306	21
+Flap-pockets hooded jacket	146	0	f21008796_51101063	21008796	8
+Button-placket polo shirt	146	0	f19521290_43875331	19521290	1
+Button-up virgin wool blend cardigan	146	0	f21282506_51341209	21282506	4
+Hooded coat	146	0	f14083208_18673842	14083208	9
+Shortsleeved crew neck T-shirt	146	0	f19698776_44144046	19698776	0
+Arandelle hooded padded jacket	146	0	f21736046_51706796	21736046	8
+Detachable-hood windproof padded jacket	146	0	f21689463_51642303	21689463	8
+Padded high-neck gilet	146	0	f18539125_39999960	18539125	12
+High-neck padded down jacket	146	0	f21603841_51792354	21603841	8
+Laminar 2Layer Gore-Tex padded coat	146	0	f20718550_50671853	20718550	9
+Feather-down padded blazer	146	0	f20586254_50572472	20586254	10
+Layered padded blazer	146	0	f19361108_42723627	19361108	10
+Camouflage-print hooded jacket	146	0	f15112405_25757766	15112405	9
+Zipped-up padded vest	146	0	f19093619_41958342	19093619	12
+Layered hooded short coat	146	0	f15870803_29407894	15870803	9
+Hooded padded mid-length coat	146	0	f21351775_51446701	21351775	9
+Zipped fitted hoodie	146	0	f18170061_38726840	18170061	6
+Corduroy padded jacket	146	0	f22019548_51827888	22019548	8
+Quilted zip-up padded jacket	146	0	f20872382_50792542	20872382	8
+T-shirt mm giro St. bicolor	146	0	f19669066_43983739	19669066	0
+Single-breasted herringbone coat	146	0	f21292853_51367447	21292853	9
+Notched-lapel single-breasted blazer	146	0	f21735126_51734050	21735126	10
+Cazadora Laminar hooded jacket	146	0	f21001108_51057935	21001108	8
+Chaleco feather-down padded gilet	146	0	f17771188_37620146	17771188	12
+Padded zip jacket	146	0	f19255573_42198991	19255573	8
+Contrast lining lightweight jacket	146	0	f19623480_43862988	19623480	8
+Sleeve patch-pocket cotton sweatshirt	146	0	f20638081_50774209	20638081	4
+Logo-plaque padded-design jacket	146	0	f21418204_51433303	21418204	8
+Paneled hooded down jacket	146	0	f18917639_41300400	18917639	8
+High-neck down padded gilet	146	0	f21689187_51602196	21689187	12
+Embroidered-logo detail sweatshirt	146	0	f19747667_44307364	19747667	5
+Wool-panelled padded jacket	146	0	f19428841_43329485	19428841	8
+Zipped-up hooded parka coat	146	0	f18849784_41313787	18849784	9
+Single-breasted padded jacket	146	0	f15966229_29737868	15966229	9
+Detachable-hood feather-down jacket	146	0	f20585272_50574041	20585272	8
+Reversible quilted padded gilet	146	0	f19477524_43440508	19477524	12
+High-neck single-breasted coat	146	0	f21943102_51752189	21943102	8
+Laminar high-neck parka	146	0	f21980450_51810623	21980450	9
+Zip-up hooded padded jacket	146	0	f20866634_50864485	20866634	8
+Hooded zip-up raincoat	146	0	f17818215_37467058	17818215	9
+Short hooded coat	146	0	f15878843_29328665	15878843	9
+Intarsia-knit logo scarf	146	0	f21941837_51761750	21941837	33
+Padded waistcoat	146	0	f13140660_14235039	13140660	8
+Short-sleeve polo shirt	146	0	f16446312_31784429	16446312	1
+Padded hooded coat	146	0	f15600058_28140558	15600058	9
+Quilted lining hood coat	146	0	f15673357_28468071	15673357	9
+Laminar padded jacket	146	0	f21688321_51972027	21688321	8
+Zip-up padded down gilet	146	0	f18549648_40014534	18549648	12
+Gortex logo-print hooded raincoat	146	0	f20513443_50550872	20513443	9
+High-neck hooded padded jacket	146	0	f20508135_50534710	20508135	8
+Hooded zipped-up gilet	146	0	f19093614_41965986	19093614	12
+Logo-patch padded hooded jacket	146	0	f20922552_50951172	20922552	9
+Quilted-lining layered jacket	146	0	f19429441_43330268	19429441	8
+Hooded padded parka coat	146	0	f21927510_51764156	21927510	9
+Laminated hooded padded jacket	146	0	f20606451_50595525	20606451	8
+Resort hooded parka	146	0	f21288730_51340497	21288730	9
+Reversible padded down gilet	146	0	f18772739_40842948	18772739	12
+Lightweight cashmere hooded bomber jacket	146	0	f22005542_51824781	22005542	8
+Hooded down-filled jacket	146	0	f19168616_42165304	19168616	8
+Fine-knit virgin wool jumper	146	0	f21281643_51339599	21281643	4
+Concealed-zip padded coat	146	0	f18709230_40527522	18709230	9
+Patch-pocket field jacket	146	0	f19768336_44483001	19768336	8
+Buttoned-up padded jacket	146	0	f19590794_44090225	19590794	8
+Logo-print long-sleeve sweatshirt	146	0	f18542188_39996859	18542188	5
+Spread-collar cotton shirt	146	0	f19535727_44112873	19535727	2
+Striped crew-neck jumper	146	0	f18531882_39948936	18531882	4
+Zip-up drawstring hood waistcoat	146	0	f19833349_44666682	19833349	12
+Quilted sleeveless gilet	146	0	f21980955_52064809	21980955	12
+Reversible long-sleeve hooded jacket	146	0	f20569634_50615569	20569634	8
+Logo-plaque crew-neck jumper	146	0	f22099216_52060833	22099216	4
+Double layer down jacket	146	0	f12973400_13622348	12973400	8
+Ribbed panelled down jacket	146	0	f19168643_42022151	19168643	8
+Logo-plaque faux-fur lining coat	146	0	f21445949_51456496	21445949	9
+Resort hooded wool jacket	146	0	f20513442_50550399	20513442	8
+Padded double-breasted coat	146	0	f21279941_51330606	21279941	9
+Metropolitan padded parka	146	0	f22147591_52009459	22147591	9
+Roll-neck wool knit jumper	146	0	f20840763_50704971	20840763	4
+Single breasted blazer	146	0	f14905975_24440786	14905975	10
+Monogram-pattern suede sneakers	146	0	f21445947_51442667	21445947	21
+Padded straight fit jacket	146	0	f13003813_13731756	13003813	8
+Laminar reversible coat	146	0	f21261932_51202811	21261932	9
+Layered-design padded jacket	146	0	f18684645_40552434	18684645	8
+Super Matt padded jacket	146	0	f20560200_51458266	20560200	8
+Multi-pocket goose down jacket	146	13	f19318800_42540666	19318800	8
+Button-down fitted jacket	146	0	f18780967_40846380	18780967	8
+Drawstring-waist trousers	146	0	f18145302_38597581	18145302	16
+Hooded puffer jacket	146	0	f18544551_39996678	18544551	8
+Button-up quilted padded jacket	146	0	f20809863_50707919	20809863	8
+High-neck button-up jacket	146	0	f21505721_51739790	21505721	8
+Hooded padded gilet	146	0	f21856707_51822121	21856707	12
+Zip-up padded hooded coat	146	0	f20544327_50559790	20544327	9
+Concealed-fastening parka coat	146	0	f19699732_44077956	19699732	12
+Globe Fast5degradable down bomber jacket	146	0	f18915667_41241486	18915667	9
+Zip-up padded coat	146	0	f19203969_42271991	19203969	9
+Metallic-effect detail sneakers	146	0	f19205499_43239290	19205499	21
+Double-breasted brushed peacoat	146	0	f22004857_51797730	22004857	9
+Double-breasted wool coat	146	0	f19068692_41635999	19068692	9
+Mid-length zip-up coat	146	0	f18655839_40528428	18655839	9
+Double-breasted high-neck coat	146	0	f20636887_50607110	20636887	9
+Detachable-hood feather-down padded jacket	146	0	f20809967_50705429	20809967	8
+Zip-up padded down jacket	146	0	f20084543_50071745	20084543	8
+Logo-plaque padded hooded coat	146	0	f21524029_51538080	21524029	9
+Detachable-hood zip-up vest	146	0	f18106480_40299735	18106480	8
+Logo-embroidered cotton polo shirt	146	0	f20854745_50852973	20854745	1
+8053 Oxford	147	0	a41NCe+9JLYL	B093S42YZY	24
+Cabrillo	147	0	a41jGUdjnbeL	B07R8B3654	25
+Combs Poly Casual Boots	147	0	a41ll2RxIhZL	B01LZ93E6E	25
+Boyle Slip-On Loafer	147	0	a41F4MLRtOpL	B0BG1D2G2F	23
+Vegan Jadon II 8-Eye Synthetic Platform Boot and Women	147	0	a31WjcQxWxrL	B0756MJHCX	25
+Hardie Chelsea Boot	147	0	a41cpK2KU5+L	B0BT9HS36B	25
+1460 8 Eye Boot	147	0	a31I35QvUdXL	B012Q6A9FQ	25
+Coronado Oxford	147	0	a41MtcbauvyL	B0C648SH8J	24
+1461 Bex Smooth Oxford	147	0	a41oZXDBmUsL	B01LYXFT2M	24
+1461 Black Nappa 3 Eye Shoe	147	2	a31qKz3NyKjL	B0C62M2Z67	24
+Work Construction Boot	147	0	a41qAro8UIjL	B0BM9K6Q3Q	25
+Ledger Static Dissipation Light Industry Boots, Dark Brown, 9	147	4	a31QHD4rQ7iL	B08DS9XFXM	25
+PENLY Chelsea TAN GREENLAND	147	20	a41V38hgsFPL	B082VYSPTC	25
+HARDIE Boot	147	2	a41+GHxdB3jL	B079RMTT59	25
+1461 Oxford	147	0	a41+B4fCye2L	B07LGDWBLT	24
+Newton Boot	147	0	a41S27sTYpsL	B01AKRJ49K	25
+5 Tie Shoe Oxford	147	0	a41G-D+7kw0L	B08PB7DHGJ	24
+Sussex Chukka Boot	147	0	a41-yZVOt29L	B09S486X4J	25
+Maleke Ankle Bootie	147	0	a413NMcgWNBL	B01DAOYCCY	25
+Work Bolt ST	147	0	a41hlD+44UfL	B07BXM5XMT	25
+Terry Charro Sandal	147	0	a41fgOg-937L	B0743VC4YM	26
+Dante Oxford	147	0	a41cfEF8+vCL	B086PDNCJC	24
+Myles Black Brando Sandal	147	2	a31p-TB9TaBL	B0743WD5QH	26
+Strap Sandal	147	0	a41i4kWCoKLL	B0C62X5HXD	26
+Austin Chukka Boot	147	0	a411fTUJRv7L	B0727QJVFR	25
+Rometty Ii Chelsea Boot	147	0	a41WRTXSDd6L	B0C214Z9D9	25
+Chukka Fashion Boot	147	0	a31d9RstC0UL	B07X8DDQ73	25
+Oakford Chelsea Boot	147	0	a41d-VElNreL	B08529LL6R	25
+Mayport Chukka Boot	147	0	a41ixKzzWvhL	B00LZZH67E	25
+Chelsea Boot	147	0	a41J6OA-s5XL	B0BCQM4BWY	25
+Vegan 2976 Chelsea Boot	147	0	a31O9RMbTEbL	B0C68XVRDB	25
+2976 Wintergrip Snow Boot	147	0	a31YQ7tY9fnL	B0C7PTB2ZM	25
+Pressler Oxford	147	0	a41meXjCpqFL	B01N1700BS	24
+Crofton Ankle Boot	147	0	a51W0uYPVAaL	B079RMZY8T	25
+Gladiator with Buckle Strap Sandal	147	0	a418lnDKULrL	B09XY6FRRL	25
+Tipton Chukka Boot	147	0	a41j58vnDnlL	B07LGHNBDP	25
+Jadon Hi	147	0	a31tu9-ta4mL	B07X9J66YX	25
+Hazeldon Black Loafer	147	2	a313jdC+8UcL	B072MFJNX4	23
+8250 Chelsea Non Steel Work Boot	147	0	a41Lh6n6kocL	B009LHV6DS	25
+Delray Oxford	147	0	a41g90avpzVL	B0941HV7BQ	24
+Lace Fashion Boot	147	0	a41tu1DJNYSL	B089PVBKHB	25
+Work Industrial Boot	147	0	a41TeSOs5BVL	B0BNWD36KS	25
+Ember Chukka Boot	147	0	a41JXV3bmMVL	B016YR7WBW	25
+Cavendish Oxford	147	0	a31XDYxunoiL	B01MXVR5DL	24
+Hardie Chelsea	147	0	a41+GHxdB3jL	B079RNJWGD	25
+Hazeldon Dark Brown Loafer	147	4	a41Bv0+uC+lL	B071WKC7F6	23
+Holford Construction Boot	147	0	a31aryBIf3uL	B07NFFWFTK	25
+Lombardo Fashion Boot	147	0	a51Q-McHzXoL	B08QN3LGZ4	25
+Chilton	147	0	a41WlREXW1IL	B07XCFD469	26
+Coburg Wyoming Chukka Boot	147	0	a41RQ7UWgp8L	B01AOIVAHO	25
+Lyme Chelsea Boot	147	0	a41FaKqwVmML	B012UA5DJ0	25
+Church Monkey Boot	147	0	a5100qR8n3oL	B00L679RG4	25
+Adults Dr Martens 8092 Archive Cut Out Summer Open	147	0	a416LiGouxtL	B07DW7R435	26
+Octavius Lace Shoe	147	0	a41RR5gX57fL	B00LZX08MG	24
+Alderton Black Greenland Construction Boot	147	2	a514mZH2GRhL	B071L8YPYT	25
+Pearson Sandal	147	0	a41yqUgHFDVL	B0B26JGX43	26
+Lubbock Oxford	147	0	a41Pi08e1hqL	B06Y6N5MT1	24
+Gladiator with Buckle Strap Sandal	147	0	a418cpEg4mVL	B07T1NHDCH	26
+Victor Chelsea Boot	147	0	a41A9lR1ZBfL	B00X5WVXME	25
+Combat Boots	147	0	a41X63dZQp6L	B09KYX5QRG	25
+Sawyer 3 Desert Boot	147	0	a41iQ3aUYawL	B00LZXCMRA	25
+Lea Chukka Boot	147	0	a41yIrfOBQ0L	B012U9UK5I	25
+Vincent Mid Calf Boot	147	0	a41S6YJg1gYL	B078ZJS4PV	25
+Kelham Ankle Boot	147	0	a51ZqFqxndQL	B082VYSPGS	25
+Elsfield Oxford	147	0	a41gEv+w2OVL	B0941LDWK9	24
+Sawyer Chukka Boot	147	0	a41mhn9LY07L	B00LZXCRGG	25
+Low-Top Trainers	147	0	a31LNGrquiaL	B079P6FY44	23
+Bonny Ii Chukka Boot	147	0	a41N6snXaTFL	B0798JCD89	25
+Will Ankle Bootie	147	0	a316QPwInEbL	B01MYXBISI	25
+Cairo Lo Oxford Flat	147	0	a31EtmdV3H2L	B089Q3RRCN	24
+Dunston	147	2	a41tf2iVowKL	B077KB5LRM	23
+Work Boot	147	0	a41eXgHOTRkL	B07HYXN38J	25
+Eason Ankle Bootie	147	0	a414RVzo7LxL	B01MSDZC3N	25
+Eason Ankle Bootie	147	0	a41b1Ox8kvEL	B01IDN7DJQ	23
+Wilde Chukka Boot	147	0	a41PcTXnEBgL	B0131XS6C6	25
+2976 Antique Temperley Chelsea Boot	147	0	a41YrbnJ6Y5L	B093XD1JVW	25
+Gilmer Oxford	147	0	a414WcWUgeKL	B071CDH23C	24
+1460 Mid Calf Boot	147	0	a416gTsQSf4L	B078ZKXY4L	25
+Suffolk	147	0	a41XSp4TXEHL	B07VXJQC29	25
+Tipton Low Oxford	147	0	a31qxjE-lR9L	B07L87F8BK	23
+Tipton Low Oxford	147	0	a314wRv-cG4L	B07L85ZB58	24
+Combs Nylon Combat Boot	147	0	a51pmLILkoFL	B00LZXE4JY	25
+Penton Penny Loafer	147	0	a41gkpoEPitL	B01LZ8LP0U	23
+1460	147	0	a41qoiwrSqOL	B07DW4X3SS	25
+1460 two-tone leather boots	147	0	f17497903_37613882	17497903	25
+Adrian Snaffle leather loafers	147	0	f21723901_52031541	21723901	23
+Jorge II leather mules	147	0	f21989041_52029072	21989041	26
+Vintage 1460 leather ankle boots	147	0	f16953107_35033324	16953107	25
+Pearson open-toe sandals	147	0	f18488341_39944733	18488341	26
+Isham suede mules	147	0	f21054275_51570548	21054275	23
+Leather derby shoes	147	0	f19119927_41929597	19119927	24
+1461 3-Eye lace-up shoes	147	0	f17559670_36581988	17559670	24
+Woodard lace-up leather boots	147	0	f22097929_51917055	22097929	25
+Pascal ankle boots	147	0	f17575121_36593482	17575121	25
+8053 suede loafers	147	0	f21536582_51538984	21536582	23
+Bex Toe Cap ankle boots	147	0	f18112401_38489716	18112401	25
+1460 Pascal lace-up combat boots	147	0	f20078539_50091592	20078539	25
+Ankle lace-up boots	147	0	f17732654_37317718	17732654	25
+Caged-design leather sandals	147	0	f19951907_44849184	19951907	26
+Jadon Buttero leather ridged-platform boots	147	0	f19961692_50660741	19961692	25
+Vegan 2976 Chelsea boots	147	0	f17433796_36331223	17433796	25
+1460 Contrast-Stitch ankle boots	147	0	f19038780_41964508	19038780	25
+1460 Danuibo leather boots	147	0	f21030457_51859213	21030457	25
+Lace-up Derby shoes	147	0	f14171770_19027334	14171770	24
+Jorge slingback suede sandals	147	0	f20470198_50557831	20470198	26
+1461 Wacko Maria oxford shoes	147	0	f21112517_51557014	21112517	24
+1461 Eye Ocelot derby shoes	147	0	f20071121_50077411	20071121	24
+Chunky lace-up boots	147	0	f18305606_39458548	18305606	25
+1460 Pascal suede boots	147	0	f20116677_50116127	20116677	25
+Leather ankle boots	147	0	f19512096_43693304	19512096	25
+Classic ankle boots	147	0	f15661024_28804430	15661024	25
+1460 smooth leather boots	147	0	f18902190_43236707	18902190	25
+Chunky-sole ankle boots	147	0	f16003213_29992579	16003213	25
+Lace-up shoes	147	0	f14344133_20849532	14344133	24
+Tassel-detail leather loafers	147	0	f19939017_44914470	19939017	23
+101 lace-up suede boots	147	0	f21723900_52029254	21723900	25
+1460 lace-up leather boots	147	0	f17629582_36756555	17629582	25
+1460 8-Eye leather boots	147	0	f17589320_36571373	17589320	25
+Adrian suede loafers	147	0	f19489011_43847359	19489011	23
+Dante low-top sneakers	147	0	f20117403_50098912	20117403	21
+Adrian tassel loafers	147	0	f14734109_23639912	14734109	23
+Lace-up fastening leather shoes	147	0	f20068798_45342125	20068798	24
+2976 Leather Chelsea Boots	147	0	f19919386_44959772	19919386	25
+1460 Bex ankle boots	147	0	f18167750_39511025	18167750	25
+Gryphon sandal	147	0	f13754443_21624002	13754443	26
+Penton leather loafers	147	0	f21365474_51354497	21365474	23
+'1461' suede Derby shoes	147	0	f19854741_44683082	19854741	24
+8053 leather derby shoes	147	0	f22163910_52023598	22163910	24
+Thurston Crazy Horse shoes	147	0	f19144368_42110038	19144368	24
+101 lace-up boots	147	0	f17325049_35713167	17325049	25
+Bex Toe-Cap lace-up shoes	147	0	f18113329_38489701	18113329	24
+1461 Quad leather derby shoes	147	0	f21978662_51807808	21978662	24
+Suede Derby shoes	147	0	f19576585_43762549	19576585	24
+1461 leather Oxford shoes	147	0	f21390866_51395166	21390866	24
+Jadon II platform leather boots	147	0	f21723911_52029069	21723911	25
+1460 Vintage combat boots	147	0	f15485559_30526398	15485559	25
+Adrian textured-finish loafers	147	0	f21636091_51686974	21636091	23
+Chunky lace-up leather boots	147	0	f16046139_30037405	16046139	25
+1460 Smooth boots	147	0	f13986929_18768765	13986929	25
+1461 lace-up Derby shoes	147	0	f19431684_43431222	19431684	24
+Lace-up suede derby shoes	147	0	f19302653_44242023	19302653	24
+1461 Bex leather oxford shoes	147	0	f21031408_51352719	21031408	24
+Audrick 8-Eye Lux boots	147	0	f21030462_51088021	21030462	25
+Adrian leather tassel loafers	147	0	f20211027_50217409	20211027	23
+Suede lace-up utility boots	147	0	f19528146_43905341	19528146	25
+Jorge leather mules	147	0	f18428213_39681823	18428213	26
+Bex Derby shoes	147	0	f16264141_32555486	16264141	24
+Vegan 1460 Bex mono boots	147	0	f17433808_36330568	17433808	25
+8-eye ankle boots	147	0	f19227297_42132452	19227297	25
+101 Bex boots	147	0	f17548705_36634998	17548705	25
+1460 Kudo ankle boots	147	0	f17887922_39264477	17887922	25
+X Pleasures tie-dye 1461 derby shoes	147	0	f18341132_39575556	18341132	24
+Isham suede monk shoes	147	0	f21054274_52022839	21054274	24
+Vintage 3989 leather brogues	147	0	f21741177_52016117	21741177	24
+2976 ankle-length Chelsea boots	147	0	f19035880_41542553	19035880	25
+1460 Nappa leather boots	147	0	f21030460_51128873	21030460	25
+Mie Vintage tassled leather loafers	147	0	f16952259_35959074	16952259	23
+2976 Bex ankle boots	147	0	f18098277_39471115	18098277	25
+Penton Bex loafers	147	0	f18875226_41625884	18875226	23
+Adrian Quad 55mm leather loafers	147	0	f21980181_51807563	21980181	23
+Adrian Bex boots	147	0	f17327615_35892642	17327615	25
+2976 smooth-grain boots	147	0	f21241584_51195940	21241584	25
+Dante suede lace-up sneakers	147	0	f22097826_51915173	22097826	21
+'1461' Derby shoes	147	0	f11311425_6270712	11311425	24
+2976 Bex Smooth-leather Chelsea boots	147	0	f19039363_41965521	19039363	25
+Vintage round-toe leather boots	147	0	f18027153_45046503	18027153	25
+Dante lace-up leather sneakers	147	0	f18832313_40945428	18832313	21
+1460 lace-up ankle boots	147	0	f19034921_41542076	19034921	25
+1460 smooth-leather boots	147	0	f17362998_35826015	17362998	25
+X Browns 1461 suede derby shoes	147	0	f20151714_51437025	20151714	24
+1460 Mono leather boots	147	0	f17530844_36395561	17530844	25
+Rikard 8 iFusion ankle boots	147	0	f18900607_42699628	18900607	25
+1461 calf-leather oxford shoes	147	0	f20116778_50276218	20116778	24
+2976 Quad platform ankle boots	147	0	f21029945_51135978	21029945	25
+Thurston Crazy Horse Chukka boots	147	0	f19144345_42110187	19144345	25
+Slip-on leather boots	147	0	f18315849_39221244	18315849	25
+Adrian leather loafers	147	0	f20118330_50076909	20118330	23
+2976 Chelsea leather boots	147	0	f21031399_51128809	21031399	25
+Leather lace-up booties	147	0	f15492018_30456220	15492018	25
+Jadon leather combat boots	147	0	f21031402_51349417	21031402	25
+1460 Bex leather boots	147	0	f15840247_29115453	15840247	25
+Adrian Snaffle suede loafers	147	0	f21738064_52017192	21738064	23
+Jadon Hi leather boots	147	0	f21729822_52029122	21729822	25
+1461 leather lace-up shoes	147	0	f21537506_51539316	21537506	24
+Jadon III Vintage Pisa leather ankle boots	147	0	f21030461_51126403	21030461	25
+Rikard leather derby shoes	147	0	f19938120_44912790	19938120	24
+1461 Derby shoes	147	0	f16265107_32554839	16265107	24
+Chunky lace-up 35mm leather boots	147	0	f19675255_44035547	19675255	25
+Lace-up ankle-length boots	147	0	f17351008_36076686	17351008	25
+Pascal leather boots	147	0	f22048112_52047862	22048112	25
+Faux-leather derby shoes	147	0	f19937590_44912778	19937590	24
+2976 Chelsea boots	147	0	f17520185_37194773	17520185	25
+X Undercover 1461 leather derby shoes	147	0	f19303385_43981296	19303385	24
+Lace-up boots	147	0	f13406894_50498537	13406894	25
+Jorge buckled sandals	147	0	f18296608_39269686	18296608	26
+1460 Milled leather boots	147	0	f22099124_51914433	22099124	25
+101 Streeter ankle boots	147	0	f18902192_42433706	18902192	25
+Jadon vegan-leather platform boots	147	0	f17446242_36519998	17446242	25
+1460 boots	147	0	f14173186_20034180	14173186	25
+Slip-on sandals	147	0	f18427284_39642301	18427284	26
+Vegan 1460 ankle boots	147	0	f17434623_36330569	17434623	25
+'Jorge' leather sandals	147	0	f19803939_44679589	19803939	26
+Daxton slip-on sandals	147	0	f17895658_40482710	17895658	26
+1460 Guard ankle boots	147	0	f18018281_38777010	18018281	25
+1461 polished leather shoes	147	0	f17254184_35386777	17254184	24
+Elasticated side-panel boots	147	0	f19068317_41673326	19068317	25
+Leather oxford shoes	147	0	f19389099_44283397	19389099	24
+1460 Pride leather lace-up boots	147	0	f19961689_50078363	19961689	25
+Isham Desrt Oasis suede mules	147	0	f22004388_52103506	22004388	27
+Combs Tech lace-up boots	147	0	f22097841_51921712	22097841	25
+1461 Vintage low-top Derby shoes	147	0	f16263585_32536754	16263585	24
+8053 suede derby shoes	147	0	f22005074_52104123	22005074	24
+Adrian tassel-detail leather loafers	147	0	f18142979_39050268	18142979	23
+X Browns Isham suede mules	147	0	f20152202_51438543	20152202	27
+Chelsea boots	147	0	f15775379_29284142	15775379	25
+Adrian Snafle leather loafers	147	0	f20069516_50077115	20069516	23
+101 leather ankle boots	147	0	f17548703_36637837	17548703	25
+Perforated-detailing leather brogues	147	0	f22154697_51991376	22154697	24
+Felix contrast-stitching derby shoes	147	0	f22044923_52047543	22044923	24
+Animal-pattern lace-up shoes	147	0	f18026119_42038011	18026119	24
+Jarrick platform-sole boots	147	0	f19068323_41675237	19068323	25
+Saddle leather loafers	147	0	f19960491_50078805	19960491	23
+1460 Pascal leather boots	147	0	f18903049_43238405	18903049	25
+2046 lace-up shoes	147	0	f20118343_50077256	20118343	24
+X Babylon 1470 Derby shoes	147	0	f19253663_42689548	19253663	24
+Doc Martens Coronado Oxford	147	0	a41MtcbauvyL	B018QFW70Q	24
+Fellside Steel Toe SD Light Industry Chelsea Boots, Black,	147	2	a41-cDPYxPiL	B0748ZDX9F	25
+Gabe Oxford	147	0	a41a5BdolO5L	B0B3DXZT5V	24
+Hardy Butterscotch Chelsea Boot	147	0	a41QcDPOMipL	B01N5K1J4F	25
+1460 Serena Collar Milo Faux Fur	147	0	a316BmcK3PPL	B09BNLL7DN	25
+Morris Oxford	147	0	a41vlfw8teVL	B00X5X3M8Q	24
+Hazeldon Oxford	147	0	a419mBNOzRcL	B01LXYELTR	24
+Rigal Fashion Sneaker	147	0	a41C+78qneeL	B01MXVR2SF	21
+1460 Carpathian Combat Boot	147	0	a516jFNVUPvL	B084SWHKJ9	25
+Rhodes Shoe Oxford	147	0	a41H65KNVhBL	B0C65NLP6H	24
+Hazeldon Black Shoes Oxford	147	2	a313jdC+8UcL	B01N1X8WIE	24
+Hardy Grey Chelsea Boot	147	9	a41tYAZAYbnL	B01NANSCDV	25
+Dr Martens 3989 Mono Smart Office Smooth Closed Toe	147	0	a41P76kxgnKL	B06X9PGM95	24
+Dr Martens Graeme II Polished Fashion Smooth Leather Chelsea	147	0	a413kOO2eKtL	B07SC9176N	25
+Hardie Chelsea Boot	147	2	a41BYAKQfKqL	B07NFG38CS	25
+1461 The National Gallery Oxford Shoe	147	0	a31qKz3NyKjL	B0B5T4PZQN	24
+1460 Fashion Boot	147	0	a41SjooIf5TL	B09JMRR42G	25
+Greig Oxford Boot	147	0	a412WEc1t6KL	B0759HG3Q7	25
+Galia Fisherman Sandal	147	0	a41dRTJB67jL	B01ICDB0RI	26
+1461 Antique Temperley Oxford	147	0	a41+GQP-p2OL	B01AKWO0YE	24
+Hayden Fisherman Sandal	147	0	a41VXB8M+h6L	B01ICDCDTM	26
+Nikolai Slide Sandal	147	0	a31Y02L46xJL	B07GBZ9LN2	26
+Monty Combat Boot	147	0	a41WE-FecCWL	B072M8K5KM	25
+Hickmire Slip-On Loafer	147	0	a41WNAOy9vgL	B01LXYELLF	23
+Geraldo Fisherman Sandal	147	0	a41zJAQ1I2RL	B0C643DZ6P	26
+101 BR Fashion Boot	147	0	a41X3D-jvN1L	B0759JHRB1	25
+Nikolai Slide Sandal	147	4	a411N6q6WxaL	B07DW3NBDR	26
+1460 Ajax Combat Boot	147	0	a41TJSR1+xbL	B00SB11XH4	25
+Emil Chukka Boot	147	0	a415Zvi5O-+L	B01AMI0JUA	25
+Awley	147	0	a41wATdbN6VL	B077K9PYT6	25
+Hardie Chelsea Boot	147	20	a413040wN5LL	B07NFH5KQV	25
+3 Eye Shoe Oxford	147	0	a31ZxW-DKsnL	B09BBX2MNF	24
+Bonny Chelsea Boot	147	0	a41Aq22Q-diL	B07RJD89GW	25
+Combs Tech Ii Combat Boot	147	0	a41O5yA+nNpL	B0BPCCZXDQ	25
+Fenton Sandal	147	0	a31jUFFAhd7L	B07GCJL22G	26
+1460 Canvas Combat Boot	147	0	a41bVkU0+y6L	B01AOJJMGY	25
+2976 Chelsea Boot	147	2	a31zxleCANnL	B01B251C0I	25
+Winchester Chukka Boot	147	0	a41JQgvN3AsL	B01AOJNRII	25
+Elmer Chukka Boot	147	0	a41M5ApRR27L	B0944NS1ZW	25
+Eldritch Combat Boot	147	0	a41GYp3VcLsL	B01AOK8AV6	25
+Baynes Kaya Chukka Boot	147	0	a4130SQ2o1UL	B01LXMM09O	25
+Adults Dr Martens Kassion Brando Summer Strappy Cut Out	147	0	a41nZWv+KdVL	B07DW9KT6T	26
+Monty Black Combat Boot	147	2	a41zb2xY1mhL	B071JG7QZH	25
+Padten Chukka Boot	147	0	a519kh3EWeLL	B00SB430D6	25
+Fawkes Oxford	147	0	a31Pj6MIOliL	B01M089D3P	24
+Rush EH ST Rigger Boots	147	0	a416h6J2nQ8L	B07CMD1TJ7	25
+Rakim Chukka Boot	147	0	a41CptnMIj9L	B01IDOO29E	25
+Fulmar 3 Eye Lace Up Shoes	147	0	a41rPz3vW5wL	B07D86M5TP	24
+Gymnastics Shoes Sneakers	147	0	a31Ofo20ze6L	B097LJSSJC	25
+Healy Oxford	147	0	a41XOrX-g7DL	B01LYLU3ON	24
+1460 Pascal Tie-Dye	147	0	a31JFTqz9Q3L	B08VHB87HG	25
+Baynes Wooly Bully Chukka Boot	147	0	a4126KqMAIPL	B01AKU7WKA	25
+Lakewood Oxford	147	0	a41enabu2vNL	B01AL2R5RM	24
+Mellows Oxford	147	0	a41V1MszS5KL	B01LY9ZA6J	24
+Combs Wazy Canvas Combat Boot	147	0	a41SMoUJsx9L	B01AL4Q0WG	25
+Oxfords	147	0	a41b9GXgaraL	B00IM57K3A	24
+Combs Washed Canvas Combat Boot	147	0	a51RzcG5aKVL	B01AL4C1VU	25
+1460 Pascal 8 Eye Boot Fashion	147	0	a41iqXJeLDTL	B0B26G8C7J	25
+Maleke-R21125001 Ankle Bootie	147	0	a41oofGvEAbL	B012U9V7CS	23
+Brennan Slip-On Loafer	147	0	a31QHdhi08ML	B01AMIONCA	23
+Buwick 6 Tie Boot Fashion	147	0	a411FE6N2ACL	B0B26RPF2Z	25
+Alderton Chukka Boot	147	0	a41UCirSLhcL	B01AMK1MPE	25
+Dr Marten 101 Arc 6 Eye Boots	147	0	a31AyLVVKZOL	B01N0VGACK	25
+1460 Pascal Ziggy	147	0	a41HEqTKSuXL	B083GS16JT	25
+1460 Mono Fl Combat Boot	147	0	a41zgONwWSOL	B01LWZ5VVC	25
+1461 Carpathian Oxford	147	0	a417bPDL4D3L	B01AKWIRHA	24
+Bonny Waxy Canvas Chukka Boot	147	0	a419fvoSr4-L	B01LZKXO0H	25
+2976 Crazy Horse Chelsea Boot	147	0	a312Klt2c9CL	B001383I2K	25
+Slide Sandal	147	0	a31LIIk+KvoL	B0C8C2HSK3	26
+Closed-Toe	147	0	a41TR6y-aU9L	B07D8B4LB1	24
+Calvin	147	0	a41oaM4OEdkL	B08323TND1	25
+1460 8-Eye Keith Haring Boots	147	0	a41TboWRiVQL	B08NTC9V5F	25
+1461 Soft Buck Oxford	147	0	a415ObyoVNhL	B01AKVY2S4	24
+Hardie Connection Chelsea Boot	147	0	a41WIAcdY7xL	B089PYZ5MG	25
+Mace Combat Boot	147	0	a41YRnDFnyxL	B01ITRMQMK	25
+Caspian Alternative Boot	147	0	a31+wI3JH2sL	B07DW9M2L2	25
+Sabien Western Boot	147	0	a41iKDc8oLzL	B01AKRDPYK	25
+1461 Iced 3-Eye Shoes	147	0	a41xRh42rGBL	B08TCCB3BR	24
+1490 ALT Combat Boot	147	0	a41VWJAzUSUL	B01N2YKDVA	25
+Bonny Chukka Boot	147	0	a411NdP36DnL	B081XR7LZV	25
+Cavendish Knit Oxford	147	0	a41iyxqcS3EL	B0759HPWXP	24
+Derry Black Temperley Chukka Boot	147	2	a41qjkng9HVL	B01MZ4QP4A	25
+Quincy 77 Fashion Boot	147	0	a41hlR1VfN6L	B07FL5TQ7F	25
+Talib Wooly Bully Winter Boot	147	0	a51X3hTyPZLL	B01AKTB4QY	25
+Rigal Mh Boot	147	0	a41do3qGUAkL	B01ICAUFOU	25
+1461 Pride	147	0	a11Dv6iNcmnL	B09JCRGX7Q	25
+Page 8-Eye Boot Boots	147	0	a51vslUF3TCL	B01297WDC4	25
+Icon 2295 Steel Toe Heavy Industry Boots, Black, 8	147	2	a31e1RtVT2ML	B00TSDF6JU	25
+1461 Orleans Oxford	147	0	a41BiuW2-6TL	B071JM5WP9	24
+Work Industrial Boot	147	4	a41TeSOs5BVL	B01AKREB66	25
+CROFTON Utility TAN GREENLAND	147	20	a51W0uYPVAaL	B079RMS4KL	25
+Combs Tech 8 Tie Boot Fashion	147	0	a41xOlk4VWmL	B0B2723KNG	25
+Torriano Brando Oxford	147	0	a31UP4qs3zVL	B012UGMB1C	23
+TMNT Mikey 8-Eyelet Leatther Boot Green/Multi	147	8	a51E3HbkN-gL	B01AKX3IP0	25
+Deverell Ankle Bootie	147	0	a410oC3ii+SL	B01AKRSQ4Y	23
+1461 Hug Me Oxford	147	0	a41m-RWIFZTL	B01LXMMFTJ	24
+Unisexadult Strap Sandal	147	2	a41mX6bha-gL	B089Q498PG	26
+Winch 7-eye Lace-up Steel-toe Black Boot	147	2	a51doWzyCMmL	B013VOMWGG	25
+Padraic Monk Shoe	147	0	a41goWtyDbfL	B00X5WTHQS	24
+Rigal CDR Temperley & Cordura Fashion Boot	147	0	a51NuVOtta4L	B01N2Z1U0A	25
+1460 Combat Boot	147	2	a41OPQD2r2gL	B01NH0M0D5	25
+Ally Oxford	147	0	a31L0Il1CDIL	B011TMFWKK	24
+Solaris Black Temperley Sneaker	147	2	a4137+agDOQL	B01MT48T3H	21
+3989 Brogue BEX 5-Eye Leather Wingtip Shoe and Women	147	0	a416wvBr8M1L	B0CD32TBXY	24
+Jorge II Dark Brown Sandal	147	4	a41tEn0N2tsL	B0743STLZC	26
+Plaza Black Fashion Boot	147	2	a41yigdpV7LL	B01MZDTZX7	25
+Greig Oxford	147	0	a41D-7jzKT5L	B01AMIOPLY	24
+Louis Slip-On Loafer	147	0	a41m6gPgnsuL	B01GGIFY3C	23
+1460 Pascal Zip	147	0	a41cEkqWybqL	B08R67RBN4	25
+Toomey Slip-On Loafer	147	0	a415NAx8HHrL	B01IDN0JM4	23
+TMNT Raph 8-Eyelet Leatther Boot Green/Multi	147	8	a51aaEoO8qQL	B01AKXH0B8	25
+Adrian Loafer	147	0	a41VPxsJ887L	B01MR0N66M	23
+Crewe Black Sandal	147	2	a41hqBtdcmkL	B071KBWMJX	26
+1460 w	147	0	a41-TKToe4LL	B0BFL8B6ZR	24
+1461 Alt Oxford	147	0	a41SRNPklhDL	B01MS21NS5	24
+Harness 8 Eye Boots	147	0	a41-Xh4ZTFhL	B07VT6QSKY	25
+Lombardo Fashion Boot	147	2	a41Eho8MjKkL	B072BFYWYY	25
+Bonny	147	0	a41Ep5T58irL	B0B938JFDK	25
+Rigal CDR Temperley & Cordura Gunmetal Fashion Boot	147	0	a51CxDdNDHnL	B01N4J5MH1	25
+Half Shoes	147	0	a41C9W0mP9RL	B09FKWX4S2	24
+Mana Flip Flop	147	0	a316+gD3u1GL	B012UG73LK	26
+Denton Dark Brown Fashion Boot	147	4	a51sdIpRI4zL	B07544TPVP	25
+Sawyer Chukka Boot	147	2	a41mhn9LY07L	B00LZXCTSW	25
+Awley Dark Brown Crazy Horse Action UK 10	147	4	a41bhIWw7MNL	B06XBGQ932	25
+Horton Fashion Boot	147	0	a41j-E77yubL	B07591B264	25
+3989 Oxford	147	0	a41pggGivU+L	B073X77WTD	24
+3989 Brando+Suede Oxford	147	0	a41u61x+qCeL	B01M08CK1Q	24
+Cruise Cabrillo Leather Lace Up Boots Cherry Red	147	19	a41iFtId6wlL	B00SB39PGS	25
+Work Construction Boot	147	4	a4166Gn5jR-L	B07N5HSYP9	25
+Hardy Chelsea Boot	147	0	a41A9wb2x5fL	B0748HHWYK	25
+Coraline in Dark Brown Gizzly Leather Combat Boot	147	4	a41h8ovM1mzL	B01IDY84F2	25
+2976 Brando+Suede Chelsea Boot	147	0	a41bzSfIj41L	B01LZKXPO3	25
+Coburg Canvas+Mohawk Chukka Boot	147	0	a41BJt+5pOIL	B01AL34PT2	25
+Wilbur Sneaker	147	0	a31sdxGlqH8L	B01N1XI9FU	21
+Vincent Hk Mid Calf Boot	147	0	a41AftMRXEPL	B078ZKQKL5	25
+Edison Slip-On Loafer	147	0	a41R4Pg5Q5GL	B01AKRFSMC	23
+Combs Olive Fashion Boot	147	15	a41NWsJYAlZL	B01MZ4T8AO	25
+Kennet Dress Sandal	147	0	a41kt2fUM+dL	B0131XFGGK	26
+Maleke Chukka Boot	147	0	a41ceB33CDfL	B072DWXYRV	25
+Cavendish Temperley Leather Mono Sneaker	147	0	a41+k-5luxKL	B071NVSSYG	24
+Vegan Polley Shoes Cherry Red	147	19	a41VwHNY4WrL	B01N5KJPQ1	23
+Lexington	147	2	a416Ggz59daL	B078ZKK6FY	25
+1461 Shoes	147	0	a21VxgRm2g8L	B09JCQSZ1C	24
+TMNT Donnie 8-Eyelet Leather Boot Green/Multi	147	8	a517dVboxJ8L	B01AKX3WRE	25
+Leverton Oxford	147	0	a41LB0rHZxPL	B01AKREZU8	24
+Maclean Loafer	147	0	a31HMZ8we2rL	B015WKZZ6G	23
+Combs Ii Combat Boot	147	0	a41XPZv+bayL	B0798JCD8J	25
+Para Combat Boot	147	0	a51CaUXlXanL	B01AOK85M0	25
+Dante Wooly Bully Oxford	147	0	a41j0FAbBM-L	B01AKURDLI	24
+1460 Combat Boot	147	0	a41xt3j91nNL	B01ICEIL56	25
+Gryphon Gladiator Sandal	147	0	a41wxkVOAyxL	B00LZZB7ZG	26
+Harrisfield Black Ankle Boot	147	2	a41aebg1dpKL	B072HV5L1D	25
+Gabe Temperley Brogue Leather Flat Wing Tip Black Shoes	147	2	a41a5BdolO5L	B01ICBDNI4	24
+1461 Pw 3-Eye Shoe	147	0	a41ZMShlCdCL	B00IM5KRV2	24
+Lawton Chukka Boot	147	0	a41jtuv1JqTL	B01AOIVDWG	25
+Plaza Gunmetal Fashion Boot	147	0	a41H+TP-J2fL	B01N5T5ONG	25
+1461 Bex Ds	147	0	a41lBauytImL	B09PLFZ669	24
+Torriano Softy T Oxford	147	0	a41skQEHSerL	B01M1GRT2D	24
+1460 Disrupt HDW	147	0	a31NPSsTZ03L	B09QKV6G7G	25
+Effra Fisherman Sandal	147	0	a41c2x906I2L	B012UN7MBY	26
+Torriano Softy T Oxford	147	0	a31-xfVKM0dL	B01AOIU2AK	23
+Kamar Combat Boot	147	0	a419ELxnhKdL	B01ICC1UD8	25
+Denton Black Fashion Boot	147	2	a41CR0kAexHL	B01N1XCCJ5	25
+Slingback Sling Back Sandals	147	0	a410uDBGma3L	B001HK1S2G	26
+Myles II	147	0	a41uQBegj7JL	B07X9J5D43	25
+Dr Martens Holt Fashion Work Closed Toe Smart Ankle	147	0	a41dITPqPpML	B07DW6HTCT	25
+Furness Steel Toe Light Industry Boots, Aztec Crazy Horse,	147	0	a41NHKjI9b2L	B07HYZ3R52	25
+Vincent Hook Mid Calf Boot	147	0	a41LU2GoTOKL	B078ZKRRDV	25
+Whiton Softy T Chukka Boot	147	0	a31d1UUc2QuL	B01AKRIQT4	25
+Dante 6-Eye Raw Shoe	147	0	a410jU0NOOiL	B00LZXCH4S	23
+Pascal Decon Bone Naples Leather Fashion Boot	147	0	a41uc+r5a5yL	B0748HLJLH	25
+Horton Black Fashion Boot	147	2	a41dS6kILrFL	B01N0VWYCA	25
+1460 Pride 8 Eye Boots	147	0	a31ptlO-fuoL	B07DWBQ9VX	25
+Pascal Decon Black Naples Leather Fashion Boot	147	2	a41YJo-b8zlL	B01N1WZ1JQ	25
+Forster Sandal	147	0	a41kohMiiHnL	B0C67WW66Q	26
+1461 Decon Black Naples Oxford	147	2	a41uTUaKnEJL	B01MT3P816	24
+2976 Originals Chelsea	147	19	a41pqd1vUqvL	B079RL8QGK	25
+Solaris Fashion Sneaker	147	0	a41CAikPFiTL	B01AKRGK0G	21
+Winsted Chukka Boot	147	0	a41VqGblLufL	B01MSDZP6G	25
+Boyle Loafer	147	0	a415ovkE0wmL	B07FLB7717	23
+101 Arc 6 Eyelet Boot Burgundy	147	5	a41QWDJNLT1L	B01MS1ZG6H	25
+Ashfeld Dark Brown Oxford	147	4	a41pzUOMZ66L	B01N6PJNG6	24
+Vegan 1461 Oxford	147	0	a31YX-WsMttL	B09C1J98Z7	24
+Dryden Boot	147	0	a41F+uoduw2L	B001949JI0	25
+1461 Originals	147	19	a31z75DJPjUL	B079RLDLKS	24
+Wilbur Gaucho Loafer	147	0	a41sSCMpPUKL	B01N4J5RCD	23
+Adults 8092 Archive Cut Out Summer Open Toe Sandals	147	4	a416LiGouxtL	B07DW6KLDM	26
+Vintage Adrian Tassel Loafers	147	0	a21oLUbrgQyL	B09JCQDSHD	23
+Tarik TG	147	0	a41gZi1f2mTL	B09NYGZT3Z	24
+Chelston Chukka Boot	147	0	a41+wa2oczaL	B01M0VNQHU	25
+Winch Ns Ii Fashion Boot	147	2	a410tJhKuNEL	B09C14C12M	25
+Work Hardie	147	0	a41MOY7Nn9-L	B08BZY54XV	25
+Rigal Wv Combat Boot	147	0	a41viwqkhXYL	B01ICBC1IW	25
+Myles II 2 Strap Casual Sandal Black 8 Medium	147	2	a41u+Q78Le9L	B07SZJHDVW	26
+Platt Dress Sandal	147	0	a31GmvnuzyDL	B0131XEIKA	26
+Toren Lace Up	147	0	a51XD6irfWwL	B00194EVAQ	23
+Cabrillo Chukka Boot	147	0	a41jGUdjnbeL	B01LYLTYCG	25
+Whiton Reflective Chukka Boot	147	0	a416U2atr68L	B01AKRH1AY	25
+Boots EUR 45 Black	147	2	a31l+97G+YJL	B00CM9DUJK	25
+Plaza Olive Fashion Boot	147	15	a41spwGJdN2L	B01MYC775L	25
+Mayport Chukka Boot	147	2	a416l1EaQ6DL	B00LZZIBE6	25
+Bonny Indigo Chukka Boot	147	3	a41S1IxJX80L	B01N7MVZYS	25
+Derry Oak Temperley Chukka Boot	147	0	a41Un-vsRidL	B01N1XB0JV	25
+Coburg Black Ankle Boot	147	2	a41mGgv5DCyL	B01MTCYQ8J	25
+Bonny Canvas Fashion Boot	147	0	a419Ve8ym1gL	B071WYZTN3	21
+Pascal Ink Blot Backhand Combat Boot	147	0	a51oSApn4W4L	B01AKYBF8G	25
+Harrisfield Dark Brown Ankle Boot	147	4	a41AAZq5-HoL	B01MZ8FLIY	25
+1461 Di Antonio Renaissance Leather Lace Up Shoe Multi	147	13	a51JnPLUKTTL	B0131SVRNG	24
+Deluge Waterproof Safety Toe	147	4	a51mIU4OaljL	B01AKRBPVU	23
+Coronado Tan Loafer	147	20	a41N4ElO7cDL	B01MTCZW57	23
+Derry Cherry Temperley Chukka Boot	147	0	a41GlY1Y0q9L	B01MR11IVA	25
+8092 Fisherman Sandal	147	0	a51M72QBVZoL	B00UQCI1DA	26
+Myles II 2 Strap Casual Sandal Black 9 Medium	147	2	a41u+Q78Le9L	B07T6YW945	26
+1461 Iced 3-Eye Shoe	147	0	a41xRh42rGBL	B09B47SJR9	24
+1460 Smooth Leather Boot	147	0	a61xBKTEIBxL	B0C1PDSZ59	25
+Ankle Strap Sandal	147	0	a4128B4qRAHL	B09C1J7RVB	26
+Soren Boot	147	0	a5112r0DrF5L	B00188YVUS	25
+Brelade Sandals Charro	147	0	a41YN+2UGS2L	B00LZZP7FW	26
+V 2976 Quad Chelsea Boot	147	0	a41rkQYhdLeL	B0C678YWCK	25
+X Suicoke Mura Smooth Sandals	147	0	a316iYhqc9zL	B09DTDXCMM	26
+Coburg Tan Ankle Boot	147	20	a41ScXtkDYTL	B01MUEKIVR	25
+Whiton Hi Suede Waterproof Chukka Boot	147	0	a41sEznjVSNL	B01LYXFP1H	25
+Adventure Time 1460 Princess 8-Eye Boot Boots	147	0	a41OODWZ6+kL	B01AKZ5CDE	25
+Tipton Slip ON Shoe	147	2	a31ZZk5m6E+L	B07L7ZQKHB	24
+Castel Toon 8-Eye Boot Boots	147	0	a51fxt7L9L7L	B01AKZ8QLY	25
+Myles II Sandals	147	0	a41uQBegj7JL	B07T2NTHHQ	26
+Lavery Chelsea Boot	147	0	a51tNIGv6I0L	B00SBBJZV0	25
+LYME Chelsea Boot	147	20	a41F2drq2gEL	B01MSBF9ZC	25
+Brelade Sandals Black	147	2	a41mUzFF-83L	B00LZZNZCO	26
+Dante Boot	147	3	a41UkA2vaofL	B01ICCPBTM	25
+Spate EH Waterproof Insulate Safety Toe US)	147	0	a51VhZ8wFV9L	B01F2OVZQG	23
+Delray 3-Eye	147	0	a31+4kooT2aL	B01GGM20MQ	21
+Cabrillo 2 Dye Desert Boot	147	0	a41mXztLuv2L	B00SB3A8W8	25
+1461 Antique Temperley Oxford	147	4	a41+GQP-p2OL	B01AKWO1U2	24
+1461 Stud Shoes	147	0	a21GF7m+krWL	B09J59PYQH	24
+Snaffle Loafers	147	0	a21yiNjoTEdL	B09JCSY595	23
+Reboot 5 Eye Shoe	147	0	a311oqtHLR3L	B000GIUP4C	23
+1460 Tech Boots	147	0	a31mX8+BczpL	B09M8WYQSH	25
+Plaza Fashion Boot	147	0	a41J0pkuYaLL	B01MZDTZT6	25
+Quinton Tall Boot Black Ajax/Black Synthetic Nubuck/Black Extreme Spacer	147	2	a41RR+TIvGOL	B01MY3DMJ2	25
+Hynine	147	4	a51OGwEC8EOL	B07HV8H1X5	25
+Made In England 1490 RP 10 Eye Boots	147	0	a31dE21ky3rL	B07ZZBWGR7	25

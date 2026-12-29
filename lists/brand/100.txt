@@ -1,0 +1,617 @@
+Darwyn Fishermen Fisherman Sandal	100	0	a41BdJzjG19L	B0C65Q4XTW	26
+Classic Penny Loafer	100	0	a41mbEd5txDL	B09Y3PVWWL	23
+Get Your Kicks Blucher Fashion Sneaker	100	0	a41Y-9GXEJbL	B00SXYM7YC	21
+Get Your Kicks Mudguard Blucher Oxford	100	0	a41pehRL0YTL	B01N14DX1Z	24
+Darwyn Slide 2 Sandal	100	0	a318adEVpnHL	B094CNGZHY	26
+Get Your Kicks Slip-On Loafer	100	0	a31K+fZzC0eL	B00SXYMA0S	23
+Junction Point Slip on Oxford	100	0	a31CzJJ7GiaL	B0BN4V5JVD	23
+Boot	100	0	a41SRYLl-7lL	B0BWK771WM	25
+Colle Tie Sneaker	100	0	a4149C93f9eL	B079P89L9S	21
+Eureka Plus Slip on Oxford	100	0	a417seLf6-mL	B093QS45BW	23
+Charles Road Plain Toe Oxford	100	0	a41PBlBAKl0L	B017MGBN8C	24
+Classic Break Chukka Boot	100	0	a41FI83hN2sL	B01ABL9VAW	25
+Darwyn Xband Slide Sandal	100	0	a31kv-jS07CL	B08MWPZVV9	26
+Garett Plain Toe Oxford	100	0	a31axnVu7rLL	B09JLG9RSR	24
+Dressports 2 Go Plain Toe Oxford	100	0	a41sKKqZtY0L	B07NV249ML	24
+Style Leader 2 Apron Toe Oxford	100	0	a41WjdC09SCL	B09WGVGRQ3	24
+Zaden Plain Toe Oxford	100	0	a41F9z5V13mL	B08ZKVKKNP	24
+Darwyn Slide Sandal	100	0	a31D+VkzLdfL	B01JRQ9W74	26
+Ltp Slip on Slip-On Loafer	100	0	a31eXJuWTWUL	B07KWV95JW	23
+Modern Prep Penny Loafer	100	0	a415xIjguICL	B093SKPBSV	23
+Eureka Plus Mudguard Oxford	100	0	a41pQkC1C4kL	B07JF1B4SR	24
+Essential Details Water Proof Chukka Boot	100	0	a41hs5AnzlRL	B08MTYS1ZQ	25
+Charlesroad Captoe Oxford	100	0	a41RxmzInsHL	B0B7VR5H7F	24
+Charson Lace-Up Chukka Boot	100	0	a41jsH1e6rtL	B00SXZD7EU	25
+Marshall Plain Toe Oxford	100	0	a41l2aTnGreL	B01M1OLQOF	24
+Sp Wing Tip Oxford	100	0	a41XKQ8uZ0EL	B00OKSE16W	24
+Ellingwood Oxford	100	0	a31zkL3jcXHL	B093QNSHD7	24
+City Play Two Slip On Oxford	100	0	a41MkkqNstDL	B00XRFVJO6	23
+Rocsports Lite 2 Slip-On	100	0	a41jf0KbBQ4L	B00SSIXWBU	23
+Charles Road Slip-On Loafer	100	0	a31YKQ+tMblL	B017MGBNFU	23
+City Edge Lace Up Oxford	100	0	a41QN1ydTchL	B0B2L2YGSS	24
+RocSports Lite 2 Chukka Boot	100	0	a41b9RxQt1SL	B00SSJ0VUE	25
+Marshall Wingtip Oxford	100	0	a41u-tLIH8QL	B093VDWWTZ	24
+Eureka Plus Walking Boot	100	0	a410qH0EYKjL	B071NZZ87W	25
+Comp Truflex Slip Resistant Composite Toe Work Shoes	100	0	a41IIqjnJawL	B0C63SM733	23
+Luxury Cruise Penny	100	0	a41YNp3PcJIL	B00RVNOPK0	23
+Rhyder Venetian Loafer	100	0	a31zUPscJ+1L	B0C643FKR4	23
+Garett Wingtip Oxford	100	0	a31d20vL4mVL	B07PHTVDT1	24
+Charles Road Apron Toe Oxford	100	0	a41DAeLE7CwL	B071P2WQTW	24
+Palmer Venetian Loafer	100	0	a31pEZcGqV1L	B08QM4CQS8	23
+Patten Moc Boot	100	0	a41a3duXFPXL	B07TJSN146	25
+Patten Waterproof Moc Toe Boot	100	0	a41a3duXFPXL	B08W9B9Z5C	25
+Robinsyn Waterproof Plain Toe Oxford	100	0	a31DaXHd2qcL	B089P2PTQP	24
+Caldwell Plaintoe Ox Sneaker	100	0	a31UzACaJpfL	B08QM5CSF7	21
+City Edge Slip on Sneaker	100	0	a41HvdclXRrL	B07X3PZK8Z	21
+Robinsyn Waterproof Cap Toe Oxford	100	0	a31np+n-WpiL	B089P334CV	24
+Kingstin Blucher Oxford	100	0	a414MBV1TPzL	B01JIPHTBU	21
+Cold Springs Plus Moc Snow Boot	100	0	a41kv98T191L	B01ABLVDRQ	23
+Bennett Lane 4 Venetian Shoe	100	0	a31BhPuNaLbL	B073HHQ19C	23
+Kingstin Slip on Oxford	100	0	a41dM97vB0EL	B093SZVGB7	24
+Malcom Venetian Loafer	100	0	a31Tn+bq79OL	B098RD6CNF	23
+Waterproof Lead The Pack Apron Toe Oxford	100	0	a31V6-XvcadL	B01ABQ51L0	24
+Metro Path Blucher Walking Shoe	100	0	a312E0YXCW1L	B093SVFH7Y	24
+Road and Trail Waterproof Blucher Rain Shoe	100	0	a41G2yw8xh9L	B00SXYMC8S	25
+Essential Details Waterproof Wingtip Oxford Shoe	100	0	a31QUm5UhHtL	B0C2HVLV2W	24
+Sl2 Apron Toe Oxford	100	0	a31lGuJYS2BL	B09JTGNH49	24
+Total Motion Lite Slipon Sneaker	100	0	a31ZgWEVeQTL	B0817GV5GP	21
+Luxury Cruise Venetian Slip-On Loafer	100	0	a41x9frPph6L	B00MN7TVJO	23
+Sharp and Ready Chukka Oxford	100	0	a31yqzwY-x1L	B07KWV2L7W	25
+Derby Room Wingtip Black Shoe Oxford	100	2	a41gnYiLABHL	B07CHL88RT	24
+XCS Riggs Blucher Water Resistant Walking Shoe	100	0	a419sCp3qwnL	B093SJQQPV	22
+Style Purpose Plain Toe Oxford	100	0	a416i5eHp5QL	B01JRQA552	24
+Truflex Fly Slip on Mudguard Sneaker	100	0	a41zlVUgE4rL	B08QLZKV95	21
+Total Motion Sport Dress Oxford	100	0	a315meS0PHvL	B0B6LZ5VGP	24
+Zaden Ubal Oxford	100	0	a31mgxGYcD5L	B081795CK7	24
+Cold Spring Plus Low Tie Hiking Shoe	100	0	a41oJZ+-7SOL	B08MY8F539	22
+Trail Technique Adjustable Sandal	100	0	a41FYo042n3L	B07QX9D1DH	26
+Gentlemen WP Moc-Toe Mid Chukka Boot	100	0	a41JD-30JAtL	B00IU7IJWG	25
+XCS Spruce Peak Blucher Walking Shoe	100	0	a412dhhqD1sL	B095YPW1CF	24
+City Play Two Lace To Toe Oxford	100	0	a41eV8HUo-bL	B00XP4OY8M	24
+Derby Room Cap Toe Oxford	100	0	a41ru3j85F8L	B017MGBPGC	24
+Commercial Director Penny Loafer	100	0	a41Zapp-UhxL	B00R7912QS	23
+Prowalker Catalyst 3 Walking Sneaker	100	0	a41DN27omsAS	B07HHV3WY4	21
+Caldwell Twin Gore Slipon Sneaker	100	0	a41BHNIZjs2L	B0B6NV29KF	21
+XCS Cold Springs Mudguard Waterproof Boot Mid Calf	100	0	a31d8MOD1bKL	B07HRP4SBW	25
+Sp Cap Toe Oxford	100	0	a41J9oAUGm8L	B093XSVPL1	24
+Marshall Chukka Boot	100	0	a41bJk1mexxL	B093S6463T	25
+Rugged Bucks II Chukka Boot	100	0	a31LJGW8KQ3L	B07ZX6ZTNM	25
+Beckwith Plain Toe Oxford Sneaker	100	0	a41vOCT36ILL	B08ZKT193J	21
+Derby Room Wingtip Shoe in Brown	100	4	a41QV+9CA5AL	B075L3XDXG	24
+State O Motion U Bal Walking Shoe	100	0	a41Kuhgmn5hL	B00NCV3KCO	21
+State O Motion U Bal Walking Shoe	100	0	a41FIplKqz1L	B00NCV301U	23
+Charlesroad Slip on Oxford	100	0	a31YKQ+tMblL	B0BXKMKPLP	23
+Randle Slip On Oxford	100	0	a41L9gPuLRDL	B01JIPGBIC	24
+Bennett Lane 3 Venetian Slip-On Loafer	100	0	a41ZvmhTBhpL	B00MG73GLA	23
+9000 Prowalker Limited Edition	100	0	a31ag7klXUZL	B08THSH54H	24
+Randle Ubal Sneaker	100	0	a31jUk0z0-cL	B0B2M6J9FC	21
+Style Crew Apron Toe Oxford	100	0	a414xKKZWDnL	B00Z1C0KGQ	24
+Harmony Street Venetian Driving Moc	100	0	a41uSn2nAWML	B00R7948H8	23
+Jarvis Ubal Sneaker	100	0	a310hR8v22FS	B08ZKWL2N5	21
+City Play 2 Perf U-Bal Oxford	100	0	a41BBH1pvnRL	B00SXYM7XI	24
+City Play 2 Perf U-Bal Oxford	100	0	a319Llty2c3L	B00SNL5XKU	21
+Style Crew Bike Slip-On Loafer	100	0	a41wJUTct2qL	B00Z1BYI7E	23
+Toloni Ankle Bootie	100	0	a41cUiP-9ohL	B0BZ5GH43N	25
+We are Rockin' Lace to Toe Sneaker	100	0	a417PMK9K7GL	B093QVJ5VN	21
+Zonecush Rcspt Pt Boot	100	0	a41Y2rKzqquL	B00SSM8H1Q	25
+Marshall Rugged Cap Toe Ankle Boot	100	0	a41OSdxMmFHL	B078J3ZJJP	25
+Style Purpose Cap Blucher Oxford	100	0	a41aTo-ItHYL	B093T12MNQ	24
+Parsons Plain Toe Oxford	100	0	a31aoZB3i1ZL	B089P26X4V	24
+Get Your Kicks Quarter Strap Flat Sandal	100	0	a416pWqHU45L	B017MGBFA8	26
+Zaden Plain Toe Ox Oxford	100	0	a41yaefl2suL	B0B32WP3WD	24
+Jarvis Lace to Toe Sneaker	100	0	a41Da71tvWCL	B08ZKVRDHQ	21
+Metro Path Slip on Loafer	100	0	a31S8gDg4mvL	B093SS47WD	23
+Dustyn Fashion Boot	100	0	a31jLaL4JaEL	B078J54QP1	25
+Randle Slip-on Sneaker	100	0	a41UuUKnk5dL	B079MX3H8V	21
+Style Purpose Blucher Oxford	100	0	a412x6-VRDAL	B079J8T69X	24
+Curtys Penny Loafer	100	0	a41pnTY7OirL	B071R8BYRQ	23
+Cayleb Penny Loafer	100	0	a41EG8vVG0UL	B01N7WM8OU	23
+Bayley Venetian Ii Slip-On Loafer	100	0	a31pO9CJ7rzL	B01N1SOPN5	23
+Weather Ready Moc Toe Boot Hiking	100	0	a41cQPkSYOHL	B08ZKY5FSH	25
+Derby Room Perf Cap Toe Oxford	100	0	a41T5Xdg04uL	B01MU103DG	24
+Colden Chukka Boot	100	0	a41T12ePUhaL	B07PZHNYGW	25
+Airplane Crew Socks 1 Pair	100	0	a31o7gdGQvwL	B09GP1LRSZ	35
+Beckwith Double Gore Slipon Sneaker	100	0	a31eucrwMkkS	B08QM38B5L	21
+Harbor Point Lace To Toe Oxford Sneaker	100	0	a41l6ET7olmL	B013SN44QQ	21
+Harbor Point Lace To Toe Oxford Sneaker	100	0	a413KVaj2bGL	B013SO3KZ6	24
+Palmer Penny Loafer	100	0	a41kZsLhETSL	B08QM5Z1WY	23
+Redemption Road Waterproof Plain Toe Shoe	100	0	a41VhHphsa3L	B00SXYMA7Q	24
+Axelrod Slide Slipper	100	0	a31-x6wIWhVL	B08ZTKS3YG	27
+Rocsports Lite Five Lace Up Sneaker	100	0	a41smCBf7YuL	B01N29GSA8	21
+Modern Prep Tassel Slip-On Loafer	100	0	a41QYE+6X3-L	B01KTDQNHQ	23
+Marshall Rugged Moc Toe Ankle Boot	100	0	a411mFJvcIqL	B09JLKZP4R	25
+Colden Wingtip Oxford Boot	100	0	a41Pp6uE9SEL	B07PYCCY7V	24
+Total Motion Lite Lace to Toe Sneaker	100	0	a31PEoPtc21L	B0817J9G91	21
+Dressports Luxe Bike Toe Slip On Oxford	100	0	a31jk11lV96L	B06XJB1DH2	24
+Parsons Bike Toe Oxford	100	0	a31Dbw9PwMZL	B08ZXBBYQ2	24
+Premium Class Plaintoe Oxford	100	0	a414dQWCJl-L	B06XJB3SPG	24
+Storm Rider Plain Toe Boot Ankle	100	0	a41gGof5DDHL	B07ZKZHMJZ	25
+Style Future Algonquin Oxford	100	0	a41YMaAnm8XL	B017RZ9B1Y	24
+Rhyder Slipper	100	0	a31ykKlhUrgL	B08LPS2PJR	27
+Commercial director venetian shoe	100	0	a41zJa9sXewL	B07DKC79NR	24
+Birchfield Slipon Sneaker	100	0	a41FTQ+Z7D+L	B08QM1S7ND	21
+Metro Path Ghillie Walking Shoe	100	0	a41tKJ8s9anL	B093SSJFPV	22
+Beckwith 4 Eye Plain Toe Sneaker	100	0	a41dSRSEJKpL	B08QM34F2C	21
+Weather Or Not Plain Toe Boot Ankle	100	0	a31Vvb7jK0rL	B09YW1BWF7	25
+Faulkner Shandal Sandal	100	0	a41TkflM0prL	B09QDFL9LX	26
+XCS Step Boldly Active Sport Walking Shoe	100	0	a41+RF6BnvFL	B00LPA8ATM	22
+Rocsports Lite Five Clog	100	0	a31jm8vrx99L	B07HR7ZV3G	26
+Darwyn Xband Sandal	100	0	a41DH2P9zmLL	B07VLP78CC	26
+Karwin Chukka Boot	100	0	a41hTWqA+zcL	B093SD18QF	25
+Sharp and Ready 2 Plain Toe Oxford	100	0	a31znjw+9oNL	B0817J9G4N	24
+Dressports Business Wing Tip Oxford	100	0	a31nSUnM60UL	B0B2KV8YD4	24
+Zonecush Plaintoe Chukka Boot	100	0	a41nC8m4-WPL	B013SN4FOM	23
+Cold Springs Plus Lace to Toe Walking Shoe	100	0	a411+CXOXGlL	B01ABL9VB6	22
+Welker Casual Slip on Sneaker	100	0	a31770JkYMpL	B079J859HP	21
+Garett Chukka Oxford	100	0	a31w9l-GFJDL	B07X8D44SC	24
+Total Motion City Plain Toe Sneaker	100	0	a31SuqnUlgUL	B08ZKVZ6HM	21
+Weather Or Not Plain Toe Oxford	100	0	a31gtsh6zoBL	B09YW2ZYMJ	24
+Derby Room Plain Toe Oxford	100	0	a414hwX-JMYL	B071R7ZJZT	24
+Essential Details Ii Captoe Oxford	100	0	a31SOGsRcu2L	B0B2L55P6N	24
+Hadden Chukka Boot	100	0	a41NJDhjy8NL	B01J6GNB0Y	25
+Redemption Road Waterproof Plain Toe Boot	100	0	a41zuBH3w8AL	B00SXYMA8A	25
+Edmund Fashion Sneaker	100	0	a4174b5FEPwL	B086ZMKPST	21
+Rocsports Ubal Sneaker	100	0	a41c9cK4niNS	B0BG2ZNYMP	21
+XCS Riggs Lace Up Sneaker	100	0	a41ncyAa-5NS	B08QLX9GB5	21
+Rocsports Lite Five Slip on Sneaker	100	0	a410+OLaHLbL	B077YDLLZ3	21
+Birchfield Sport Walking Shoe	100	0	a41ibbJSMm0L	B093SVYKK2	22
+7100 Prowalker Limited Edition Sneaker	100	0	a410wmTEJm-L	B07GR26918	21
+Redemption Road Waterproof Moc-Toe Boot	100	0	a41SvOj6xlmL	B00SXYMA1M	25
+Umbwe II Chukka Boot	100	0	a41-+k+CLuuL	B07GVPC3HD	25
+Bryant Plain Toe Oxford	100	0	a317FRvBdFyL	B0C6R1JZNT	24
+Edge Hill II Oxford	100	0	a41wtapUd-9L	B07BNZ78KF	21
+Total Motion Lite Zip Chukka Boot	100	0	a31DQJTFNCBL	B08ZKWN8KT	25
+Style Crew Bike Ox Oxford	100	0	a41UsL3lYkIL	B0941P6BKZ	24
+Randle Plain Toe Oxford	100	0	a41cK9Z4M7RL	B0BJ89L628	24
+Rugged Bucks II Waterproof Cap Toe Boot	100	0	a41WAOHesrcL	B07ZX78PGB	25
+Austyn Slipon Loafer Flat	100	0	a41qhRiO-PQL	B0817LCY97	23
+Langdon 3 Eye Ox Sneaker	100	0	a41FY03nsI-L	B0941JWN21	21
+Rocker Landing II Penny Loafer	100	0	a41M5CjcPi-L	B00XP4PNBE	23
+Storm Front Moc Boot Oxford	100	0	a41U-9rcL2JL	B07QQTQ9CP	25
+Road and Trail Waterproof MGD Rain Boot	100	0	a41f9eoLTbzL	B00SXYMCH4	25
+Total Motion Dress Cap Toe Oxford	100	0	a41HbZ8HXwzL	B01N18C3KK	24
+Talmage Oxford	100	0	a41ck+xdQbLL	B093WH21F8	24
+Essential Details Ii Bike So Oxford	100	0	a41VHpacCW-L	B09VQ72531	24
+Storm Rider Moc Ox Oxford	100	0	a41K4EbOqo1L	B06ZXT466X	24
+Axelrod Quilted Slipper	100	0	a31ybkdmON5L	B08ZTMB9DT	27
+Curtys Venetian Slip-On Loafer	100	0	a41sOVvhg2GL	B0941MK9FG	23
+Truflex Cayden Plain Toe Sneaker	100	0	a41Xsl6aG6mL	B09QDCS3ZC	24
+Lucky Bay Sport 3 Strap Sandal	100	0	a41pVhT6Pc-L	B08QM565ZP	26
+Class Racing Slip On Boat Shoe	100	0	a41AEuh1OyDL	B00R7912W2	23
+Hill Crest Waterproof Snow Boot	100	0	a41RJ+a26oZL	B0179KK5QW	25
+Total Motion Sport Waterproof Boot Hiking	100	0	a41E+3YF7j-L	B08ZKYJC31	25
+Trail Technique Adjustable Sandal 2	100	0	a41shZ+ymm3S	B08QFV8LLL	26
+Trail Technique Mid Rk6671 Industrial & Construction Shoe	100	0	a41oUzB5AWYL	B093QR2QX4	23
+U Bal Fashion Sneaker	100	0	a41GiqFd1i-L	B01J6GLWSW	21
+City Stride Slip on Oxford	100	0	a31hYrmjy7oL	B0B2JKK9TY	24
+Classic Break Wingtip Oxford	100	0	a41jwb5vmD3L	B01ABL9VHA	24
+We're Rockin Slip on Sneaker	100	0	a31AVl86PA7L	B093QSM57B	21
+Total Motion Lite CVO Sneaker	100	0	a315cMMTdF1L	B0B3F43RNK	21
+Ackerley Rain Boot	100	0	a41vd+f5TMjL	B01MRVCJ6V	25
+Darwyn 2 Slide Sandal	100	0	a31j++iD6j9L	B0C62SWMYS	26
+Sp3 Wingtip Oxford	100	0	a41RihrPcPhL	B07GR5VTT5	24
+Slayter Apron Toe Oxford	100	0	a31MtTgCunVL	B07KWSRTZY	24
+Welker Casual Lace Up Sneaker	100	0	a41pQnI-979L	B079JCXQNX	24
+Total Motion Trek Keota Boot Hiking	100	0	a41vowHqZJAL	B08ZKW9KJT	25
+Get Your Kicks Slide Flat Sandal	100	0	a31aE6L+fguL	B017MGBF80	26
+Welker Casual Lace Up Sneaker	100	0	a41pQnI-979L	B079JBQTFG	21
+Total Motion Sport Waterproof Ubal Sneaker	100	0	a315tqVVrUUL	B093SRP4HG	21
+Tayller Oxford	100	0	a317ROsl6VqL	B01J6GG9ZI	24
+Rydley Chukka Boot	100	0	a31bDwvkk5QL	B079J7S2ZL	25
+Collyns Low Boot Chukka	100	0	a411jpXjAvcL	B09JQ7WMFS	25
+Style Leader 2 Bike Toe Ox Oxford	100	0	a31K332DZRiL	B07QNTVDLN	24
+Low-Top Trainers	100	0	a41HXzkT-RRL	B07GXKP9BZ	21
+Truflex Fly Twin Gore Sneaker	100	0	a3176hgvfINL	B08QM1RZHW	21
+Style Future Plain Toe Oxford	100	0	a41viyYW9aKL	B017RZ9B2S	24
+Class Racing Boat Shoe	100	0	a413F51k2XmL	B00R7912R2	23
+XCS Spruce Peak Hiker Hiking Boot	100	0	a41KqgayTqTL	B08ZKY9969	25
+Spruce Peak Hiker Boot	100	0	a41rYSvp0duL	B0B4X1W9BV	25
+Barecove Park Slip On Walking Shoe	100	0	a31xSc+K1ejL	B00MGV6NMA	23
+Total Motion Active Slipon Sneaker	100	0	a313Xzs7X-LL	B08ZKWNFCC	21
+Malcom Tassel Loafer	100	0	a31SpyuoHNcL	B0BGNDW1BZ	23
+Storm Surge WP Moc Toe Chukka Boot	100	0	a41So8UphrBL	B00XP4Q1WY	25
+XCS Pathway Waterproof Midboot Hiking Boot	100	0	a41qxwWdOYnL	B08ZKVTWPL	25
+Zaden CVO Sneaker	100	0	a41wcUr7andS	B08QLX5D9K	21
+Csp Chukka Boot	100	0	a41af1xBXy8L	B07R1MZ9KS	25
+Hayes Slide Sandal	100	0	a317IQ89z2NL	B0BSS969LS	26
+Get Your Kicks Double Gore Mudguard Slip on Oxford	100	0	a31AGeNKrNZL	B07KWK6FPL	24
+Northfield	100	0	a41Ob8njhndL	B0BN53LQ9M	24
+Langdon Slip on Sneaker	100	0	a41KBKonkOoL	B0941L39Z3	24
+Activflex Rocsports Lite Mesh M	100	0	a41KzHgmD0EL	B00RVNFSDS	23
+Get Your Kicks Perfed Slip on Oxford	100	0	a41PQXQPIowL	B01JIPITR8	23
+Berenger Plain Toe Chukka Boot	100	0	a31slgeEC3hL	B09YW2CR8Q	25
+Trustride Lace-Up Walking Shoe	100	0	a41qgAjIZ4DL	B013SN4BWS	25
+Harlee Chukka Boot	100	0	a31VpBMytCoL	B078HZZC87	25
+Truflex M Evolution Ubal Sneaker	100	0	a3109sNSi8XL	B093SRP485	21
+Dustyn Wing Tip Oxford	100	0	a41DQLughmNL	B079JH4Y61	24
+Sc Moc Toe Slip On Oxford	100	0	a41tqNcl2rcL	B071CR4ZLJ	24
+Hayes Adjusted Quarter Strap Sandal	100	0	a41Pe4hIYNfL	B0BSSDQJHN	26
+Style Leader 2 Plain Toe Oxford	100	0	a317pHL0fmLL	B0BN542JBX	24
+Wynstin Chelsea Boot	100	0	a41MjSgw9XnL	B093WMPC9K	25
+Cold Springs Plus Low Tie Sneaker	100	0	a41+vfvblL1L	B079JRM2MZ	21
+Cabot Chukka Boot	100	0	a31UxVvf15wL	B084LQ9HYD	25
+Harlee Lace to Toe Hiking Shoe	100	0	a311rThVgcnL	B079JB9V23	24
+Barecove Park Mudguard Walking Shoe	100	0	a41BNEvU9yrL	B00MGVEFJI	23
+Oxfords	100	0	a411nwkxSPBL	B09BX4MY14	24
+Dustyn Plain Toe Oxford	100	0	a31ou34JeCML	B07JJ64YN9	24
+Sailing Club Rk6734 Industrial & Construction Shoe	100	0	a41pdSUh27KL	B09Y3TD2CW	23
+Oaklawn Park Penny Loafer	100	0	a41mxKE0-Y7L	B07SKLS7MP	23
+Charlesroad Captoe	100	0	a31zT-A1wOPL	B0BW6MDKGD	24
+Kingstin Ubal Oxford	100	0	a41qmd1YzSDL	B01JIPFMS2	24
+Daisey Work Safety Toe Slip-on Industrial Shoe	100	0	a31VH4Me2FDL	B0C6CRM964	23
+Wynstin Chukka Boot	100	0	a41MV2vw4nwL	B093WJDQCB	25
+Slayter Slipon Loafer	100	0	a31mrNEQj4zL	B07KWTRW8S	23
+Calhoun Ubal Sneaker	100	0	a41NqMbJWKrL	B0BSMBXC8D	21
+Zaden Ubal Ox Oxford	100	0	a31fxidSWcnL	B089P5NKZ7	24
+Cabot Plain Toe Oxford	100	0	a41C7Mrta-XL	B0BXFM9LM9	24
+Cold Springs Plus Mid Boot Ankle	100	0	a41uTrTgmLlL	B07JQRX3MP	25
+Truflex Fly Blucher Sneaker	100	0	a41q0-ammi7S	B08QLZGNV1	21
+Weather Ready English Moc Boot Ankle	100	0	a41QaBYHHavL	B09YW3N5CB	25
+Slide Sandal	100	0	a31aQy1yijkS	B09XXC79L1	26
+Zonecush Fisherman Sandal	100	0	a41-86tyQr7L	B012Y1TZOE	23
+City Stride Cap Toe Oxford	100	0	a41adsnetqwL	B01J7XJ70O	24
+Malcom Penny Loafer	100	0	a31wGYbAq0AL	B08176XYHX	23
+Austyn Plain Toe Oxford	100	0	a41e+M6gxgcL	B0BJ8SZ69Q	24
+Taylor WP Wingtip Oxford	100	0	a41WBERLR78L	B08R67TQCP	24
+Wilkins Rain Boot	100	0	a4183OTmjf9L	B01J6GG9JO	25
+Storm Surge Waterproof Plain Toe Chukka Boot	100	0	a4192+GIJ1FL	B00XP4Q2O6	25
+Aiden Panel Venetian Shoe	100	0	a41JlXHSaJuL	B073K2J4QH	23
+Kingstin Work	100	0	a31ndKYhuFqL	B07MLY2Q2J	23
+Colden Captoe Oxford Boot	100	0	a41dF7TfqgDL	B07PZGT1R3	25
+Storm Front Alpine Oxford Boot	100	0	a41EuNCeyQjL	B085LV1KV8	25
+Prowalker 6000 Ubal Sneaker	100	0	a31lbX0yd75L	B09YW41MPQ	21
+Southport Boat Shoe	100	0	a31Kk2iVGwjL	B0B5RGXLS4	23
+Weather Or Not Chelsea Boot	100	0	a31E7VD7yZIL	B0C62KKBSY	25
+Barrows Loft Brevenson Oxford	100	0	a41lSSULJuLL	B00MG5R3WK	23
+Rocker Landing Ii Penny	100	0	a41ZDrF-710L	B01LW54JWC	23
+Weather Ready Marangue Ii Hiking Boot	100	0	a31eD2VXbCgL	B08ZKVJ9V6	25
+Work Sailing Club Rk6738 Work Shoe	100	0	a41homrXhkzL	B017MQJPKK	23
+Total Motion Trek Umbwe Modern Hiking Boot	100	0	a417vjVKPlCL	B08ZKVYXD6	25
+Axelrod Crush Back Slipper	100	0	a31l6H3zk5JL	B0C62LB7GL	27
+State O Motion Strap Walking Shoe	100	0	a41haSICgCzL	B00SXYMFAI	25
+Rydley Lace Up Fashion Sneaker	100	0	a41gaiYDwhzL	B01N9V5I5R	21
+TM Active Mesh PT Oxford	100	0	a41fJTbsrI4L	B089KGMFZT	24
+Path to Greatness Slip on Fashion Sneaker	100	0	a41qkDzDLQtL	B012Y1NTFK	21
+Total Motion Dressport Chukka Boot	100	0	a31LW6BzhQnL	B09YW3P7C4	25
+Bayley Penny Shoe	100	0	a41W6xGtqwpL	B01K8U88CI	23
+Walk360 Walking Stretch Slip-On	100	0	a41bEFCOkDrL	B00SSGMODE	23
+Total Motion Fusion Wingtip Oxford	100	0	a41FpSoGbKDL	B0B2LZG3Q7	24
+Urban Edge Chukka Boot	100	0	a41APDcvckTL	B00W5OXQ2S	25
+Garett Chukka Boot	100	0	a31PTVT4YRML	B07NJYQVKX	25
+Rocsports Slip on Sneaker	100	0	a31xewseaoHL	B093QVGKSF	21
+Get Your Kicks Double Velcro Flat Sandal	100	0	a41Dfoa0caIL	B09KVTD6TG	26
+Total Motion Sport M Ubal Sneaker	100	0	a31aObh7XPRL	B093SR537B	21
+Cold Springs Plus Chelsea Boot	100	0	a41mmE7HmG2L	B07QSYT6FR	25
+State O Motion Strap Walking Shoe	100	0	a41c0APV7ttL	B00XU39KIM	21
+Kingstin Waterproof Mid Winter Boot	100	0	a41X+RF1a+0L	B083Y63M3K	25
+Train Technique Adjustable Sandal	100	0	a41cnKaBFsrL	B0849QY1YX	26
+Activflex Rocsports Lite MDGD Oxford	100	0	a41QIKalrGeL	B00SY1Y43G	24
+Total Motion Trek Umbwe Hiking Boot	100	0	a41MJ+yHVORL	B08ZKY1N1C	25
+Cullen Venetian Loafer	100	0	a31fXx4QFlbL	B09JRF442F	23
+Taylor Waterproof Cap Toe	100	0	a41ylD+3loCL	B089K1M6ND	24
+Walking	100	0	a41TVBCcoyjL	B098Y91ZP4	22
+Get Your Kicks Fisherman Sandal	100	0	a41qH+91mifL	B017MGBPKS	23
+Dionn Bike Slip On Oxford	100	0	a3173l+QesuL	B071R8BNB6	23
+Storm Surge Chelsea Boot	100	0	a31rbtlv+axS	B08H89QTZZ	23
+Storm Surge Mudguard Oxford Rain Shoe	100	0	a31IrE5bQaiL	B00XP4Q2BE	24
+CSP Slip-on Loafer	100	0	a31kQVbJtJvL	B07PW2LTCP	23
+Trail Technique Waterproof 3-Eye Walking Shoe	100	0	a41vcGLg6AAL	B01ABPX7D0	23
+Derbys	100	0	a31en1t8HM-L	B07QD77P55	24
+Low-Top Trainers	100	0	a410hRgM836L	B07J38XH5J	24
+Rugged Bucks High Chukka Boot	100	0	a41PREh3R4aL	B01ABPX3V6	25
+Randle Mesh Slipon Oxford	100	0	a41+tRBhV2+L	B0B2MCKY4H	24
+Preston Bit Loafer	100	0	a31Ht0-le3qL	B09QDG8PZ8	23
+Rugged Bucks High Chukka Boot	100	0	a41PREh3R4aL	B01ABQAYOE	23
+Power Pace Ubal Walking Shoe	100	0	a41S56GuWr0L	B01ABPX3WU	22
+Bronson Plain Toe Sneaker	100	0	a31vmoPcjAVL	B09YW28D5V	21
+Sp3 Dble Gore Penny Loafer	100	0	a318Mm3aO0rL	B07PX7LPF8	23
+Ledge Hill 2 Chukka Boot	100	0	a4173g+MGmfL	B00XP4PEG8	25
+Memory Foam Plush Lining Suede Slip On Moccasin Indoor/Outdoor	100	0	a51dASCLK9GL	B076ZRLZH1	27
+Gyk Ii 3 Eye Pt Oxford	100	0	a31WkAMJFeNL	B07PX7L5GD	24
+Tanner Plain Toe	100	0	a316JAgcOttS	B08F52QJSC	24
+Safety Lace-up Chukka Prestige Point Electrical Soft Toe Work	100	0	a417lG0i1CPL	B087Z57YVQ	25
+Sp3 Plain Toe Oxford	100	0	a31yh1BZe5FL	B07PZGSJ6D	24
+Zaden Perfed Blucher Shoe	100	0	a41HLtvrySYL	B073JYG2WR	24
+Truflex Dressports Wingtip Oxford	100	0	a313YIguwXgL	B09YW2PKMH	24
+Prestige Point Plain Toe Oxford	100	0	a31ZqVwdF73L	B01ACEWJFW	24
+Garett Venetian Loafer Flat	100	0	a41CB9u7n+cL	B0817CMMYN	23
+Wynstin Plain Toe Oxford	100	0	a41aAbuYnFEL	B074RP6GKJ	24
+Dustyn Oxford	100	0	a31I94WDp+HL	B07WQ61ZM5	24
+Ds Business 2 Cap Oxford	100	0	a31YdVEKvGML	B093QWRXM5	24
+Truflex Cayden LTT Sneaker	100	0	a41H0t7-0YHL	B09QDGD7L1	24
+Grady Plain Toe Sneaker	100	0	a318zR9dq2KL	B08QLXH62W	21
+Weather Or Not Moc Toe Boot Ankle	100	0	a41k0PITOuAL	B0C67PSG43	25
+Channer Oxford	100	0	a31h+3uK1KsL	B07JNGD3G3	24
+Total Motion Dress Plain Toe Oxford	100	0	a41iPQLSIlxL	B0BW6HV9MF	24
+Lets Walk Mesh Bungee Sneaker	100	0	a414frRzV8qL	B07NV32HZ7	21
+Stake Runner Wingtip Oxford	100	0	a41w0dyRRI7L	B00W5PB6VU	24
+Cold Springs Plus Mudguard Snow Boot	100	0	a51J0W5s4Q6L	B00I4OEOQA	25
+Rugged Bucks II Waterproof Plain Toe Oxford	100	0	a411zl1OOL5L	B07ZX74C6F	24
+Truflex Safety Toe Two Eye Tie Work Sneaker Industrial	100	0	a41YpcQYUrjL	B0BZ6YCCHY	21
+Solid Striped Crew Sock	100	0	a51-FYInUtoL	B06X6G7H2N	35
+Assorted Crew Sock Bundles	100	0	a41S9PIppq8L	B09MMDZY7X	35
+Madson Cap Toe Oxford	100	0	a41jBo2nbmvL	B01N7VO1B4	24
+Storm Front Chukka Oxford Boot	100	0	a31i91t8WH3L	B07QMGG7DD	25
+Ledge Hill Too Cap Toe Oxford	100	0	a41A-sruGCKL	B00MN7TT78	24
+New Walk360 Walking Mudguard Oxford	100	0	a41Ksk0WNhjL	B00SSGEGYY	24
+Springboro Rocklake Sandal	100	0	a31204vIHq5L	B0C66239KN	26
+Casual and Fashion Sneakers	100	0	a31jiBssFREL	B09BXC5LJV	21
+Grady Venetian Sneaker	100	0	a31Bsnt2QU3S	B08QLWYD63	21
+Castleton Desert Chukka Boot	100	0	a41OxVhh18LL	B00BMJVED0	25
+Charlesroad Bike Toe Oxford	100	0	a31rUigUmOfL	B07LBQ8NML	24
+Kingstin Waterproof Blucher Fashion Sneaker	100	0	a41Ed07e1cJL	B0941KS7PW	21
+Prowalker Plus Walking Shoe	100	0	a41K0A91hU2L	B0B3N91GB5	22
+Chranson Slip on Sneaker	100	0	a41hBWHWTAHL	B0BSMKB38H	21
+Work Postwalk Rp2610 Work Shoe	100	0	a41mSv9GJdJL	B017MQJPJG	25
+Colle Lace To Toe Boot Boot	100	0	a41fLuCEq2rL	B073HD4SCS	25
+Liberty Square Twin Gore	100	0	a41xXR3o8sSL	B017MUPCD0	23
+Shoal Lake Slip-On Boat Shoe	100	0	a41QPlrssUoL	B012Y1JKS0	23
+Rhyder Penny Loafer	100	0	a41DJVZvtZ7L	B07XD33264	23
+Wynstin Wingtip Oxford	100	0	a4190ac986oL	B093X2PB8T	24
+Berenger Plain Toe Oxford	100	0	a31PdH1giyiL	B09YW2MHVQ	24
+Fairwood Fassler Slip-On Loafer	100	0	a41GooMiAEtL	B00XU2Q05O	23
+Centry Panel Toe Boot	100	0	a41sXRylRPvL	B076MP3XJX	25
+Total Motion Active Ghillie Sneaker	100	0	a31v3linJzdL	B08ZKWMHM3	21
+Taylor Leather Waterproof Dress Boots	100	0	a31qiJCZGXwS	B08LCDLLXT	23
+Luxury Cruise Perf Venetian Slip-On Loafer	100	0	a41dzRxvZk5L	B01JIPE6R0	23
+Style Leader 2 Chukka Boot	100	0	a31-sdTDPkhL	B09YW2C3KZ	25
+Malcom Tie Loafer	100	0	a31+o+T6ZLKL	B0817J6YWY	23
+Stake Runner 3 Eye Oxford	100	0	a41JAKymTtdL	B00W5P92X4	24
+Byron Bungee Slide Sandal	100	0	a31hJmgnuSmL	B09Z3TH5F1	26
+Truflex M Evolution Mudguard Pull Up Walking Shoe	100	0	a312PlmFN7nL	B09JMNQMFT	22
+Activflex Rocsports Lite Chukka Boot	100	0	a41iHXj3JtEL	B00SM8824I	25
+Classic	100	0	a41B8CK2Iz8L	B0896W6MZQ	23
+Mitchell Plain Toe Oxford	100	0	a31AvCto54gL	B09YW28D6J	24
+Dressports 2 Go Boot Chukka	100	0	a31R4Rct0g9L	B079JLZ4S9	25
+Slayter Bike Toe Oxford	100	0	a31hgK++NjdL	B07KWV959R	24
+Rocsports Mudguard Laceup Walking Shoe	100	0	a31A3ezh2aaL	B0B69VSY6C	22
+Bronson Lace to Toe Sneaker	100	0	a41s8ueJFBUL	B09YW2L39R	21
+City Play Mudguard Oxford Oxford	100	0	a41E1ok-6m6L	B00I1TTMK6	24
+Prestige Point Mudguard Oxford	100	0	a41sI18KUmDL	B0BGZ3WM6D	24
+Classic Break Plain Toe Oxford	100	0	a41Z+GYAlknL	B01ABLO008	24
+Essential Details Ii Apron Oxford	100	0	a31RooqcAh-L	B0B2HK9B23	24
+Activflex Sport Mesh Slip On Walking Shoe	100	0	a4160vt2EI+L	B00MN7TKJU	23
+Northfield Oxford	100	0	a41HNPDN7NRL	B000EXW1JQ	24
+Langdon Safety Toe Casual Work Slip-on Industrial Shoe	100	0	a41I5-HzG2dL	B09S61Y7S5	23
+Perth Loafer	100	0	a31OnpANycqL	B07KWV5ZHD	23
+Total Motion Sport Dress Chukka Boot	100	0	a31+sN-7NwsL	B07WX2WM7Q	25
+Springboro Rocklake Fisherman Sandal	100	0	a31lfkrFh1rL	B09QDDHL59	26
+Darwyn Slide	100	0	a31nlgRBOfWL	B07R2Y56L2	26
+Truflex Lace to Toe Sneaker	100	0	a41VcV+q7lhL	B01J9G53UC	21
+Dressports 2 Fast Marathon Sneaker	100	0	a31-CJ2meTML	B07QYP9T54	21
+Total Motion Dress Slip on Loafer	100	0	a31y6dF7CznL	B077Y84X3K	23
+Total Motion Lite Boat Shoe	100	0	a31F0CJby48L	B09QDFBBHD	23
+Total Motion Wingtip Oxford	100	0	a31Xbu0dhpaL	B00BWO34F6	24
+Ds Business 2 Apron Oxford	100	0	a31tzlzc2+0L	B07PX7KTVF	24
+Total Motion Dressport Chelsea Boot	100	0	a41SVUHm3tVL	B09YW1TVQ2	25
+Style Purpose Algonquin Oxford	100	0	a41ERKcy89KL	B00OKRFZ8Q	23
+City Stride Apron Toe Oxford	100	0	a41au4YhX32L	B09Q96TRQ2	24
+Real Capital Slip On Oxford	100	0	a41VdVmP+eDL	B01KTDQQ0U	24
+Ds Business 2 Pt Oxford	100	0	a318yqTsccdL	B093WZG99Y	24
+State-O-Motion U Bal Fashion Sneaker	100	0	a41ZCj6HJ4tL	B01J6GG9DU	22
+Basic Ribbed Crew Sock	100	2	a51qqWp7GlZL	B06WRR2YSX	35
+Dressports 2 Lite Wingtip Oxford	100	0	a31tJfKxWnCL	B0B36TD4TS	24
+Bronson Slip on Loafer	100	0	a31g5ucugd0L	B0BQZ4RVR7	23
+Style Seeker Penny Loafer	100	0	a41sbY8-luPL	B01KTE4VOM	23
+Path To Greatness Chukka Boot	100	0	a41nk98d5KuL	B00SXYMA5I	25
+Wynstin Apron Toe Shoe	100	0	a41+THQ2MODL	B073K239FF	24
+Classic Loafer Penny	100	0	a31mxelkGtoL	B07XB13MCC	23
+Dressport Luxe Cap-Toe Oxford	100	0	a41pbgKwCsML	B010W4IAEQ	24
+Total Motion Desert Boot	100	0	a41yefM+s3CL	B0198Z6VDC	25
+Work Prompter Rk5650 Waterproof Sport Hiker	100	0	a51M1d3PeNXL	B0161L9DPO	23
+Loafer	100	0	a31geTNvQcAL	B081GYY4MF	23
+Diabetic Crew Socks 1 Pair	100	0	a31sH6Ko5OKL	B07FYQLLFX	35
+Bryant Wingtip Oxford	100	0	a41ljC8-NLML	B0BSMSGCJM	24
+World Explorer Moc Toe Ankle Boot	100	0	a41LLFgrTv8L	B079JTCZMW	25
+Get Your Kicks Mudguard Chukka Chukka Boot	100	0	a41KdH-xRgEL	B01N6UDTW5	25
+Let's Walk Plain Toe	100	0	a41WdNKGcTyL	B07XCDQXN4	21
+Total Motion Fusion Plaintoe Shoe	100	0	a41+ya5wHZSL	B074Q17DSY	24
+Tf M Fly Plain Toe Oxford	100	0	a31N-lBNVruL	B07PV4BRWQ	24
+Total Motion Trail Water Resistant Sport Sneaker	100	0	a41dT6omxpzL	B09QDDKHYR	22
+Wear Anywhere BBQ Flip-Flop	100	0	a31JRPBRoAQL	B00NCUAMQ2	26
+Truflex Cayden Ubal Sneaker	100	0	a41WH5NpmqNL	B09QDDTWKW	21
+Eureka Plus Walking Boot	100	2	a410qH0EYKjL	B071HTLXRW	25
+World Explorer Tall Boot Ankle	100	0	a41PNIh81DhL	B079JRM31S	25
+Primetime Safety Toe Casual Work Oxford Industrial Shoe	100	0	a31bYRwFz5SL	B09CS3D3PL	23
+Warner Venetian Loafer	100	0	a31SfOwQWiNL	B0BJJ6GVL6	23
+Traviss Zip Boot Chelsea	100	0	a31HzFPFDs8L	B01NH9MIBY	25
+Garett Ubal Oxford	100	0	a41W1qb6JvsL	B0BMX67Y35	24
+Chranson Sport Sneaker	100	0	a41WNZyoXH9L	B0BJHSCK3Z	21
+Style Purpose Moc Slip-On Loafer	100	0	a414XGF1s-NL	B00OKRI8D0	23
+Total Motion Sports Dress Wing Tip	100	0	a31wdKRAvhXL	B07J45QL2M	24
+TMS Plain Toe Oxford	100	0	a41wfjMa0ztL	B08R3Y4CJG	24
+Bowman Double Gore Slip On Shoe	100	0	a41KnQJjHMCL	B073HF9BGB	23
+XCS Riggs Hike Water Resistant Sneaker	100	0	a31tgemzYfVL	B09QDF1DXR	21
+Dressports 2 Go Pt Oxford	100	0	a31l0TpidHJL	B07PZHDBFS	24
+Southport Venetian Slip-On	100	0	a31vIUASnJTL	B0B41BGFSR	23
+Shoal Lake Slipon Boat Shoe	100	0	a417YXkoz5sL	B00NCUAK8M	23
+Classic Move Penny Loafers Shoes	100	0	a41lzonuLV1L	B017MGFTUK	23
+Classic Tradition Apron Toe Oxford	100	0	a41lBf2EUVDL	B01BIWR6WS	24
+Malcom Soft Moc Moccasin	100	0	a41p7X3ALTiL	B08176XYLF	23
+Rydley Slip on Slip-On Loafer	100	0	a41M8XLXpnbL	B01N5SQWB4	23
+Style Refinement Algonquin Oxford	100	0	a41gxRkzCpAL	B00MG3DGXC	23
+Classic Revival Blucher Oxford Shoes	100	0	a41BchakXvtL	B06Y3N8MFV	24
+Low Quarter 4 Pair	100	22	a314VzyL8WSL	B07CNBZRHN	35
+Truflex Dressports Plain Toe Oxford	100	0	a31g0ucf-uJL	B09YW1RXSV	24
+Charlesroad Plaintoe Oxford	100	0	a31VsJsyH4kL	B07KWSR1FY	24
+Beckwith Double Gore Moccasin	100	0	a41J3wih7smL	B08ZKW6MD3	23
+Garett Wingtip Oxford	100	2	a31AnYaHJfAL	B07GR2NM2K	24
+Style Purpose Perfed Plain Toe Oxford	100	0	a41KTMShXMcL	B0BW6CLZ52	24
+Dressports Business Apron Toe Oxford	100	0	a3182WRoT0zL	B0BMS5VWC7	24
+Memory Foam Plush Suede Slip On Indoor/Outdoor Moccasin Slipper	100	0	a51w8vHQZ2FL	B079QNMPYC	27
+Sharp & Ready Colben New Tan Oxford 9.5 M	100	20	a41dIg-fRt2L	B013SQE3C8	23
+Csp Pt Boot	100	0	a511uHdkA3pL	B0B11GH3Y6	23
+Edge Hill II Double Gore Slip On	100	0	a41x+G+1f-kL	B07W8XKPZL	23
+Style Leader 2 Apron Toe Shoe	100	20	a41WjdC09SCL	B01J9DSXBG	24
+Dressports 2+ Light Cap Toe Oxford	100	0	a31CccDlYrjL	B01ABL9XVY	24
+City Play Mudguard Oxford	100	0	a41ib83nz-gL	B00EJTDZQO	24
+Urban Edge Captoe Oxford	100	0	a41KYM+GvQQL	B00W5OXQ14	24
+Crew Socks 4 Pair	100	2	a415ChOxkcQL	B07CNGL9WD	35
+Sailing Club Safety Toe Three Eye Tie Boat Shoe	100	0	a31lCtbR85BL	B0C6GYQZN9	23
+Trail Technique 3 Strap Sandal Flat	100	0	a41IgXiAdidL	B01JRR2DU6	26
+Redemption Road WP Moc Oxford	100	0	a41b-Bp-0zyL	B00SXYMA2G	24
+Colle Slipon Mesh Sneaker	100	0	a41u0L-K9dgL	B0BNYBTVYR	21
+Luxury Cruise Tassel Slip-On Loafer	100	0	a415eBlz68KL	B012Y22IBU	23
+TM Fusion Wingtip	100	0	a41wx3XNYzgL	B01BIE5VKU	24
+Trail Technique Velcro Slide Ii Sandal	100	0	a31wv28IIoHL	B09QDCCZN3	26
+Prowalker Next UBal	100	0	a316S9ZEQs7L	B0B59LXQFR	21
+Sharp and Ready 2 Cap Toe Oxford	100	0	a31dUeinrsoL	B0817GXGQV	24
+Style Future Bike Toe Slip on Oxford	100	0	a41EFM9IMKKL	B01LWJS7FX	24
+Tucker Venetian Slip-On	100	0	a41rfQEHpHeL	B09V374HLH	23
+Work Prompter Rk5660 Work Shoe	100	0	a511JE-5JTJL	B0161L3TYU	23
+Shoal Lake Two Eye Boating Shoe	100	0	a41bUo-u8eiL	B00NJYFH2A	23
+Trail Technique Hook and Loop Sandal	100	0	a41FYo042n3L	B0C67PT31Y	26
+Total Motion Lite Penny Sneaker	100	0	a31g9HHSU5HL	B0817KZNP6	21
+Total Motion Active Walk Sneaker	100	0	a41oNN7Xex0L	B09YW1M3Q3	22
+Get Your Kicks Mudguard Blucher Oxford	100	2	a31F+wz7+SRL	B07KWGBPLH	24
+Style Purpose Woven Cap Toe Oxford	100	0	a41xmYZl7IVL	B0941JP5BC	24
+Rocker Landing II Venetian Slip-On Loafer	100	0	a41ytpc8NWfL	B00SXYMCHY	25
+Cayleb Woven Penny Loafer	100	0	a419ieuLv73L	B073K1TCKJ	23
+Work RK6630 Work Boot	100	0	a41e6Y5hr1iL	B005FVCA84	25
+Basic Crew Socks 1 Pair US: EU: 41-45	100	0	a21wpod5OeML	B09N2HCZ1S	35
+Byron Quarter Strap Sandal	100	0	a31+yh8mBhUL	B09QDFKBHJ	26
+City Edge Ghillie	100	0	a418msns1iML	B08DR3DYLD	23
+Cloud Backpacking Boot	100	0	a41C0Uns6D+L	B0C243XY82	38
+Marshall Cap Oxford Shoe	100	0	a41WZJaPj1GL	B073JYMZCX	24
+Total Motion Plain Toe Penny Oxford	100	0	a31u3ynHdK1L	B0BKX2D32B	24
+Rocker Landing II T Toe Oxford	100	0	a41-mC6LOJ1L	B00SXYMC7Y	24
+Luxury Cruise Penny Tan Loafer 8.5 M -8.5 M	100	20	a41WdWOvpKEL	B00NCUNUT8	23
+Let's Walk Plain Toe	100	0	a3109ExOhK-L	B07GR74S32	24
+Madson Monk Strap Oxford	100	0	a41PI9XcAVcL	B01NCZCHI7	24
+Rocker Landing II T Toe Oxford	100	0	a41xCwzVY07L	B00SSFUTI2	23
+Get Your Kicks Strap Slide Sandal	100	0	a31FcV4J2T9L	B01J99ITZ0	26
+Byron Fisherman Sandal	100	0	a31hHskLUTuL	B0B46FBTBH	26
+Channer	100	0	a41F3gtaA-9L	B013SR0U06	24
+Break Trail Too Wingtip Boot Combat Boot	100	0	a418IKoEuEVL	B00I39UD5C	25
+ROCKLAKE Fisherman Sandal	100	0	a41AhNmbFGpL	B08QDNPSPS	26
+Taylor Waterproof Plain Toe	100	0	a41H-8zTBxhL	B089JYS1CK	23
+Kevka Lake One Band Sandal	100	0	a41absTfB66L	B013SN44OI	23
+Slayter Oxford	100	0	a313l4qrZj3L	B07WGR4RW6	24
+Dustyn Slipon Loafer	100	0	a31WNn9MciML	B07GR651DV	23
+Sharp & Ready Colben New Tan Oxford 12 M	100	20	a41dIg-fRt2L	B013SQCMYE	23
+Total Motion City Apron Ubal	100	0	a418EW-18XgL	B09P8PBK5M	24
+Urban Retreat Inside Zip Chukka Boot	100	0	a41976g0gh6L	B01ABQOI50	23
+Classic Tradition Bike Toe Oxford Oxford	100	0	a41MEKbIgeGL	B01KTDQNAS	24
+Garett Mesh Laceup Oxford	100	0	a311TtSG+nrL	B07KWVKYKG	24
+Cabot Plain Toe Shoe	100	0	a41-mHUl2EkL	B073HFLPGT	24
+Union Street Moc Toe Oxford	100	0	a31YC9aRA8jL	B00752ULC8	24
+Agawam Slip On Penny	100	0	a414BgRHdLPL	B001TH7Y3E	23
+Eureka Plus Walking Boot Winter	100	0	a410qH0EYKjL	B0873T7BWP	25
+XCS Spruce Peak Waterproof Slip-On	100	0	a31jHtw+dbcL	B091MJRQV4	23
+Dressports 2+ Light Wingtip Oxford	100	0	a41V7Y8za1GL	B01ABL9XZK	24
+Aiden Penny Driving Style Loafer,Caramel,9.5 W US	100	0	a412U38ZE4SL	B073K5CLX9	23
+Luxury Cruise Penny Tan Loafer 9 W -9 W	100	20	a41WdWOvpKEL	B00NCUO0OM	23
+Urban Retreat Inside Zip Chukka Boot	100	0	a41P+KNNujnL	B01ABQOUEO	25
+Aiden Penny Driving Style Loafer	100	0	a41CoyJUiFML	B073JZ7LD4	23
+Premium Class Chukka Boot	100	0	a41CgF3bCy8L	B081KF7727	25
+Ledge Hill 2 Plaintoe Oxford	100	0	a41Af76ObWJL	B017MGKSCO	24
+Slayter Plain Toe Oxford	100	0	a3195SPJLfcL	B07QWMWDFG	24
+Style Purpose Wingtip Black 8 W -8 W	100	2	a31i6oIyYahL	B00OKSCW18	24
+Kingstin Blucher Oxford	100	1	a41ewDpKLxLL	B01JIPDF3G	21
+Bridgeport 2 Boat Shoe	100	0	a41vpSUr-lDL	B001FSIZYY	23
+Get Your Kicks Double Flat Sandal	100	0	a41Dfoa0caIL	B01J99HW4O	26
+Lh2 Cap Oxford	100	0	a41yFYwcTyhL	B00SSBPY3Q	24
+Colle Twin Gore Sneaker	100	0	a31hyP4xD4kL	B079JCZY73	21
+Lets Walk Venetian Loafer Slip-On	100	0	a31Ep7I-ED8L	B07GR86L4P	23
+World Explorer Waterproof Chelsea Snow Boot	100	0	a41rufyk6g8L	B01ABQPMXM	25
+World Explorer Waterproof Mid Snow Boot	100	0	a41NnWOsiKeL	B01AFEVTEQ	25
+Stewart Plain Toe Sneaker	100	0	a41H9dk2SYhL	B08QM7GDJ1	21
+7100 Prowalker Ltd	100	0	a41e1t9QN5pL	B08WHTQ11K	24
+Liberty Square Twin Gore Loafer	100	0	a41xXR3o8sSL	B082YHMPP6	23
+Dressports Luxe Waterproof Chukka Boot	100	0	a417AYUtmalL	B00SSB4YCI	25
+Style Purpose Perf Cap Toe Shoe	100	0	a41oxl9MVhML	B074Q1KZDL	24
+Style Purpose Oxford	100	0	a31wsRmpmbLL	B07WRPV47Y	24
+Total Motion Dressport Wingtip	100	0	a41YUTUKcaFL	B08RXWFCQF	24
+Style Purpose Wing Tip	100	0	a41NW2S2raKL	B00SSLEDN8	24
+World Tour Classic Walking Shoe	100	0	a41BjNBWyStL	B07GR1QQNV	24
+Crowthorne Bike Toe Oxford	100	0	a41ppeEwjPEL	B000VRPLRO	23
+Dressports Luxe Plain Toe Ox	100	0	a41d-tIqQ5hL	B01N6WM1NI	24
+Dark Brown City Play Perfed Mudguard 12 D US	100	4	a41XhusIThIL	B00SNL4EO6	24
+Comfort Crew Sock	100	2	a518ZeGyX3mL	B06WD45GCL	35
+Aiden Penny Driving Style Loafer,Caramel,10 W US	100	0	a412U38ZE4SL	B073K2NH2T	23
+Modern Adventure Moc Slip-On Loafer	100	0	a41WUWMQRXGL	B00XP4POJA	23
+Classic Break Cap Toe Zip Chukka Boot	100	0	a41Ws3snh03L	B01ABL9VIY	23
+Rhyder Tie Slipper Moccasin	100	0	a414Twf4ISdL	B0C62JQDZY	23
+Style Purpose Perfed Wingtip Oxford	100	0	a4184KTBOizL	B01MYBOPQD	24
+Greyson Bike Slip-On	100	0	a31VpB5fnf5L	B09XJDPGKX	23
+Dark Brown City Play Perfed Mudguard 9.5 D US	100	4	a41XhusIThIL	B00SNL4JSC	24
+TruFlex Slip On Shoe	100	0	a41ryQoIh-bL	B074PVXLFN	23
+Trail Technique Waterproof Oxford Walking Shoe	100	0	a41jJjpM+CYL	B01ABPX75I	23
+Marshall Rugged Cap Toe Boot Style CI4794	100	0	a31yajQP6AeS	B091V3MW67	25
+Liberty Square Penny Loafer,Brown,12 M US	100	4	a41YXSb1ZjyL	B017L0C6UI	23
+Centry Moc Toe Oxford	100	0	a41-sLyKK+2L	B01MSEI8YS	24
+7200 Plus Prowalker	100	0	a314bYyAExiL	B0B3N6YS4P	24
+Tailoring Guide Wingtip Shoe	100	0	a41pd75VN4tL	B071W7XWKJ	24
+Jorun Fisherman Sandal	100	0	a41AguVykRWL	B004368R16	26
+Total Motion Dressport Slip-On	100	0	a31---ZiKf+L	B08R3XBM8V	23
+Zonecush Plain-Toe Boot	100	0	a41Y2rKzqquL	B00SXYMHLU	25
+XCS Pathway Waterproof Sport Oxford	100	0	a31fVf+NLPTL	B08R2NGK2Q	23
+Kingstin Blucher Oxford	100	2	a41xWIEJr8yL	B01JIPFARK	21
+Birchfield UBal Sneaker	100	0	a41rymB6QAtL	B08QL3YG93	21
+Classic Lite Penny Loafer	100	0	a41+voXSAUtL	B00SNLMMPE	23
+Prestige Point Chukka Boot	100	0	a41haFw29edL	B01ACDYI8E	25
+Dressports Heritage Wing Tip	100	0	a316rSFqACuL	B0B9K6MN3N	24
+Lets Walk M UBal Sneaker	100	0	a314jeSDjzCL	B07H7PMZKS	21
+Rocsports Lite 2 Moc Slip-On Loafer	100	0	a41jf0KbBQ4L	B00SSIYFIE	23
+Work Prompter Rk5600 Work Shoe	100	0	a41w1Uli390L	B0161LDHBK	23
+Works Weather or Not Work Alloy Toe Oxford	100	0	a41jQEJE-oYL	B0B8F3F7KD	24
+Storm Rider Moc Ox Oxford	100	20	a41K4EbOqo1L	B071R82BXH	24
+Barecove Park Mudguard Dark Brown Nubuck 10 M -10	100	4	a41BNEvU9yrL	B00MGVEIN6	23
+Style Purpose Wingtip Shoe	100	0	a41kR4PyczpL	B074Q1JL5F	24
+Westgrove Oxford	100	0	a31COI5OA6gL	B0016A7YOS	24
+Trailbreaker WP Duck Snow Boot	100	0	a51vcqTrCYCL	B00XU3TE88	25
+Dickinson Lace-Up Trekker Walking Shoe	100	0	a4157c0iV1LL	B09FGSK6T1	22
+Walk360 Walking Stretch Slip-On Loafers Shoes	100	0	a41dfkiyXy2L	B00ZU5KN66	23
+Mitchell Moc Boot Ankle	100	2	a41r3UXTxxqL	B09YVPLHN1	25
+Darwyn Quarter Strap Sandal	100	1	a41yMDO4fSDL	B0B2KDT4BR	26
+Garett Wingtip Oxford	100	5	a31jJrzMrUyL	B07GQX9PNT	24
+XCS Urban Gear WP Mudguard Oxford	100	0	a41iNHHfWNpL	B00SXYMHKG	23
+Barnaby Lane Penny Black 10 W	100	2	a3103ByEbytL	B074ZKCP8Y	23
+World Tour Classic Walking Shoe-Black-8.5 W	100	2	a41zgWzX69oL	B005LGTIJ2	22
+Garett Wingtip Oxford	100	9	a31hQaVxWouL	B07PTTBQM8	24
+Parsons Plain Toe Oxford	100	2	a41WNus5xxSL	B089P1CJ2J	24
+Toloni Ankle Bootie	100	4	a4103O5KAjuL	B007WXCKX8	25
+Style Purpose Wingtip Tan 7 M -7 M	100	20	a41ZbpRL4XcL	B01N5UU3YI	24
+Jaxson Wingtip	100	0	a51op1kbpBrL	B01J9API9E	24
+Beckwith PT Ox Sneaker	100	0	a41vOCT36ILL	B08JTL2KXK	21
+Lets Walk M Bungee Sneaker	100	0	a31-XprvfCvL	B07H7SNC1D	21
+Style Purpose Wingtip Black 14 M -14 M	100	2	a31i6oIyYahL	B00OKSC4XO	24
+Total Motion Trail Waterproof Ubal	100	0	a31DlC5wPdEL	B09ZJZKS3X	22
+Aiden Penny Driving Style Loafer,Caramel,9 M US	100	0	a412U38ZE4SL	B073JYZ49Y	23
+Crew Socks 4 Pair	100	0	a51ssfmHHPSL	B07CNVB9LP	35
+Power Pace T-Toe Walking Shoe	100	0	a31QLD7ChSqL	B01ABQ7S8O	22
+Truflex M Evolution UBal Sneaker	100	20	a41SH+Rv0lML	B08ZJVKJ45	21
+Perth Boat Shoe	100	2	a41SkwAET3TL	B01JHEDVDC	23
+Garett Mesh Laceup Oxford	100	2	a311TtSG+nrL	B07KWTX823	24
+Style Crew Apron Toe Oxford- Tan-9 M	100	20	a414xKKZWDnL	B00Z1C0U6G	24
+Barecove Park Mudguard Black Oiled 11 M -11 M	100	2	a41+rCX6BJdL	B00MGVBOKQ	24
+Barecove Park Slip On	100	0	a41EUVjy1rSL	B019PPYSPS	23
+Crew Socks 4 Pair	100	9	a41SIWA7SW+L	B07CNFMQ7V	35
+XCS Sawyer Low Waterproof Sneaker	100	0	a41CNvILTcpL	B01MV4NTOX	22
+Weather Adventure Waterproof Blucher Oxford	100	0	a41pxFyih2rL	B00SSL7LZ0	24
+Parissa Work Construction Shoe	100	0	a41jPYOiRomL	B0CBG9B47F	23
+Billington Loafer	100	0	a11Oe7wjusKL	B000GHK836	23
+Classic Move Venetian Slip-On Loafer	100	0	a41EoAK8DR+L	B017MGBNI2	23
+Darwyn Slide Flat Sandal	100	4	a31nlgRBOfWL	B07QM9P73V	26
+Darwyn Fishermen Sandal	100	0	a41BdJzjG19L	B01JRQ9WA6	26
+Charson Lace-Up Boots	100	0	a417Iv-u38kL	B00X46MY74	25
+Faulkner Trekker Breen 11 W	100	0	a416G7GrwtTL	B098B9J41K	24
+Trustride Lace Up Navy 10.5 M	100	14	a41KeuuqNp7L	B012Y0OIJC	22
+D2N Brogue Wingtip	100	0	a31e6QegYxYS	B004BD967U	23
+XCS Urban Gear Sport Fisherman Sandal	100	0	a41+26j+QzNL	B00MN7U328	26
+Basic Shoe Liner	100	0	a41VXPX6klBL	B06VV7P2D3	35
+City To Sea Plain Toe Chukka Boot	100	0	a41ZTMTUf1QL	B00FQ9SS8G	25
+Barecove Park Mudguard Dark Brown Nubuck 10.5 M -10.5	100	4	a41BNEvU9yrL	B00MGVETVM	23
+Work More Energy Rk6465 Work Shoe	100	0	a41f7CvVXzXL	B017PJLI86	25
+Cold Springs Plus Mudguard Boot Ankle	100	0	a41Z1tV+117L	B077ZL598Q	25
+Classic Tradition Apron Toe Oxford	100	2	a41lBf2EUVDL	B01BIWQ39A	24
+Caldwell Plaintoe Oxford Sneaker	100	9	a31To8dSLBpL	B08ZJVTM72	24
+XCS Urban Gear Sport Two-Strap Black Waxed Calf 13	100	2	a41TBNiBkHGL	B00MG75BPE	26
+Classic Move Penny Penny Loafer	100	0	a41k5P+3RpfL	B017MGBNKK	23
+XCS Spruce Peak 2Eye NWP Oxford	100	0	a51mQU7+VHVS	B08THSZ7ZS	24
+Marshall Cap Oxford Shoe	100	20	a41WZJaPj1GL	B073JW88KK	24
+Rhyder Venetian Slip-On	100	0	a31DqBt2PrLL	B09RK7T833	23
+World Tour Classic Walking Shoe-Black-11 W	100	2	a41iAp62ybZL	B005LGTN6K	22
+Style Crew Apron Toe Oxford- Tan-11.5 M	100	20	a414xKKZWDnL	B00Z1C0I5E	23
+Off The Coast 2 Eye Boating Shoe	100	0	a41Kyw9s7lRL	B00EM59CSK	23
+Dark Brown Style Purpose Wingtip 14 2E US	100	4	a41NW2S2raKL	B00OKSD3NO	24
