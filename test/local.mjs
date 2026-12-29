@@ -28,6 +28,7 @@ async function run(name, viewport, isMobile) {
   await page.reload(); await page.evaluate(() => { location.hash = 'wardrobe'; }); await page.waitForSelector('.card'); await page.waitForTimeout(700); ok(await page.locator('.card').count() === 3 && await page.evaluate(() => [...document.querySelectorAll('.card img')].every(i => i.naturalWidth)), `${name}: still there after a reload`); await shot('5-wardrobe'); await flat('wardrobe');
   await go('home'); await page.waitForSelector('.stage'); await page.waitForTimeout(500); await page.screenshot({ path: `${out}/${name}-6-home.png`, fullPage: true }); await flat('first page with clothes');
   for (const h of ['outfits', 'shopping', 'fit-profile', 'fit-history', 'appearance', 'preferences']) { await go(h); await page.waitForTimeout(350); await flat(h); await shot('p-' + h); }
+  let opened = 0; for (let i = 0; i < 8; i++) { await page.reload({ waitUntil: 'commit' }); opened += await page.waitForSelector('.stage, .settings', { timeout: 5000 }).then(() => 1, () => 0); } ok(opened === 8, `${name}: opens at every reload (${opened} of 8)`);
   const [file] = await Promise.all([page.waitForEvent('download'), tap(/^Records and photos/)]); ok(file.suggestedFilename().endsWith('.zip'), `${name}: export`);
   await ctx.setOffline(true); await page.reload(); await page.waitForSelector('.stage, .settings'); ok(true, `${name}: opens without a connection`);
   ok(!errors.length, `${name}: no errors: ${errors.join(' | ').slice(0, 500)}`);

@@ -8,7 +8,7 @@ const NEW_REPO = `https://github.com/new?name=${REPO}&visibility=private`;
 const NEW_KEY = `https://github.com/settings/personal-access-tokens/new?name=${encodeURIComponent('My Style')}&description=${encodeURIComponent('Saves my wardrobe from the My Style app')}&contents=write`;
 const out = (href, text) => html`<a class="link" href=${href} target="_blank" rel="noopener">${text}</a>`;
 const why = e => { if (e instanceof Trouble) return e.message; if (e?.say) return e.say; console.error(e); return 'Something went wrong. Try again.'; };
-export function useOnline() { const [, tick] = useState(0); useEffect(() => watch(() => tick(n => n + 1)), []); return { ...status, place: place() }; }
+export function useOnline() { const [, tick] = useState(0); useEffect(() => { const f = () => tick(n => n + 1); f(); return watch(f); }, []); return { ...status, place: place() }; }
 
 function Code({ text }) {
   const [d, set] = useState(null);

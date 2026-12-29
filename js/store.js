@@ -13,7 +13,7 @@ const emit = () => { if (!queued) { queued = true; queueMicrotask(() => { queued
 
 export function useStore() {
   const [, tick] = useState(0);
-  useEffect(() => { const f = () => tick(n => n + 1); subs.add(f); return () => subs.delete(f); }, []);
+  useEffect(() => { const f = () => tick(n => n + 1); subs.add(f); f(); return () => subs.delete(f); }, []);
   return state.data;
 }
 export const all = c => state.data[c];
